@@ -1,6 +1,4 @@
-**This wiki is under construction. **
-
-BACMMAN BACteria in Mother Maching Analyzer
+# **BACMMAN : BACteria in Mother Maching Analyzer**
 is a software allowing fast and reliable automated image analysis of high-throughput 2D/3D time-series images from mother machine. 
 Mother machine is a very popular microfluidic device allowing investigating biological processes in bacteria at the single-cell level.
 
@@ -42,6 +40,11 @@ Several objects classes can be defined (such as micro-channels, bacteria, spots 
 
 ## Kymograph visualization of segmentation and tracking results
 To visualize segmentation and tracking results, BACMMAN generates interactive Kymographs that display contours of objects, tracking links and measurements. Navigation within and between kymographs is agile thanks to shortcuts. 
+Bacteria segmented in phase-contrast images
+[](https://github.com/jeanollion/bacmman/wiki/resources/result_phase.png)
+
+Spots segmented within bacteria
+[](https://github.com/jeanollion/bacmman/wiki/resources/result_fluo.png)
 
 ## Manual Edition
 Object contours and track links can be edited manually. 
@@ -57,7 +60,7 @@ Sub-populations of objects (termed _selections_) can be generated from R or Pand
 
 ## Extensibility 
 Pre-processing modules, segmentation, tracking and measurements modules can be developed plugged-in as exemplified [here](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
+For more information see the [Developer Documentation](Developer-Documentation)
 
-
-# Developer Documentation
-BACMMAN has a modular structure and all steps of image processing can be extended. See the [Developer Documentation](Developer-Documentation)
+## Command line mode
+BACMMAN can be run in console mode. Jobs can be defined from the GUI and run on a remote sever in headless mode. 
