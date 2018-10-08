@@ -6,23 +6,58 @@ Mother machine is a very popular microfluidic device allowing investigating biol
 
 # Which data can be processed by BACMMAN ? 
 
-BACMMAN was designed to analyse data from Mother machine experiments, either phase-contrast or fluorescence data or combination of the two. 
-It is [extensible](https://github.com/jeanollion/bacmman/wiki/Developer-Documentation) so in principle it can analyse other kind of data. 
+BACMMAN was designed to analyse data from Mother machine experiments, either phase-contrast or fluorescence data or combination of the two. We will define below more precisely what input data can BACMMAN process. 
+It is [extensible](https://github.com/jeanollion/bacmman/wiki/Developer-Documentation) so in principle it can analyze other kind of data. 
 
 The following examples are the type of data analysed in [Robert et al. Mutation dynamics and fitness effects followed in single cells, Science 2018](http://science.sciencemag.org/content/359/6381/1283).
 
 To download data see: [Example Datasets](Example-Datasets)
+## Input image format and organization
+BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it can in principle use all supported formats. 
+
+It also supports 3 types of file organization:
+- one file that contains several positions, frames and channels
+- for each position, one file that contains several frames per channel
+- one file per position, frame and channel
 
 ## Fluorescence Images 
-Bacteria visible with a fluorescence marker and embedded structure (in this case mismatches)
+Bacteria visible with a fluorescence marker and possibly embedded structure (in this case mismatches)
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/fluo.gif)
 
 ## Phase-contrast images
+
 ![](https://github.com/jeanollion/bacmman/wiki/resources/phase.gif)
 
-## Other datasets
-When data differs slightly from the shown example (e.g. shape of the microfluidic device) some changes in the configuration need to be done. Here is a tutorial showing how [to adapt an existing configuration to datasets](How-to-Adapt-Configuration) using two publicly available datasets from other labs. 
+The pre-processing pipeline provided with [dataset 1](Example-Datasets) relies on the presence of a bright line between micro-channels and main channel for automatic automatic rotation and cropping.  
+
+When the width of microchannel differ from those contained in the dataset 1, they need to be set in the configuration. The current provided algorithm can also process open-end channel, and images containing two bright lines on each side of the micro-channels. Here is a tutorial showing how [to adapt an existing configuration to datasets](How-to-Adapt-Configuration) using two publicly available datasets from other labs. 
+
+# Features
+## Automatic pre-processing
+BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. Pipelines can be adapted to different images ([see](How-to-Adapt-Configuration)). 
+
+## Automatic Segmentation and tracking of several (inter-dependent) object classes
+Several objects classes can be defined (such as micro-channels, bacteria, spots within bacteria...) and segmentation and tracking pipeline can be adapted. 
+
+## Kymograph visualization of segmentation and tracking results
+To visualize segmentation and tracking results, BACMMAN generates interactive Kymographs that display contours of objects, tracking links and measurements. Navigation within and between kymographs is agile thanks to shortcuts. 
+
+## Manual Edition
+Object contours and track links can be edited manually. 
+See the [screencast](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm) associated with example dataset 2. 
+
+## Output data
+Export to tabular data, compatible with most statistical processing software such as R and Python (pandas). 
+One file per object class is generated, each line corresponds to an observed object at a given frame and each column corresponds to a measured feature on the object. 
+ 
+## Interplay between statistical analysis and image visualization
+
+Sub-populations of objects (termed _selections_) can be generated from R or Pandas and browsed in BACMMAN, in order to visualize / edit only a fraction of the whole dataset. 
+
+## Extensibility 
+Pre-processing modules, segmentation, tracking and measurements modules can be developed plugged-in as exemplified [here](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
+
 
 # Developer Documentation
 BACMMAN has a modular structure and all steps of image processing can be extended. See the [Developer Documentation](Developer-Documentation)
