@@ -64,8 +64,10 @@ One file per object class is generated, each line corresponds to an observed obj
 
 Sub-populations of objects (termed _selections_) can be generated from R or Pandas and browsed in BACMMAN, in order to visualize / edit only a fraction of the whole dataset. 
 
+![](https://github.com/jeanollion/bacmman/wiki/resources/selection.png)
+
 ## Extensibility 
-Pre-processing modules, segmentation, tracking and measurements modules can be developed plugged-in as exemplified [here](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
+Pre-processing modules, segmentation, tracking and measurements modules can be developed and plugged-in as exemplified [in this tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
 For more information see the [Developer Documentation](Developer-Documentation)
 
 ## Command line mode
