@@ -33,18 +33,24 @@ When the width of microchannel differ from those contained in the dataset 1, the
 
 # Features
 ## Automatic pre-processing
-BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. Pipelines can be adapted to different images ([see](How-to-Adapt-Configuration)). 
+BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. Pipelines can be adapted to different images ([see this tutorial](How-to-Adapt-Configuration)). 
 
-## Automatic Segmentation and tracking of several (inter-dependent) object classes
-Several objects classes can be defined (such as micro-channels, bacteria, spots within bacteria...) and segmentation and tracking pipeline can be adapted. 
+| Raw images |  | Pre-processed images |
+| :---:         |     :---:      |          :---: |
+| <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180">   | <img src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.jpg" width="50">     | <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150">    |
+
+
+## Automatic Segmentation and tracking of several object classes
+Several objects classes can be defined (such as micro-channels, bacteria, spots within bacteria...) and segmentation and tracking pipeline can be adapted. Object classes can be inter-dependent: for instance bacteria are segmented within micro-channels and spots are segmented within bacteria. 
 
 ## Kymograph visualization of segmentation and tracking results
 To visualize segmentation and tracking results, BACMMAN generates interactive Kymographs that display contours of objects, tracking links and measurements. Navigation within and between kymographs is agile thanks to shortcuts. 
-Bacteria segmented in phase-contrast images
-[](https://github.com/jeanollion/bacmman/wiki/resources/result_phase.png)
 
-Spots segmented within bacteria
-[](https://github.com/jeanollion/bacmman/wiki/resources/result_fluo.png)
+Bacteria segmented in phase-contrast images:
+![](https://github.com/jeanollion/bacmman/wiki/resources/result_phase.png)
+
+Spots segmented within bacteria:
+![](https://github.com/jeanollion/bacmman/wiki/resources/result_fluo.png)
 
 ## Manual Edition
 Object contours and track links can be edited manually. 
