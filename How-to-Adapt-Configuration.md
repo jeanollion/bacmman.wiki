@@ -59,6 +59,10 @@ After configuration is set, import images to BACMMAN with the command _Run>Impor
 ### Pre-processing
 In this case pre-processing does not need to be edited. 
 
+Note that apparently in the device used by this lab, there are visible structures close to microchannel ends. If they are present on the image they will perturb the microchannel end detection. To avoid this, the end detection can be limited to a range of distance from the bright line: 
+
+![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_pp_mc_range.png)
+
 ### Edit Micro-channel Segmentation
 The width of micro-channel slightly differ from those of the example dataset 1. Measure the width in pixel and set the minimal / typical and maximal width of the segmentation algorithm of the microchannels as in the following screenshot:  
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_mc.png)
