@@ -1,6 +1,6 @@
 # Install From FIJI
 
-[Screencast](https://github.com/jeanollion/bacmman/wiki/resources/screencast/install.webm)
+Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/screencast/install.webm) showing the installation process
 
 1. Download and install FIJI 64-bit version. 
 2. Choose Help > Update… 
