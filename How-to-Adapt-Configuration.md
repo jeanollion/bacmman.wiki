@@ -7,6 +7,7 @@ In this page we explain how to adapt an image processing to another dataset. We 
 2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7)
 3. Import the images to BACMMAN 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/frame1.png)
+Image taken from publicly available dataset associated with Molyso: https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1
 
 ## Edit the configuration
 
@@ -43,7 +44,9 @@ In order to test the segmentation pipeline on a subset of the frames, and to dis
 ## Create dataset
 1. Download [dataset](https://github.com/fjug/MoMA/wiki/datasets/MoMA_preproc_example.tar.gz)
 2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7)
+
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/frame1.png)
+Image taken from the publicly available dataset associated with MoMA: https://github.com/fjug/MoMA/wiki/datasets/MoMA_preproc_example.tar.gz
 
 ## Edit the configuration
 ### Channels
