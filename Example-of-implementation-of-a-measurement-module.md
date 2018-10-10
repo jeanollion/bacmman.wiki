@@ -68,7 +68,7 @@ In the left panel, unfold the folders fluorescence_fit>src>main>java, right clic
 
 <img src="https://github.com/jeanollion/bacmman/wiki/resources/create_module/intelliJ_createClass.png" height="400">
 
-Copy and paste the [code of the module](https://github.com/jeanollion/bacmman-modules-fluorescence_fit/blob/master/src/main/java/bacmman/plugins/plugins/measurements/FluorescenceFit.java). See the comments in the code for detailed explanations of the different parts. 
+Copy and paste the [code of the module](https://github.com/jeanollion/bacmman-modules-fluorescence_fit/blob/master/src/main/java/bacmman/plugins/plugins/measurements/FluorescenceFit.java) in the newly create file (overwrite all). See the comments in the code for detailed explanations of the different parts. 
 
 # Compile and plug
 ## Add a reference to the module
