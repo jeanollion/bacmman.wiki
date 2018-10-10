@@ -32,9 +32,9 @@ In this file add the following code to add bacmman as dependency just before `</
 ```xml
      <dependencies>
         <dependency>
-            <groupId>com.github.jeanollion</groupId>
-            <artifactId>bacmman</artifactId>
-           <version>v2.1.4</version>
+            <groupId>com.github.jeanollion.bacmman</groupId>
+            <artifactId>bacmman-core</artifactId>
+            <version>v2.2.0</version>
         </dependency>
     </dependencies>
     <repositories>
@@ -61,8 +61,10 @@ To download the dependency, click on enable auto import on the popup, or click o
 
 <img src="https://github.com/jeanollion/bacmman/wiki/resources/create_module/intelliJ_pom.png" height="300">
 
+Note: At this stage the dependency should not appear in red. If it still appears in red, it mean it was not found on the remote server, try to remove maven cache located at `~/.m2/repository/com/github/` , at re-import from maven
+
 ## Create module
-In the left panel, unfold the folders fluorescence_fit>src>main>java, right click on java and create a package named _bacmman_, right click on this package and create another package named _plugins_ then successively another named _plugins_ and another named _measurements_. Right-click on the package and create a java class named _FluorescenceFit_.
+In the left panel, unfold the folders fluorescence_fit>src>main>java, right click on java and create a package named _bacmman.plugins.plugins.measurements_. Right-click on the package and create a java class named _FluorescenceFit_ (note: proposed package & class name follow BAMMAN architecture but it is not necessary). 
 
 <img src="https://github.com/jeanollion/bacmman/wiki/resources/create_module/intelliJ_createClass.png" height="400">
 
