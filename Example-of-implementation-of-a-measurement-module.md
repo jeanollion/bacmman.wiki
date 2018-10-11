@@ -21,10 +21,12 @@ Install [IntelliJ](https://www.jetbrains.com/idea/download/)
 In the IDE, create a new maven project:
 1. File>new>Project, select Maven
 2. As project SDK select 1.8. 
-<img src="https://github.com/jeanollion/bacmman/wiki/resources/create_module/intelliJ_jdk.png" height="200" align="right">
+<img src="https://github.com/jeanollion/bacmman/wiki/resources/create_module/intelliJ_jdk.png" height="200">
+
 If it is not available, you need to [install it](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), and then click on the _New..._ button on the right and select the directory of the newly installed JDK 8. 
+
 3. Click Next
-4. Enter _bacmman.modules_ as `groudId` and _fluorescence_fit_ as `artifactId` (identifier of the project) (we intentionally put a "_" in the name.  
+4. Enter _bacmman.modules_ as `groupId` and _fluorescence_fit_ as `artifactId` (identifier of the project) (we intentionally put a "_" in the name.  
 
 ## Import dependencies
 The project contains a _pom.xml_ file, related to maven, which mainly contains the dependencies and information on the project. 
