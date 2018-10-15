@@ -42,12 +42,13 @@ Object contours and track links can be edited manually. List of commands are ava
 This is illustrated in [screencast #2](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm). 
 
 ## Output data
-Export to tabular data, compatible with most statistical processing software such as R and Python (Pandas). 
-One file per object class is generated, each line corresponds to an observed object at a given frame and each column corresponds to a measured feature on the object. 
- 
-## Interplay between statistical analysis and image visualization
+Output data is exported as tabular data, compatible with most statistical processing software such as R and Python (Pandas). 
+One file per object class is generated. 
+Each line corresponds to a segmented object at a given frame and each column corresponds to a measurement performed on this object. 
 
-Sub-populations of objects (termed _selections_) can be generated from R or Pandas and browsed in BACMMAN, in order to visualize / edit only a fraction of the whole dataset. 
+## Interplay between statistical analysis and image visualization
+During data analysis through R or Pandas a fraction of objects (i.e. cells, intracellular spots...) having interesting characteristics can be identified from the whole dataset. Such sub-populations of objects (termed _selections_) generated from R or Pandas can easily be browsed in BACMMAN allowing their visualization and/or editing if necessary.
+This allows to visualize / edit only a fraction of the whole dataset. 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/selection.png)
 
@@ -57,11 +58,11 @@ In addition, new modules for pre-processing, segmentation, tracking and measurem
 For more information see the [Developer Documentation](Developer-Documentation)
 
 ## Command line mode (headless mode)
-BACMMAN can be run in console mode. Jobs can be defined from the GUI and run on a remote sever in headless mode. 
+BACMMAN can be run in console mode. Tasks can be defined from the GUI and run on a remote sever in headless mode. 
 
-1. Generate tasks from the Home tab of the GUI by opening a dataset, selecting positions, object classes and tasks to run and right-clicking in the Tasks to execute panel and choosing Add current task to task list.
+1. From the Home tab of the GUI generate tasks by: (1) opening a dataset, (2) selecting positions, object classes and tasks to run (3) right-clicking in the _Tasks to execute_ panel and choosing add current task to task list.
 2. Repeat step 1 with other tasks if necessary
-3. Save the tasks list to a file by right-clicking in the Tasks to execute panel and choosing Save to file to save all tasks in a single file in order to run them successively. Alternatively, you can choose Split and Save to files in order to generate several files, each one containing all the tasks of a given position. This allows to run them in parallel because they are independent. 
+3. Save the tasks list to a file by right-clicking in the _Tasks to execute panel_ and choosing _Save to file_ to save all tasks in a single file in order to run them successively. Alternatively, you can choose _Split and Save to files_ in order to generate several files, each one containing all the tasks of a given position. This allows to run them in parallel because they are independent. 
 4. Run the tasks in headless mode: after installing as a stand-alone application (see [install page](Installation)), run the following command from the `bacmman/bacmman-core/target` directory: (replace `<VERSION>` by the actual version and `<taskfile.json>` by the path to a .json task file generated in 3):
    ```
    java -cp dependency/*:bacmman-headless-<VERSION>.jar bacmman.ui.ProcessTasks <taskfile.json>
