@@ -6,3 +6,4 @@
 * Extend BACMMAN
   * [Developer Documentation](Developer-Documentation)
   * [Implementation of a measurement module](Example-of-implementation-of-a-measurement-module)
+* [Command line mode](Headless-Mode)
