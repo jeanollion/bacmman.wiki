@@ -3,8 +3,8 @@
 Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/screencast/install.webm) showing the installation process
 
 1. Download and install FIJI 64-bit version. 
-2. Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes 
-3. Restart Fiji
+2. Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
+3. Restart Fiji.
 4. Choose _Help_ > _Update…_, click _Advanced Mode_ then click _Manage update sites_. Tick the check-boxes next to _BACMMAN_ and _ImageScience_, then click _Close and Apply Changes_. 
 5. Restart FIJI. 
 6. From the plugin menu run the _BACMMAN_>_BACteria in Mother Machine ANalyzer_ command. 
