@@ -53,8 +53,8 @@ Sub-populations of objects (termed _selections_) can be generated from R or Pand
 ![](https://github.com/jeanollion/bacmman/wiki/resources/selection.png)
 
 ## Versatility
-During configuration, testing procedures are available to help parameter optimization for each step of pre-processing, segmentation and tracking. [See this page](How-to-Adapt-Configuration). 
-In addition, pre-processing modules, segmentation, tracking and measurements modules can be developed and plugged-in as exemplified [in this tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
+During configuration, testing procedures are available to help parameter optimization for each step of pre-processing, segmentation and tracking ([See this page](How-to-Adapt-Configuration)). 
+In addition, new modules for pre-processing, segmentation, tracking and measurements can be developed and plugged-in as illustrated [in this tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
 For more information see the [Developer Documentation](Developer-Documentation)
 
 ## Command line mode (headless mode)
