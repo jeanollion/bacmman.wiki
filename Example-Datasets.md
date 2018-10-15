@@ -9,7 +9,7 @@
 ## Screencast illustrating the whole procedure
 
 ## Screencast illustrating manual correction
-[![Manual Correction](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.png)](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm)
+[Screencast #2](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm)
 
 # Dataset 3
 
