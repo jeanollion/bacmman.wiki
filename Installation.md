@@ -11,7 +11,7 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 7. From the plugin menu run the BACMMAN>BACteria in Mother Machine ANalyzer command. 
 
 # Install from command line
-Requires git and maven 3 and java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
+Requires Git and Maven 3 and Java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
 1. `git clone https://github.com/jeanollion/bacmman.git` 
 2. `cd bacmman`
 3. `mvn clean dependency:copy-dependencies package`
