@@ -79,7 +79,7 @@ This dataset also contains fluorescence images allowing to detect bacteria. To w
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bactFluo.png)
 
-# Test procedures to adapt configuration on other datasets
+# Test procedures to adapt configuration for other datasets
 For other datasets, in order to determine which parameter have to be modified and how to configure them, we implemented testing procedures.
 
 ## Test pre-processing 
