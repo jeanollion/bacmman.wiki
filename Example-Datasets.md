@@ -6,7 +6,9 @@
 
 [Download](https://drive.google.com/open?id=14gbvl0HLHmAK22L07F4U6hc7TkQnE13V)
 
-## Manual correction: click on image to play screencast
+## Screencast illustrating the whole procedure
+
+## Screencast illustrating manual correction
 [![Manual Correction](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.png)](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm)
 
 # Dataset 3
