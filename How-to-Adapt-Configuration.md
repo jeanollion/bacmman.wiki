@@ -87,11 +87,16 @@ You can test each pre-processing step by right-clicking on the step and choosing
 
 ## Test micro-channel segmentation 
 In order to test the segmentation pipeline on a subset of the frames, and to display intermediate results that could help to configure, follow the following procedure
-1. In the data browsing tab, right-click on the desired position and choose open microchannel kymograph. Select viewfield as interactive objects
+1. As in the following screenshot, from the data browsing tab, right-click on a position and choose open microchannel kymograph. In the interactive objects menu select _Viewfield_. 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/test_mc1.png)
-2. On the kymograph select a few frames
+2. As in the following screenshot, on the kymograph select a few frames that you want to test the segmentation on.
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/test_mc2.png)
-3. In the configuration tab right-click on the Segmentation algorithm OR the tracker and choose the test option. Intermediate images will display if available. Sometimes it is available on right-click on the image. Refer to the documentation of the algorithm and of its parameter that is displayed on hover in order to use the intermediate data for configuration. 
+3. From the configuration tab, unfold the parameter _Object Class>Microchannels>Processing Pipeline_
+- In order to test segmentation only, right-click on the _Segmentation algorithm_ and choose _Test Segmentation_
+- In order to test tracking only, right-click on the Tracking algorithm and choose _Test Track Only_ 
+- In order to test both segmentation tracking, right-click on the Tracking algorithm and choose _Test Segmentation and Tracking_
+
+In test mode, depending on the module, additional images will be displayed, and somtimes additional information is written in the console. This additional images and information allows to configure the parameters. For this, refer to the documentation of the algorithm and of its parameters.
 
 
 ### Test bacteria segmentation 
@@ -104,4 +109,9 @@ In order to test the segmentation pipeline on a subset of the frames, and to dis
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/test_bact2.png)
 
-3. In the configuration tab right-click on the Segmentation algorithm OR the tracker and choose the test option. Intermediate images will display if available. Sometimes it is available on right-click on the image. Refer to the documentation of the algorithm & of its parameter that is displayed on hover in order to use the intermediate data for configuration. 
+3. From the configuration tab, unfold the parameter _Object Class>Bacteria>Processing Pipeline_
+- In order to test segmentation only, right-click on the _Segmentation algorithm_ and choose _Test Segmentation_
+- In order to test tracking only, right-click on the Tracking algorithm and choose _Test Track Only_ 
+- In order to test both segmentation tracking, right-click on the Tracking algorithm and choose _Test Segmentation and Tracking_
+
+In test mode, depending on the module, additional images will be displayed, and somtimes additional information is written in the console. This additional images and information allows to configure the parameters. For this, refer to the documentation of the algorithm and of its parameters.
