@@ -58,4 +58,4 @@ In addition, new modules for pre-processing, segmentation, tracking and measurem
 For more information see the [Developer Documentation](Developer-Documentation)
 
 ## Command line mode (headless mode)
-BACMMAN can be run in console mode. Tasks can be defined from the GUI and run in parallel a remote sever in headless mode ([see this page](Headless-Mode)
+BACMMAN can be run in console mode. Tasks can be defined from the GUI and run in parallel a remote sever in headless mode ([see this page](Headless-Mode))
