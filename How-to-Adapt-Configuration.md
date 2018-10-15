@@ -1,11 +1,12 @@
-In this page we explain how to adapt an image processing to another dataset. We use here 2 publicly available datasets that use different mother machine micro-chips. 
+In this page we explain how to adapt an image processing to another dataset. We use here two publicly available datasets that use different mother machine devices. 
+This tutorial make references to the following Nature Protocol: _(link to this protocol when available)_
 
 # Example Dataset provided with Molyso software
 
 ## Create dataset
-1. Download [dataset](https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1)
-2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7)
-3. Import the images to BACMMAN 
+1. Download [Molyso dataset](https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1)
+2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step A.i and A.ii)
+3. Import the images to BACMMAN (See step A.iii) 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/frame1.png)
 Image taken from publicly available dataset associated with Molyso: https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1
