@@ -8,6 +8,8 @@ BACMMAN was designed to analyse data from Mother machine experiments. BACMMAN ca
 
 However, BACMMAN is very modular and  can easily be adapted to analyze other kinds of data. For this, new pre-processing, segmentation, tracking and measurements modules can be developed and easily plugged-in. As an example we provide in the [Developer Documentation](/Developer-Documentation) a [tutorial](Example-of-implementation-of-a-measurement-module) on how to develop a new measurement module and how to plug it into BACMMAN. 
 
+Also we provide a tutorial showing how [to adapt an existing configuration to other datasets](How-to-Adapt-Configuration) using two publicly available datasets from other labs. 
+
 BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it can in principle use all supported formats. 
 
 ## Fluorescence Images 
@@ -18,10 +20,6 @@ Bacteria visible with a fluorescence marker and possibly embedded structure (in 
 ## Phase-contrast images
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/phase.gif)
-
-The pre-processing pipeline provided with [dataset 1](Example-Datasets) relies on the presence of a bright line between micro-channels and main channel for automatic automatic rotation and cropping.  
-
-When the width of microchannel differ from those contained in the dataset 1, they need to be set in the configuration. The current provided algorithm can also process open-end channel, and images containing two bright lines on each side of the micro-channels. Here is a tutorial showing how [to adapt an existing configuration to datasets](How-to-Adapt-Configuration) using two publicly available datasets from other labs. 
 
 # Features
 ## Automatic pre-processing
