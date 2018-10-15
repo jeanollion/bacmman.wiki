@@ -19,15 +19,15 @@ BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it
 
 # Features
 ## Automatic pre-processing
-BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. Pipelines can be adapted to different images ([see this tutorial](How-to-Adapt-Configuration)). 
+BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. This allows configuring different pipelines that are adapted to different types of images.
 
 | Raw images |  | Pre-processed images |
 | :---:         |     :---:      |          :---: |
 | <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180">   | <img src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.jpg" width="50">     | <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150">    |
 
 
-## Automatic Segmentation and tracking of several object classes
-Several objects classes can be defined (such as micro-channels, bacteria, spots within bacteria...) and segmentation and tracking pipeline can be adapted. Object classes can be inter-dependent: for instance bacteria are segmented within micro-channels and spots are segmented within bacteria. 
+## Automatic Segmentation and tracking
+BACMMAN can segment and track bacteria and intracellular spots. For that purpose different modules are available and can be configured in the GUI. 
 
 ## Kymograph visualization of segmentation and tracking results
 To visualize segmentation and tracking results, BACMMAN generates interactive Kymographs that display contours of objects, tracking links and measurements. Navigation within and between kymographs is agile thanks to shortcuts. 
@@ -52,8 +52,9 @@ Sub-populations of objects (termed _selections_) can be generated from R or Pand
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/selection.png)
 
-## Extensibility 
-Pre-processing modules, segmentation, tracking and measurements modules can be developed and plugged-in as exemplified [in this tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
+## Versatility
+During configuration, testing procedures are available to help parameter optimization for each step of pre-processing, segmentation and tracking. [See this page](How-to-Adapt-Configuration). 
+In addition, pre-processing modules, segmentation, tracking and measurements modules can be developed and plugged-in as exemplified [in this tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module)
 For more information see the [Developer Documentation](Developer-Documentation)
 
 ## Command line mode (headless mode)
