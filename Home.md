@@ -1,6 +1,6 @@
 # **BACMMAN: BACteria in Mother Machine Analyzer**
 is a software allowing fast and reliable automated image analysis of high-throughput 2D/3D time-series images from mother machine experiments. 
-The mother machine is a very popular microfluidic device allowing investigating biological processes in bacteria at the single-cell level.
+The [mother machine](https://www.cell.com/current-biology/fulltext/S0960-9822(10)00524-5) is a very popular microfluidic device allowing investigating biological processes in bacteria at the single-cell level.
 
 # Which data can be processed by BACMMAN ? 
 
@@ -13,7 +13,6 @@ Also we provide a tutorial showing how [to adapt an existing configuration to ot
 BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it can in principle use all supported formats. 
 
 ## Fluorescence Images 
-Bacteria visible with a fluorescence marker and possibly embedded structure (in this case mismatches)
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/fluo.gif)
 
