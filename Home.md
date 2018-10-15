@@ -39,7 +39,7 @@ Fluorescent spots segmented within bacteria:
 
 ## Manual Editing
 Object contours and track links can be edited manually. List of commands are available from the _Help_ menu.
-This is illustrated in [screencast #2](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm) associated with example dataset 2. 
+This is illustrated in [screencast #2](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm). 
 
 ## Output data
 Export to tabular data, compatible with most statistical processing software such as R and Python (Pandas). 
