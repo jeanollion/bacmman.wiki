@@ -29,20 +29,20 @@ BACMMAN contains various modules for automatic cropping, rotation, flipping, reg
 ## Automatic Segmentation and tracking
 BACMMAN can segment and track bacteria and intracellular spots. For that purpose different modules are available and can be configured in the GUI. 
 
-To visualize segmentation and tracking results, BACMMAN generates interactive Kymographs that display contours of objects, tracking links and measurements. Navigation within and between kymographs is agile thanks to shortcuts. 
+To visualize segmentation and tracking results, BACMMAN generates interactive Kymographs that display contours of objects, tracking links and measurements. Navigation within and between kymographs is facilitated by shortcuts. 
 
 Bacteria segmented in phase-contrast images:
 ![](https://github.com/jeanollion/bacmman/wiki/resources/result_phase.png)
 
-Spots segmented within bacteria:
+Fluorescent spots segmented within bacteria:
 ![](https://github.com/jeanollion/bacmman/wiki/resources/result_fluo.png)
 
-## Manual Edition
-Object contours and track links can be edited manually. 
-See the [screencast](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm) associated with example dataset 2. 
+## Manual Editing
+Object contours and track links can be edited manually. List of commands are available from the _Help_ menu.
+This is illustrated in [screencast #2](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/manual_correction_dataset2.webm) associated with example dataset 2. 
 
 ## Output data
-Export to tabular data, compatible with most statistical processing software such as R and Python (pandas). 
+Export to tabular data, compatible with most statistical processing software such as R and Python (Pandas). 
 One file per object class is generated, each line corresponds to an observed object at a given frame and each column corresponds to a measured feature on the object. 
  
 ## Interplay between statistical analysis and image visualization
