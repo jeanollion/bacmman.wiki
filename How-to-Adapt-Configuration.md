@@ -76,7 +76,7 @@ This dataset also contains fluorescence images allowing to detect bacteria. To w
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_mcExt.png)
 
-2. Create Fluorescent bacteria object class: from the same menu, add another object class corresponding to fluorescent bacteria. This class should be located below the extended duplicated micro-channel class. Then configure it as in the following screenshot. (Optionally, post-filters and track-post filters from the _Bacteria_ object class can be set for this object class.) 
+2. Create Fluorescent bacteria object class: right-click on _Bacteria_ and choose _Duplicate_, set the name of the newly created object class, and put it after the extended microchannel object class (because it should be segmented afterwards), by drag and drop (or through the right click menu). Then configure it as in the following screenshot. 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bactFluo.png)
 
