@@ -27,9 +27,10 @@ The images of the _Molyso dataset_ cannot be processed with the configuration pr
 
 4. After configuring the pre-processing, right-click on _BACMMAN>Configuration>Positions>xy00>Pre-processing_ and choose _Copy pipeline to template_. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Overwrite pipeline on selected positions_ option located in the same menu. 
 
-### Edit micro-channel segmentation
-The width of micro-channels from Molyso dataset slightly differ from those of the example dataset 1. Measure the micro-channel width in pixel. Then, as shown in the following screenshot set the minimal, typical and maximal width parameter of the segmentation algorithm of the microchannels:  
-![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_mc.png)
+### Micro-channel and Bacteria segmentation
+The same algorithms and parameter as defined in dataset 1 can be used. 
+
+Note that some microchannels have aberrant shapes and should be removed prior to bacteria segmentation, otherwise false positive or misshaped bacteria will be detected. 
 
 # Example dataset provided with MoMA software
 
