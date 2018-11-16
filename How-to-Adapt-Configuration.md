@@ -65,6 +65,7 @@ Several parameters need to be changed, related to differences with bacteria from
 2. there is no space between micro-channels edges and bacteria
 3. contrast at border of bacteria is lower
 4. when a bacterium is close to the closed micro-channel end, its intensity decreases
+
 All parameter changes are detailed in the following screenshot:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bact.png)
