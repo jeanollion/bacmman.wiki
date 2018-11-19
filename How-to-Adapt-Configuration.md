@@ -40,7 +40,7 @@ Note that some microchannels have aberrant shapes and should be removed prior to
 # Example dataset provided with MoMA software
 
 ## Create dataset
-1. Download [dataset](https://github.com/fjug/MoMA/wiki/datasets/MoMA_preproc_example.tar.gz)
+1. Download [dataset](https://github.com/fjug/MoMA/wiki/datasets/MoMA_preproc_example.tar.gz) and extract it.
 2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step A.i and A.ii)
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/frame1.png)
