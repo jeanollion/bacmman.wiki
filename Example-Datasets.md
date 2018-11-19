@@ -8,7 +8,7 @@
 
 [Download dataset](https://drive.google.com/open?id=14gbvl0HLHmAK22L07F4U6hc7TkQnE13V)
 
-[Python analysis script](http://nbviewer.jupyter.org/gist/jeanollion/f9ea1bab019e167533eb3ab4f29c0790?flush_cache=true)
+[Python analysis script](http://nbviewer.jupyter.org/gist/jeanollion/4300772119ff7d5d756068f2946173bd?flush_cache=true)
 
 Screencast illustrating the whole procedure: [Screencast #1](https://www.github.com/jeanollion/bacmman/wiki/resources/screencast/procedureB.webm)
 
