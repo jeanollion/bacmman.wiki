@@ -6,7 +6,12 @@ This tutorial make references to the following Nature Protocol: _(link to this p
 ## Create dataset
 1. Download [Molyso dataset](https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1)
 2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step A.i and A.ii)
-3. Import the images to BACMMAN (See step A.iii) 
+3. From the configuration tab, add a channel image as in the following screenshot (this has to be done prior to importation of image)
+![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_channel.png)
+
+4. Import the images to BACMMAN (See step A.iii) 
+
+(Note: in the version of FIJI of 19th November 2018, a bug may occur preventing from importing the image: the two channels of the image are mixed into one single channel. In that case, the image should be opened, converted to hyperstack (Image>Hyperstack>Stack to Hyperstack, set 2 channels and 250 frame), then saved as tiff (File>Save as>Tiff...)
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/frame1.png)
 Image taken from publicly available dataset associated with Molyso: https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1
