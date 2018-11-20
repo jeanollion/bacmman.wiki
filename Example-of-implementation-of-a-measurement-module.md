@@ -26,7 +26,7 @@ In the IDE, create a new _Maven _project:
 If _1.8_ is not available, it has to be [installed](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). After installation click on the _New..._ button on the right and select the directory of the newly installed JDK 8. 
 
 3. Click Next
-4. Enter _bacmman.modules_ as `groupId` and _fluorescence_fit_ as `artifactId` (identifier of the project) (we intentionally put a "_" in the name.  
+4. Enter _bacmman.modules_ as `groupId` and _fluorescence_fit_ as `artifactId` (identifier of the project) (we intentionally put a "_" in the name to meet imageJ's plugin requirements.)  
 
 ## Import dependencies
 The project contains a _pom.xml_ file, related to _Maven_, which mainly contains the dependencies and information on the project. 
