@@ -16,3 +16,4 @@ Requires Git and Maven 3 and Java 8 or further. Run the following bash commands 
 3. `mvn clean dependency:copy-dependencies package`
 4. `cd bacmman-ij1_/target`
 5. `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
+6. for windows users:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
