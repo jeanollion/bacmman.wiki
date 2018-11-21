@@ -1,4 +1,6 @@
-In this page we explain how to adapt an image processing to another dataset. First we use here two publicly available datasets that use different mother machine devices. Then we explain how to test pre-processing, segmentation and/or tracking in order to determine module parameters for other datasets. 
+In this page we explain how to adapt an image processing to another dataset. 
+* First we use here two publicly available datasets that use different mother machine devices. 
+* Then we explain how to test pre-processing, segmentation and/or tracking in order to determine module parameters for other datasets. 
 This tutorial make references to the following Nature Protocol: _(link to this protocol when available)_
 
 # Example dataset provided with Molyso software
