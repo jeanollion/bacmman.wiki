@@ -59,3 +59,6 @@ For more information see the [Developer Documentation](Developer-Documentation)
 
 ## Command line mode (headless mode)
 BACMMAN can be run in console mode. Tasks can be defined from the GUI and run in parallel a remote sever in headless mode ([see this page](Headless-Mode))
+
+## Compatibility
+This software was tested on Linux, Windows 10 and MaxOSX
