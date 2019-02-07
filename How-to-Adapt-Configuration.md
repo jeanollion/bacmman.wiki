@@ -83,4 +83,4 @@ This dataset also contains fluorescence images allowing to detect bacteria. To w
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bactFluo.png)
 
-3. Import processing pipeline. In the home tab, select the BacteriaFluo object class. From the _Import_ menu choose the _Configuration for selected object class_ command, select the configuration file from the example dataset 2 and choose the _Bacteria_ object class in order to overwrite its processing pipeline to the _BacteriaFluo_ object class of the current dataset. 
+3. Import processing pipeline. In the home tab, select the BacteriaFluo object class. From the _Import_ menu choose the _Configuration for selected object class_ command, select the configuration file from the [example dataset 2](https://drive.google.com/open?id=14gbvl0HLHmAK22L07F4U6hc7TkQnE13V) and choose the _Bacteria_ object class in order to overwrite its processing pipeline to the _BacteriaFluo_ object class of the current dataset. 
