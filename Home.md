@@ -62,3 +62,23 @@ BACMMAN can be run in console mode. Tasks can be defined from the GUI and run in
 
 ## Compatibility
 This software was tested on Linux, Windows 10 and MaxOSX
+
+## Terms and Conditions
+BACMMAN is published under the [GPL-3.0 licence](https://github.com/jeanollion/bacmman/blob/master/LICENSE.txt). 
+
+Please note in particular this part of the terms: 
+
+THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
+APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
+OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM
+IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+## Acknowledgments
+If you publish results that are based on this software, please cite: 
+L. Robert, J. Ollion, J. Robert, X. Song, I. Matic, and M. Elez, “Mutation dynamics and fitness effects followed in single cells,” Science, vol. 359, no. 6381. American Association for the Advancement of Science, pp. 1283–1286, 2018.
+
+If while using BACMMAN, modules developed by other groups are used (as stated in the Help pop-up of the module) please also acknowledge those groups. 
