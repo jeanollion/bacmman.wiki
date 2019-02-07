@@ -25,7 +25,7 @@ The images of the _Molyso dataset_ cannot be processed with the configuration pr
 
 2. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step A.iv). 
 
-3. After configuring the pre-processing, right-click on _BACMMAN>Configuration>Positions>xy00>Pre-processing_ and choose _Copy pipeline to template_. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Overwrite pipeline on selected positions_ option located in the same menu. 
+3. After configuring the pre-processing, click on the _Copy to template_ button. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Copy to all positions_ button. 
 
 ### Micro-channel and Bacteria segmentation
 The same algorithms and parameter as defined in dataset 1 can be used. 
