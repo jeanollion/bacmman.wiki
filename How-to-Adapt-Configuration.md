@@ -20,15 +20,12 @@ Image taken from publicly available dataset associated with Molyso: https://zeno
 
 The images of the _Molyso dataset_ cannot be processed with the configuration provided with _dataset 1_ because visible structures on the images perturb the processing. This can be overcome by changing several parameters. 
 
-1. To deal with the highly inhomogeneous area around the closed-end of micro-channels, modify the parameters as in the following screenshot. Refer to the help of the _CropMicrochannelPhase2D_ module and modified parameters for algorithmic details. 
+1. To deal with the highly inhomogeneous area around the closed-end of micro-channels, modify the parameters as in the following screenshot. Refer to the help of the _CropMicrochannelPhase2D_ module and modified parameters for algorithmic details. The modification of the _Bound Constraint_ parameter allows dealing with a strong signal on the left side of the images of the Molyso dataset that perturb micro-channel detection.
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_t1.png)
 
-2. To deal with a strong signal on the left side of the images of the Molyso dataset that perturb micro-channel detection, as shown in the following screeshot add an additional constant crop after the _AutoflipY_. To do this, right-click on _AutoflipY_ and choose _add_, then select the _Simple Crop_ module and parametrize it as in the screeenshot: 
-![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_t2.png)
+2. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step A.iv). 
 
-3. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step A.iv). 
-
-4. After configuring the pre-processing, right-click on _BACMMAN>Configuration>Positions>xy00>Pre-processing_ and choose _Copy pipeline to template_. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Overwrite pipeline on selected positions_ option located in the same menu. 
+3. After configuring the pre-processing, right-click on _BACMMAN>Configuration>Positions>xy00>Pre-processing_ and choose _Copy pipeline to template_. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Overwrite pipeline on selected positions_ option located in the same menu. 
 
 ### Micro-channel and Bacteria segmentation
 The same algorithms and parameter as defined in dataset 1 can be used. 
