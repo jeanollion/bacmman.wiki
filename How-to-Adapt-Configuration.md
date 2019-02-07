@@ -1,6 +1,4 @@
-In this page we explain how to adapt an image processing to another dataset. 
-* First we use here two publicly available datasets that use different mother machine devices. 
-* Then we explain how to test pre-processing, segmentation and/or tracking in order to determine module parameters for other datasets. 
+In this page we explain how to adapt an image processing to two publicly available datasets that use different mother machine devices.
 This tutorial make references to the following Nature Protocol: _(link to this protocol when available)_
 
 # Example dataset provided with Molyso software
@@ -87,40 +85,3 @@ This dataset also contains fluorescence images allowing to detect bacteria. To w
 2. Create Fluorescent bacteria object class: right-click on _Bacteria_ and choose _Duplicate_, set the name of the newly created object class, and put it after the extended microchannel object class (because it should be segmented afterwards), by drag and drop (or through the right click menu). Then configure it as in the following screenshot. 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bactFluo.png)
-
-# Test procedures to adapt configuration for other datasets
-For other datasets, in order to determine which parameter have to be modified and how to configure them, we implemented testing procedures.
-
-## Test pre-processing 
-You can test each pre-processing step by right-clicking on the step and choosing _Test Transformation_. For large dataset we advise to limit the number of frames to be tested. For this modify the _Trim Frames_ interval. Remember to set it back to the desired range after testing. In test mode, depending on the module, additional images will be displayed, and somtimes additional information is written in the console. This additional images and information allows to configure the parameters. For this, refer to the documentation of the algorithm and of its parameters.
-
-## Test micro-channel segmentation 
-In order to test the segmentation pipeline on a subset of the frames, and to display intermediate results that could help to configure, follow the following procedure
-1. As in the following screenshot, from the data browsing tab, right-click on a position and choose open microchannel kymograph. In the interactive objects menu select _Viewfield_. 
-![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/test_mc1.png)
-2. As in the following screenshot, on the kymograph select a few frames that you want to test the segmentation on.
-![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/test_mc2.png)
-3. From the configuration tab, unfold the parameter _Object Class>Microchannels>Processing Pipeline_
-- In order to test segmentation only, right-click on the _Segmentation algorithm_ and choose _Test Segmentation_
-- In order to test tracking only, right-click on the Tracking algorithm and choose _Test Track Only_ 
-- In order to test both segmentation tracking, right-click on the Tracking algorithm and choose _Test Segmentation and Tracking_
-
-In test mode, depending on the module, additional images will be displayed, and somtimes additional information is written in the console. This additional images and information allows to configure the parameters. For this, refer to the documentation of the algorithm and of its parameters.
-
-
-### Test bacteria segmentation 
-In order to test the segmentation pipeline on a subset of the frames, and to display intermediate results that could help to configure, follow the following procedure
-1. In the data browsing tab, right-click on a microchannel that is not empty choose open microchannel kymograph.
-
-![](https://github.com/jeanollion/bacmman/wiki/resources/moma/test_bact1.png)
-
-2. On the kymograph select a few frames
-
-![](https://github.com/jeanollion/bacmman/wiki/resources/moma/test_bact2.png)
-
-3. From the configuration tab, unfold the parameter _Object Class>Bacteria>Processing Pipeline_
-- In order to test segmentation only, right-click on the _Segmentation algorithm_ and choose _Test Segmentation_
-- In order to test tracking only, right-click on the Tracking algorithm and choose _Test Track Only_ 
-- In order to test both segmentation tracking, right-click on the Tracking algorithm and choose _Test Segmentation and Tracking_
-
-In test mode, depending on the module, additional images will be displayed, and somtimes additional information is written in the console. This additional images and information allows to configure the parameters. For this, refer to the documentation of the algorithm and of its parameters.
