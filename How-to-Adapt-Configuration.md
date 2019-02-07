@@ -43,7 +43,7 @@ Image taken from the publicly available dataset associated with MoMA: https://gi
 
 ## Edit the configuration
 ### Channels and import method
-This dataset is composed of 2 channels: a phase contrast and a fluorescence channel. In order to import the images in BACMMAN, the import method and channels need to be configured as shown in the following screenshot. First add a second channel (right click on _Channel Images_, choose _Add Element_ and set the name for this new channel, for instance "fluo"), then set the import parameters as shown in the screenshot. For more details on the latter parameters, refer to the help of _Import Method_. 
+This dataset is composed of 2 channels: a phase contrast and a fluorescence channel. In order to import the images in BACMMAN, the import method and channels need to be configured as shown in the following screenshot. First add a second channel (right click on _Detection Channels_, choose _Add Element_ and set the name for this new channel, for instance "fluo"), then set the import parameters as shown in the screenshot. For more details on the latter parameters, refer to the help of _Import Method_. 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_channels.png)
 
 After this configuration is set, import images to BACMMAN with the command _Run>Import/re-link images_ (See step A.iii)
