@@ -11,8 +11,6 @@ This tutorial make references to the following Nature Protocol: _(link to this p
 
 4. Import the images to BACMMAN (See step A.iii) 
 
-(Note: in the version of FIJI of 19th November 2018, a bug may occur preventing from importing the image: the two channels of the image are mixed into one single channel. In that case, the image should be opened, converted to hyperstack (Image>Hyperstack>Stack to Hyperstack, set 2 channels and 250 frame), then saved as tiff (File>Save as>Tiff...)
-
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/frame1.png)
 Image taken from publicly available dataset associated with Molyso: https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1
 
