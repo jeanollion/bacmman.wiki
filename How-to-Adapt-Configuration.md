@@ -66,9 +66,11 @@ Several parameters need to be changed, related to differences with bacteria from
 3. contrast at border of bacteria is lower
 4. when a bacterium is close to the closed micro-channel end, its intensity decreases
 
-All parameter changes are detailed in the following screenshot:
+All parameter changes are detailed in the two following screenshots:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bact.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bact2.png)
+
 
 ### Segment bacteria from fluorescence images
 This dataset also contains fluorescence images allowing to detect bacteria. To work properly, the algorithm that detects fluorescent bacteria needs background around foreground bacteria signal. For that purpose we will create a new object class corresponding to extended duplicated microchannel objects and then perform the segmentation of bacteria within these objects. 
