@@ -11,8 +11,6 @@ This tutorial make references to the following Nature Protocol: _(link to this p
 
 4. Import the images to BACMMAN (See step A.iii) 
 
-(Note: in the version of FIJI of 19th November 2018, a bug may occur preventing from importing the image: the two channels of the image are mixed into one single channel. In that case, the image should be opened, converted to hyperstack (Image>Hyperstack>Stack to Hyperstack, set 2 channels and 250 frame), then saved as tiff (File>Save as>Tiff...)
-
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/frame1.png)
 Image taken from publicly available dataset associated with Molyso: https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1
 
@@ -22,15 +20,12 @@ Image taken from publicly available dataset associated with Molyso: https://zeno
 
 The images of the _Molyso dataset_ cannot be processed with the configuration provided with _dataset 1_ because visible structures on the images perturb the processing. This can be overcome by changing several parameters. 
 
-1. To deal with the highly inhomogeneous area around the closed-end of micro-channels, modify the parameters as in the following screenshot. Refer to the help of the _CropMicrochannelPhase2D_ module and modified parameters for algorithmic details. 
+1. To deal with the highly inhomogeneous area around the closed-end of micro-channels, modify the parameters as in the following screenshot. Refer to the help of the _CropMicrochannelPhase2D_ module and modified parameters for algorithmic details. The modification of the _Bound Constraint_ parameter allows dealing with a strong signal on the left side of the images of the Molyso dataset that perturb micro-channel detection.
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_t1.png)
 
-2. To deal with a strong signal on the left side of the images of the Molyso dataset that perturb micro-channel detection, as shown in the following screeshot add an additional constant crop after the _AutoflipY_. To do this, right-click on _AutoflipY_ and choose _add_, then select the _Simple Crop_ module and parametrize it as in the screeenshot: 
-![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_t2.png)
+2. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step A.iv). 
 
-3. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step A.iv). 
-
-4. After configuring the pre-processing, right-click on _BACMMAN>Configuration>Positions>xy00>Pre-processing_ and choose _Copy pipeline to template_. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Overwrite pipeline on selected positions_ option located in the same menu. 
+3. After configuring the pre-processing, click on the _Copy to template_ button. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Copy to all positions_ button. 
 
 ### Micro-channel and Bacteria segmentation
 The same algorithms and parameter as defined in dataset 1 can be used. 
@@ -71,9 +66,11 @@ Several parameters need to be changed, related to differences with bacteria from
 3. contrast at border of bacteria is lower
 4. when a bacterium is close to the closed micro-channel end, its intensity decreases
 
-All parameter changes are detailed in the following screenshot:
+All parameter changes are detailed in the two following screenshots:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bact.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bact2.png)
+
 
 ### Segment bacteria from fluorescence images
 This dataset also contains fluorescence images allowing to detect bacteria. To work properly, the algorithm that detects fluorescent bacteria needs background around foreground bacteria signal. For that purpose we will create a new object class corresponding to extended duplicated microchannel objects and then perform the segmentation of bacteria within these objects. 
@@ -82,6 +79,8 @@ This dataset also contains fluorescence images allowing to detect bacteria. To w
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_mcExt.png)
 
-2. Create Fluorescent bacteria object class: right-click on _Bacteria_ and choose _Duplicate_, set the name of the newly created object class, and put it after the extended microchannel object class (because it should be segmented afterwards), by drag and drop (or through the right click menu). Then configure it as in the following screenshot. 
+2. Create Fluorescent bacteria object class: in configuration, right click on _Object Classes_ and choose _Add Element_, set its name and configure it as in the following screenshot: 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bactFluo.png)
+
+3. Import processing pipeline. In the home tab, select the BacteriaFluo object class. From the _Import_ menu choose the _Configuration for selected object class_ command, select the configuration file from the example dataset 2 and choose the _Bacteria_ object class in order to overwrite its processing pipeline to the _BacteriaFluo_ object class of the current dataset. 
