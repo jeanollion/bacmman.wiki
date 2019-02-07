@@ -79,6 +79,8 @@ This dataset also contains fluorescence images allowing to detect bacteria. To w
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_mcExt.png)
 
-2. Create Fluorescent bacteria object class: right-click on _Bacteria_ and choose _Duplicate_, set the name of the newly created object class, and put it after the extended microchannel object class (because it should be segmented afterwards), by drag and drop (or through the right click menu). Then configure it as in the following screenshot. 
+2. Create Fluorescent bacteria object class: in configuration, right click on _Object Classes_ and choose _Add Element_, set its name and configure it as in the following screenshot: 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_bactFluo.png)
+
+3. Import processing pipeline. In the home tab, select the BacteriaFluo object class. From the _Import_ menu choose the _Configuration for selected object class_ command, select the configuration file from the example dataset 2 and choose the _Bacteria_ object class in order to overwrite its processing pipeline to the _BacteriaFluo_ object class of the current dataset. 
