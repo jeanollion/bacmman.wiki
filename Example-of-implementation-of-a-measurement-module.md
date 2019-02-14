@@ -5,7 +5,7 @@ We chose here to implement a method to estimate fluorescence in cells, as descri
 This tutorial is made for beginners in Java programming, so many basic aspects of code editing are detailed.
 For complete beginners we strongly recommend to follow a Java tutorial in order to get familiar with the basic notions such as types, variables, methods, arguments, class, interface etc... (for instance [this one](https://www.learnjavaonline.org/))
 
-More advanced programmers can simply look at the [code](https://github.com/jeanollion/fluorescence_fit/blob/master/src/main/java/fluo_fit/FluoFit.java) of the example of implementation.
+More advanced programmers can simply look at the [code](https://github.com/jeanollion/bacmman-modules-fluorescence_fit/blob/master/src/main/java/bacmman/plugins/plugins/measurements/FluorescenceFit.java) of the example of implementation.
 
 # Install
 ## Tools
