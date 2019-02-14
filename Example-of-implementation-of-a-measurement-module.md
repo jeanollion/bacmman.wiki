@@ -36,7 +36,7 @@ To add BACMMAN as a dependency for the project, add the following code in this f
         <dependency>
             <groupId>com.github.jeanollion.bacmman</groupId>
             <artifactId>bacmman-core</artifactId>
-            <version>v2.2.2</version>
+            <version>2.2.5</version>
         </dependency>
     </dependencies>
     <repositories>
