@@ -2,9 +2,13 @@
 
 [Download dataset](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7)
 
-[Images](https://zenodo.org/record/2609176/files/dataset1_images.zip?download=1)
+Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg)](https://zenodo.org/record/2609176/files/dataset1_images.zip?download=1)
 
-[Python analysis script](http://nbviewer.jupyter.org/gist/jeanollion/5b44fa1a4360b7c6555c59f757a10757?flush_cache=true)
+[Download Configuration](https://gist.github.com/jeanollion/13c39b1b63a7e6e70784c96e00266e8f)
+
+[Download R analysis script](https://gist.github.com/jeanollion/e96e1f140bd036860bfe187eab8c46c1)
+
+[Python analysis script](http://nbviewer.jupyter.org/gist/jeanollion/5b44fa1a4360b7c6555c59f757a10757?flush_cache=true), [Download](https://gist.github.com/jeanollion/5b44fa1a4360b7c6555c59f757a10757)
 
 # Dataset 2
 
