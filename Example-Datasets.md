@@ -8,6 +8,8 @@ Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg
 
 [Download R analysis script](https://gist.githubusercontent.com/jeanollion/e96e1f140bd036860bfe187eab8c46c1/raw/98d830fef46825b6f25d8616186597d776cedbac/dataset1_RScript.R?download=1)
 
+<a href="https://gist.githubusercontent.com/jeanollion/e96e1f140bd036860bfe187eab8c46c1/raw/98d830fef46825b6f25d8616186597d776cedbac/dataset1_RScript.R" download>Download R analysis script2</a>
+
 [Python analysis script](http://nbviewer.jupyter.org/gist/jeanollion/5b44fa1a4360b7c6555c59f757a10757?flush_cache=true), [Download](https://gist.github.com/jeanollion/5b44fa1a4360b7c6555c59f757a10757)
 
 # Dataset 2
