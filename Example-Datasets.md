@@ -2,6 +2,8 @@
 
 [Download dataset](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7)
 
+[Images](https://zenodo.org/record/2609176/files/dataset1_images.zip?download=1)
+
 [Python analysis script](http://nbviewer.jupyter.org/gist/jeanollion/5b44fa1a4360b7c6555c59f757a10757?flush_cache=true)
 
 # Dataset 2
