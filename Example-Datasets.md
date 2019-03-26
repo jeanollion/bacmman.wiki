@@ -1,7 +1,5 @@
 # Dataset 1
 
-[Download dataset](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7)
-
 Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg)](https://zenodo.org/record/2609176/files/dataset1_images.zip?download=1)
 
 [Download Configuration](https://gist.github.com/jeanollion/13c39b1b63a7e6e70784c96e00266e8f/archive/d18de188fa145e764570648a8f454e140de025de.zip)
