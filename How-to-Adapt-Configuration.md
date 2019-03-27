@@ -5,11 +5,11 @@ This tutorial make references to the following Nature Protocol: _(link to this p
 
 ## Create dataset
 1. Download [Molyso dataset](https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1)
-2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step A.i and A.ii)
+2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step 1A.i and 1A.ii)
 3. From the configuration tab, add a _Detection Channel_ as in the following screenshot (this has to be done prior to importation of image)
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_channel.png)
 
-4. Import the images to BACMMAN (See step A.iii) 
+4. Import the images to BACMMAN (See step 1A.iii) 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/frame1.png)
 Image taken from publicly available dataset associated with Molyso: https://zenodo.org/record/53764/files/MM_Cglutamicum_D_aceE.ome.tiff?download=1
@@ -23,7 +23,7 @@ The images of the _Molyso dataset_ cannot be processed with the configuration pr
 1. To deal with the highly inhomogeneous area around the closed-end of micro-channels, modify the parameters as in the following screenshot. Refer to the help of the _CropMicrochannelPhase2D_ module and modified parameters for algorithmic details. The modification of the _Bound Constraint_ parameter allows dealing with a strong signal on the left side of the images of the Molyso dataset that perturb micro-channel detection.
 ![](https://github.com/jeanollion/bacmman/wiki/resources/molyso/config_t1.png)
 
-2. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step A.iv). 
+2. Run the pre-processing and optionally visualize the resulting pre-processed frames (see step 1A.iv). 
 
 3. After configuring the pre-processing, click on the _Copy to template_ button. The previous modification will be saved to the template, and will thus be assigned to the next imported positions. If there are already other imported positions, the current pipeline can be overwritten through the _Copy to all positions_ button. 
 
@@ -36,7 +36,7 @@ Note that some microchannels have aberrant shapes and should be removed prior to
 
 ## Create dataset
 1. Download [dataset](https://github.com/fjug/MoMA/wiki/datasets/MoMA_preproc_example.tar.gz) and extract it.
-2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step A.i and A.ii)
+2. Create a new dataset in BACMMAN using the configuration provided for [example dataset 1](https://drive.google.com/open?id=1Rq22Goszga1E85JjzjooaiyTBjFsk2U7) (See step 1A.i and 1A.ii)
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/frame1.png)
 Image taken from the publicly available dataset associated with MoMA: https://github.com/fjug/MoMA/wiki/datasets/MoMA_preproc_example.tar.gz
@@ -46,7 +46,7 @@ Image taken from the publicly available dataset associated with MoMA: https://gi
 This dataset is composed of 2 channels: a phase contrast and a fluorescence channel. In order to import the images in BACMMAN, the import method and channels need to be configured as shown in the following screenshot. First add a second channel (right click on _Detection Channels_, choose _Add Element_ and set the name for this new channel, for instance "fluo"), then set the import parameters as shown in the screenshot. For more details on the latter parameters, refer to the help of _Import Method_. 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/moma/config_channels.png)
 
-After this configuration is set, import images to BACMMAN with the command _Run>Import/re-link images_ (See step A.iii)
+After this configuration is set, import images to BACMMAN with the command _Run>Import/re-link images_ (See step 1A.iii)
 
 ### Pre-processing
 In this case pre-processing does not need to be edited. 
