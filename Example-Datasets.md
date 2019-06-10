@@ -27,4 +27,4 @@ Screencast illustrating manual correction: [Screencast #2](https://www.github.co
 Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg)](https://zenodo.org/record/2609176/files/dataset3_images.zip?download=1)
 
 [Download Configuration](https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/archive/642107bb01a8d76d4b6d63b752a67ead89aa145d.zip)
-[Download Configuration 2](https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60)
+[Download Configuration 2](https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw)
