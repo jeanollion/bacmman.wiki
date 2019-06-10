@@ -28,4 +28,4 @@ Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg
 
 [Download Configuration](https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/archive/642107bb01a8d76d4b6d63b752a67ead89aa145d.zip)
 [Download Configuration 2](https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw)
-<a href="https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw" download="https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw">download this</a>
+<a href="https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw/bacmman-config-whole_ExampleDatasets_dataset3.json" download="https://gist.github.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw/bacmman-config-whole_ExampleDatasets_dataset3.json">download this</a>
