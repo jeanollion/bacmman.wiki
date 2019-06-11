@@ -1,6 +1,6 @@
 # Dataset 1
 
-Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg)](https://zenodo.org/record/2609176/files/dataset1_images.zip?download=1)
+Download Images: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3243468.svg)](https://zenodo.org/record/3243468/files/dataset1_images.zip?download=1)
 
 [Download Configuration (right-click and _Save Links As..._)](https://gist.githubusercontent.com/jeanollion/13c39b1b63a7e6e70784c96e00266e8f/raw/bacmman-config-whole_ExampleDatasets_dataset1.json)
 
@@ -10,7 +10,7 @@ Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg
 
 # Dataset 2
 
-Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg)](https://zenodo.org/record/2609176/files/dataset2_images.zip?download=1)
+Download Images: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3243468.svg)](https://zenodo.org/record/3243468/files/dataset2_images.zip?download=1)
 
 [Download Configuration (right-click and _Save Links As..._)](https://gist.githubusercontent.com/jeanollion/e4480aa915ff573d80524b31dc28dc1d/raw/bacmman-config-whole_ExampleDatasets_dataset2.json)
 
@@ -25,6 +25,6 @@ Screencast illustrating manual correction: [Screencast #2](https://www.github.co
 
 # Dataset 3
 
-Download Images: [![DOI](https://zenodo.org/badge/DOI/10.1234/bacmman.images.svg)](https://zenodo.org/record/2609176/files/dataset3_images.zip?download=1)
+Download Images: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3243468.svg)](https://zenodo.org/record/3243468/files/dataset3_images.zip?download=1)
 
 [Download Configuration (right-click and _Save Links As..._)](https://gist.githubusercontent.com/jeanollion/3ecfc1110d4375980fdf01ecd5429b60/raw/bacmman-config-whole_ExampleDatasets_dataset3.json)
