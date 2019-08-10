@@ -1,7 +1,7 @@
 **This page is under construction**
 
 BACMMAN allows to integrate custom modules that can be used in pre-processing and processing pipeline. This page intends to describe the different module types, how they can be implemented and how to plug them into BACMMAN
-Additionally we provide an [example of implementation](https://github.com/jeanollion/fluorescence_fit/blob/master/src/main/java/fluo_fit/FluoFit.java) and the associated [tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module).
+Additionally we provide an [example of implementation](https://github.com/jeanollion/bacmman-modules-fluorescence_fit/blob/master/src/main/java/bacmman/plugins/plugins/measurements/FluorescenceFit.java) and the associated [tutorial](https://github.com/jeanollion/bacmman/wiki/Example-of-implementation-of-a-measurement-module).
 
 # General remarks on module system
 ## Basic requirements
@@ -42,8 +42,8 @@ Secondly each object type (eg microchannel, bacteria, spots) will be processed b
 * a list of PreFilters: filters applied on each image of each frame independently.
 * a list of TrackPreFilters: filters applied on the whole image series of the parent track. 
 * the segmentation and tracking step: several pipelines are available
-** SegmentThenTrack: first a segmentation algorithm (that implements the [Segmenter interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Segmenter.java)) is applied at each frame on pre-filtered images, then all segmented objects are tracked by a [Tracker](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Tracker.java)
-** SegmentAndTrack: segmentation and tracking are performed jointly, and is managed by the tracking algorithm that implements [TrackerSegmenter interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/TrackerSegmenter.java)
+  * SegmentThenTrack: first a segmentation algorithm (that implements the [Segmenter interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Segmenter.java)) is applied at each frame on pre-filtered images, then all segmented objects are tracked by a [Tracker](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Tracker.java)
+  * SegmentAndTrack: segmentation and tracking are performed jointly, and is managed by the tracking algorithm that implements [TrackerSegmenter interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/TrackerSegmenter.java)
 * a list of postFilters: filters applied on segmented objects, frame by frame, after segmentation and before tracking
 * a list trackPostFilters: filters applied on segmented objects tracks after tracking
 
