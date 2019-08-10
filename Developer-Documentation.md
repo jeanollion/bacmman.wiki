@@ -9,7 +9,7 @@ Modules are written in Java. To be recognized by BACMMAN, a module needs to meet
 They will be automatically available in the configuration tree. 
 
 ## Parameters
-BACMMAN has its own [parameter system](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/configuration/parameters/Parameter.java). The parameters needed by a module are returned through the method _getParameters_. Here is a short description of the main parameters types:
+BACMMAN has its own [parameter system](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/configuration/parameters/Parameter.java). The parameters needed by a module are returned through the method _getParameters_. Here is a short description of the main parameters types:
 * NumberParameter: constant number, with defined number of decimal places and bounds (for BoundedNumberParameter)
 * TextParameter: prompts a string
 * ChoiceParameter: choice a string within a predefined list
@@ -28,12 +28,12 @@ Input data are 2D/3D timelapse with multiple channels and multiple positions. Ea
 ## Pre-processing
 First step is pre-processing, applied on raw input images, and the resulting images will be saved to hard drive. 
 
-Elements of the pre-processing pipeline implement the [Transformation interface](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/Transformation.java).
+Elements of the pre-processing pipeline implement the [Transformation interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Transformation.java).
 
-If a transformation implements [ConfigurableTransformation interface](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/ConfigurableTransformation.java), it has access to all frames of all channels  and all threads to be configured. After configuration it will be applied to images through the method _applyTransformation_. This method has only access to one single thread as it is run in parallel on all frames. 
+If a transformation implements [ConfigurableTransformation interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/ConfigurableTransformation.java), it has access to all frames of all channels  and all threads to be configured. After configuration it will be applied to images through the method _applyTransformation_. This method has only access to one single thread as it is run in parallel on all frames. 
 
 
-A transformation that implements [Multichannel Transformation](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/MultichannelTransformation.java) can be applied to several channel. For instance a crop transformation needs to be applied to all channels, so it needs to implement Multichannel Transformation and return _ALL_ as _OUTPUT_SELECTION_MODE_. 
+A transformation that implements [Multichannel Transformation](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/MultichannelTransformation.java) can be applied to several channel. For instance a crop transformation needs to be applied to all channels, so it needs to implement Multichannel Transformation and return _ALL_ as _OUTPUT_SELECTION_MODE_. 
 
 ## Processing
 Secondly each object type (eg microchannel, bacteria, spots) will be processed by applying its processing pipeline on the images of the parent track (for instance microchannel has no parent structure, parent track is the whole pre-processed image track, also called root track, bacteria are segmented in microchannels thus parent track is a microchannel track) 
@@ -42,8 +42,8 @@ Secondly each object type (eg microchannel, bacteria, spots) will be processed b
 * a list of PreFilters: filters applied on each image of each frame independently.
 * a list of TrackPreFilters: filters applied on the whole image series of the parent track. 
 * the segmentation and tracking step: several pipelines are available
-** SegmentThenTrack: first a segmentation algorithm (that implements the [Segmenter interface](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/Segmenter.java)) is applied at each frame on pre-filtered images, then all segmented objects are tracked by a [Tracker](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/Tracker.java)
-** SegmentAndTrack: segmentation and tracking are performed jointly, and is managed by the tracking algorithm that implements [TrackerSegmenter interface](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/TrackerSegmenter.java)
+** SegmentThenTrack: first a segmentation algorithm (that implements the [Segmenter interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Segmenter.java)) is applied at each frame on pre-filtered images, then all segmented objects are tracked by a [Tracker](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/Tracker.java)
+** SegmentAndTrack: segmentation and tracking are performed jointly, and is managed by the tracking algorithm that implements [TrackerSegmenter interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/TrackerSegmenter.java)
 * a list of postFilters: filters applied on segmented objects, frame by frame, after segmentation and before tracking
 * a list trackPostFilters: filters applied on segmented objects tracks after tracking
 
@@ -54,7 +54,7 @@ An important type of module that can be used as parameters of other processing m
 * ThresholderHisto compute a threshold from an histogram (suitable for pre-processing steps)
 
 # Multi-threading
-Convention: whether a module has access to multiple threads depends on its type: some will only have access to one single thread, other all the available threads multi-thread and a third category depending whether they implement the [MultiThreaded interface](https://github.com/jeanollion/bacmman/blob/master/src/main/java/boa/plugins/MultiThreaded.java) 
+Convention: whether a module has access to multiple threads depends on its type: some will only have access to one single thread, other all the available threads multi-thread and a third category depending whether they implement the [MultiThreaded interface](https://github.com/jeanollion/bacmman/blob/master/bacmman-core/src/main/java/bacmman/plugins/MultiThreaded.java) 
 
 ## Single-threaded module types:
 * Segmenter
