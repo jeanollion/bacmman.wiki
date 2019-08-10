@@ -19,7 +19,7 @@ BACMMAN has its own [parameter system](https://github.com/jeanollion/bacmman/blo
 
 Note that in order to help configuration:
 * a tooltip can be added to each parameter through the method `setToolTipText`. 
-* key parameters can be emphasized through the method `setEmphasized`, they will appear in bold in the configuration tree. 
+* key parameters can be emphasized through the method `setEmphasized`, they will appear in bold in the configuration tree. In the test configuration tab, only emphasized parameters will be shown in simple mode. 
 
 # Image processing pipeline
 In order to describe the different type of modules that can be plugged into BACMMAN, we describe here shorlty the processing pipeline. 
