@@ -79,6 +79,6 @@ ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
 ## Acknowledgments
 If you publish results that are based on this software, please cite: 
-L. Robert, J. Ollion, J. Robert, X. Song, I. Matic, and M. Elez, “Mutation dynamics and fitness effects followed in single cells,” Science, vol. 359, no. 6381. American Association for the Advancement of Science, pp. 1283–1286, 2018.
+[J. Ollion, L. Robert, and M. Elez, “High-throughput detection and tracking of cells and intracellular spots in mother machine experiments” Nature Protocols, 2019.](https://rdcu.be/bRSze)
 
 If while using BACMMAN, modules developed by other groups are used (as stated in the Help pop-up of the module) please also acknowledge those groups. 
