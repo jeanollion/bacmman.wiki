@@ -8,16 +8,28 @@ This feature is very useful to manage several configurations, share them. It als
 Open a dataset, choose the menu command `Import>Import/Export configuration from github server`
 It is also possible to create a dataset from a configuration located in a library: menu command `Dataset>New Dataset from github`
 
-Select a Step and a remote configuration file. 
+In the step panel select a Step:
+- Whole Configuration: allows to edit all the elements of the configuration. The whole experiment will be displayed in the `local configuration` and `remote configuration` panels
+- Pre-processing: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `local configuration` panel. Remote pre-processing pipelines will be displayed in the `remote configuration` panel
+- Processing: allows to edit processing pipeline of a given object class. When selecting an object class, its processing pipeline will be displayed in the `local configuration` panel. Remote processing pipelines will be displayed in the `remote configuration` panel. 
+
+In the remote configuration panel, choose a configuration file. 
 
 Differences between remote and local configuration appear in blue. 
 
 # Login to a user account
 Login to an account is necessary to access private configurations and to store configuration to the github server. 
 
-Create an access token with gist scope: following [theses instructions](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) except at step 7 where only gist should be selected. 
-Copy the token and paste it into the appropriate field, enter a password, and click `Save Token`. For further connection only the password will be required. It won't be stored. 
+Create an access token with gist scope: following [these instructions](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) except at step 7 where only gist should be selected. 
+Copy the token and paste it into the `token` field, enter a password in the `password` field, and click `Save Token`. 
+For further connection only the password will be required. It won't be stored locally, but remembered for the current session. 
 
-# Edit a configuration
-It is possible to drag and drop elements from the remove configuration to the local configuration. 
+# Edit a local configuration
+It is possible either:
+- to copy the remote configuration to the current configuration by clicking `copy to local`
+- to drag and drop elements from the remote configuration to the local configuration. 
 
+# Save a local configuration to the remote library
+- the 'save to remote' button will save the currently diplayed configuration to a new configuration file
+- the 'update remote' button will overwrite the currently displayed configuration to the selected remote configuration file
+Changes made in the 'remote configuration' panel cannot be saved to the remote library. 
