@@ -8,6 +8,8 @@ This feature is very useful to manage several configurations, share them. It als
 Open a dataset, choose the menu command `Import>Import/Export configuration from github server`
 It is also possible to create a dataset from a configuration located in a library: menu command `Dataset>New Dataset from github`
 
+![](https://github.com/jeanollion/bacmman/wiki/resources/gui/Import_Export_Configuration_from_Github.png)
+
 In the step panel select a Step:
 - Whole Configuration: allows to edit all the elements of the configuration. The whole experiment will be displayed in the `local configuration` and `remote configuration` panels
 - Pre-processing: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `local configuration` panel. Remote pre-processing pipelines will be displayed in the `remote configuration` panel
