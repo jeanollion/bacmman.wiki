@@ -1,4 +1,4 @@
-In order to segment and track bacteria whose aspect differ substancially from the bacteria DistNet was trained on, a training is necessary to get optimal performances. 
+In order to segment and track bacteria whose aspect differ substantially from the bacteria DistNet was trained on, a training is necessary to get optimal performances. 
 It is either possible to train DistNet from scratch or to fine-tune it. The second option requires a smaller dataset than the first one. 
 In this tutorial we will show how to extract a dataset for training with BACMMAN, and to fine-tune DistNet using *google drive* and *google colab* (that provides a free GPU). 
 
@@ -18,20 +18,21 @@ In the Home tab, right click on the `Tasks to execute` pannel and choose `Add ne
 The dataset extraction window will open; in the right pannel, select the training (and the validation) selection(s). 
 In the left panel, right click on Output file and choose a file to extract data to. It can be either a .h5 file that already contains data, or to create a new file, simply type its name, followed by .h5 extension. Unfold `Features>Feature #0`, and choose RawImage as `Feature` and selected the bacteria object class. Right-click on `Feature #0` and choose duplicate two times. In `Feature #1` choose `Labels` as feature and `Feature #2` choose `PreviousLabels`.
 
-Right-click in the `Tasks to execute` pannel and choose `Run All Tasks`
+Right-click in the `Tasks to execute` panel and choose `Run All Tasks`
 
 Dataset structure will be:
+
     .
     ├── ...
     ├── dataset1                   *train dataset name*
     │   ├── train                  *training selection name*
     │   │   ├── raw                *feature name (raw images)*
-    │   │   └── regionLabels	   *feature name (labels)*
-    │   │   └── prevregionLabels   *feature name (labels of previous cell)*
+    │   │   └── regionLabels       *feature name (labels)*
+    │   │   └── prevRegionLabels   *feature name (labels of previous cell)*
     │   ├── test                   *validation selection name*
     │   │   ├── raw                *feature name (raw images)*
-    │   │   └── regionLabels	   *feature name (labels)*
-    │   │   └── prevregionLabels   *feature name (labels of previous cell)*
+    │   │   └── regionLabels       *feature name (labels)*
+    │   │   └── prevRegionLabels   *feature name (labels of previous cell)*
     └── ...
 
 Upload the dataset file to a google drive.
