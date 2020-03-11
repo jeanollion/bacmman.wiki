@@ -16,3 +16,5 @@ The processing pipeline is the following:
 3. Bacteria are segmented and tracked in each microchannel
 
 To run step 1) and 2): from the Home tab select `Pre-Processing` & `Segment and Track` in the _Task_ panel and `Microchannels` in the _Objects_ panel. 
+
+See [this page](FineTune-DistNet) to adapt DistNet to a dataset
