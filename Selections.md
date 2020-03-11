@@ -12,10 +12,10 @@ To illustrate the benefit of using selections, consider our work in Robert et al
 Using R, we created a selection corresponding to slowly growing cells, displayed this selection on kymographs in BACMMAN for visual inspection, and corrected any segmentation or tracking errors. Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data. 
 They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors. 
 They can therefore reduce, by several orders of magnitude, the time required for manual editing. 
-More generally, selections are a useful tool for facilitating the understanding of specific behavior observed in rare cells, which can be selected and visualized easily.
+More generally, selections are a useful tool for facilitating the understanding of specific behaviour observed in rare cells, which can be selected and visualized easily.
 (from Ollion et al. 2019, Nature Protocols)gi
 
-Selection also allow to visualize simultaneousely elements from several object classes. 
+Selection also allow to visualize simultaneously elements from several object classes. 
 
 # Create Selections
 All the selections of the current dataset are automatically saved in the database and will appear in the list of the Selections panel.
@@ -34,7 +34,7 @@ Commands are also available on right-click on a Selection.
 
 Alternatively, selection containing all the elements contained in a parent track can be generated automatically: 
 e.g.: in order to create a selection of bacteria: select a microchannel in the `Segmentation & Tracking Results`panel; from the right-click menu, choose `Create Selection > Bacteria`. 
-A selection named Microchannels (or the name of the selected object class) will be created (if a selection with the same named was already existing, it will be cleared)
+A selection named *Microchannels* (or the name of the selected object class) will be created (if a selection with the same named was already existing, it will be cleared)
 The selection will be automatically displayed. 
 This command can also be performed on several microchannels at the same time, or on a whole position.
 
