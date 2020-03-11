@@ -41,11 +41,11 @@ This command can also be performed on several microchannels at the same time, or
 Set operations on several selections are available through right-click on selection(s).
 
 ## From R
-See [this notebook](link) 
+See [this notebook](https://gist.githubusercontent.com/jeanollion/e96e1f140bd036860bfe187eab8c46c1/raw/dataset1_RScript.R) 
 After exporting selections: from the `Data browsing` tab, click on the `Reload Selections` button in the `Selections` panel.
 
 ## From Pandas
-See [this notebook](link). We also provide a [python package](link) that contains useful function to interact with BACMMAN from pandas
+See [this notebook](https://gist.github.com/jeanollion/5b44fa1a4360b7c6555c59f757a10757/raw/dataset1_python.ipynb). We also provide a [python package](https://github.com/jeanollion/PyBacmman) that contains useful function to interact with BACMMAN from pandas
 
 # Naviguate Selections
 To navigate a selection, right-click on the selection and select Enable Navigation. 

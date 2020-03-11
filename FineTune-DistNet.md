@@ -20,6 +20,20 @@ In the left panel, right click on Output file and choose a file to extract data 
 
 Right-click in the `Tasks to execute` pannel and choose `Run All Tasks`
 
+Dataset structure will be:
+    .
+    ├── ...
+    ├── dataset1                   *train dataset name*
+    │   ├── train                  *training selection name*
+    │   │   ├── raw                *feature name (raw images)*
+    │   │   └── regionLabels	   *feature name (labels)*
+    │   │   └── prevregionLabels   *feature name (labels of previous cell)*
+    │   ├── test                   *validation selection name*
+    │   │   ├── raw                *feature name (raw images)*
+    │   │   └── regionLabels	   *feature name (labels)*
+    │   │   └── prevregionLabels   *feature name (labels of previous cell)*
+    └── ...
+
 Upload the dataset file to a google drive.
 
 # Fine-tune DistNet
@@ -27,4 +41,4 @@ Open [this notebook](link to notebook), create a local copy by choosing Copy Not
 Follow the instructions on the notebook to perform fine-tuning. 
 
 Download the model, unzip it and replace the previous version. 
-See [this page](DistNet) for prediction with DistNet in BACMMAN. 
+See [this page](Deep-Bacteria-Segmentation-and-Tracking-with-DistNet) for prediction with DistNet in BACMMAN. 
