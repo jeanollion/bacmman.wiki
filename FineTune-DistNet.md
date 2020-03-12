@@ -48,4 +48,4 @@ Open [this notebook](link to notebook), create a local copy by choosing Copy Not
 Follow the instructions on the notebook to perform fine-tuning. 
 
 Download the model, unzip it and replace the previous version. 
-See [this page](Deep-Bacteria-Segmentation-and-Tracking-with-DistNet) for prediction with DistNet in BACMMAN. 
+See [this page](DistNet) for prediction with DistNet in BACMMAN. 
