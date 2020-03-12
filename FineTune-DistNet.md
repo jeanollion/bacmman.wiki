@@ -44,7 +44,8 @@ Dataset structure will be:
 Upload the dataset file to a google drive.
 
 # Fine-tune DistNet
-Open [this notebook](link to notebook), create a local copy by choosing Copy Notebook from the File menu. 
+[![Open thie notebook In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/gist/jeanollion/35d900c8b5eec39f4cb0b4531c74a514/finetune_distnet.ipynb)
+Create a local copy by choosing Copy Notebook from the File menu. 
 Follow the instructions on the notebook to perform fine-tuning. 
 
 Download the model, unzip it and replace the previous version. 
