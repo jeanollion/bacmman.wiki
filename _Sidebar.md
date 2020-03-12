@@ -4,7 +4,7 @@
 * [Example Datasets](Example-Datasets)
 * [Selections](Selections)
 * DistNet:
-  * [Using DistNet](Deep-Bacteria-Segmentation-and-Tracking-with-DistNet)
+  * [Using DistNet](DistNet)
   * [Adapt DistNet](FineTune-DistNet)
 * [Adapt configuration](How-to-Adapt-Configuration)
 * Extend BACMMAN
