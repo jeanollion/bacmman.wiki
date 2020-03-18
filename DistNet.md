@@ -2,7 +2,7 @@
 
 # Deep Bacteria Segmentation and Tracking with DistNet: Bacmman Module
 
-_link to DistNet paper_
+This tutorial is based on the work described in [this publication](https://arxiv.org/abs/2003.07790)
 
 ## Download example dataset and configure
 1. If necessary, [install bacmman](Installation).
