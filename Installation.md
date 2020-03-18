@@ -29,7 +29,7 @@ The corresponding version of cuda (10.1 for tf-1.15.0) and cudnn have to be inst
 To enable GPU support, activate the update site: `BACMMAN-DL-GPU`. To do so:
 - From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
 - Click _Manage Update Sites_ , then _Add_ , then:
-  * enter name: `BACMMAN-DL-GPU` 
+  * enter name: `TF-GPU` 
   * enter url: `https://sites.imagej.net/Tfgpu` 
 - click somewhere, then _Close_, then _Apply Changes_
 
