@@ -1,3 +1,4 @@
+DistNet is described in [this publication](https://arxiv.org/abs/2003.07790). 
 In order to segment and track bacteria whose aspect differ substantially from the bacteria DistNet was trained on, a training is necessary to get optimal performances. 
 It is either possible to train DistNet from scratch or to fine-tune it. The second option requires a smaller dataset than the first one. 
 In this tutorial we will show how to extract a dataset for training with BACMMAN, and to fine-tune DistNet using *google drive* and *google colab* (that provides a free GPU). 
