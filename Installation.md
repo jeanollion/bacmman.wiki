@@ -23,7 +23,7 @@ Since version 3.0.0 , bacmman ships with deep learning modules.
 The execution is done by libtensorflow (n.b.: a dl4j was also implemented but not shipped currently), and the default version as of march 2020 is tensorflow 1.15.0. 
 A previous version of tensorflow can also be used, as long as the saved model are compatible with it. 
 
-The corresponding version of cuda (10.1 for tf-1.15.0) and cudnn have to be installed. 
+The corresponding version of cuda (10.0 for tf-1.15.0) and cudnn have to be installed. 
 
 ## Install from FIJI:
 To enable GPU support, activate the update site: `BACMMAN-DL-GPU`. To do so:
