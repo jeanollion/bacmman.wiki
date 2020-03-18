@@ -37,3 +37,4 @@ To enable GPU support, activate the update site: `BACMMAN-DL-GPU`. To do so:
 In the pom.xml file of the bacmmen-tf module: 
 * enable the exclusion to the dependency to libtensorflow_jni 
 * enable the dependency to libtensorflow_jni_gpu
+* run the maven command: `mvn clean dependency:copy-dependencies package`
