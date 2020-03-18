@@ -30,7 +30,7 @@ To enable GPU support, activate the update site: `BACMMAN-DL-GPU`. To do so:
 - From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
 - Click _Manage Update Sites_ , then _Add_ , then:
   * enter name: `BACMMAN-DL-GPU` 
-  * enter url: `https://sites.imagej.net/BACMMAN-DL-GPU` 
+  * enter url: `https://sites.imagej.net/Tfgpu` 
 - click somewhere, then _Close_, then _Apply Changes_
 
 ## Install from command line:
