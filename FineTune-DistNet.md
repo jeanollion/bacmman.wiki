@@ -21,7 +21,7 @@ In the Home tab, right click on the `Tasks to execute` pannel and choose `Add ne
 <img src="https://github.com/jeanollion/bacmman/wiki/resources/gui/extract_ds_task.png" alt="drawing" width="500"/>
 
 The dataset extraction window will open; in the right pannel, select the training (and the validation) selection(s). 
-In the left panel, right click on Output file and choose a file to extract data to. It can be either a .h5 file that already contains data, or to create a new file, simply type its name, followed by .h5 extension. Unfold `Features>Feature #0`, and choose RawImage as `Feature` and selected the bacteria object class. Right-click on `Feature #0` and choose duplicate two times. In `Feature #1` choose `Labels` as feature and `Feature #2` choose `PreviousLabels`.
+In the left panel, right click on Output file and choose a file to extract data to. It can be either a .h5 file that already contains data, or to create a new file, simply type its name, followed by .h5 extension. Unfold `Features>Feature #0`, and choose `RawImage` as `Feature` and selected the bacteria object class. Right-click on `Feature #0` and choose duplicate two times. In `Feature #1` choose `Labels` as feature and `Feature #2` choose `PreviousLabels`.
 
 <img src="https://github.com/jeanollion/bacmman/wiki/resources/gui/extract_ds.png" alt="drawing" width="500"/>
 
