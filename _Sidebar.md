@@ -3,6 +3,7 @@
 * [Installation](Installation)
 * [Example Datasets](Example-Datasets)
 * [Selections](Selections)
+* [Configuration Library](Edit-and-manage-configuration-with-Github)
 * [FAQ](FAQ)
 * DistNet:
   * [Using DistNet](DistNet)
