@@ -49,6 +49,7 @@ Each line corresponds to a segmented object at a given frame and each column cor
 ## Interplay between statistical analysis and image visualization
 During data analysis through R or Pandas a fraction of objects (i.e. cells, intracellular spots...) having interesting characteristics can be identified from the whole dataset. Such sub-populations of objects (termed _selections_) generated from R or Pandas can easily be browsed in BACMMAN allowing their visualization and/or editing if necessary.
 This allows to visualize / edit only a fraction of the whole dataset. 
+See the [selection](Selections) page for more details. 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/selection.png)
 
