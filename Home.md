@@ -81,4 +81,7 @@ ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 If you publish results that are based on this software, please cite: 
 [J. Ollion, L. Robert, and M. Elez, “High-throughput detection and tracking of cells and intracellular spots in mother machine experiments” Nature Protocols, 2019.](https://rdcu.be/bRSze)
 
+If you use DistNet module, please cite: 
+[J. Ollion and C. Ollion, “DistNet: Deep Tracking by displacement regression: application to bacteria growing in the Mother Machine“ International Conference on Medical image computing and computer-assisted intervention, 2020.](https://arxiv.org/abs/2003.07790)
+
 If while using BACMMAN, modules developed by other groups are used (as stated in the Help pop-up of the module) please also acknowledge those groups. 
