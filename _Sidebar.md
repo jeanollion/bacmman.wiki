@@ -3,6 +3,7 @@
 * [Installation](Installation)
 * [Example Datasets](Example-Datasets)
 * [Selections](Selections)
+* [FAQ](FAQ)
 * DistNet:
   * [Using DistNet](DistNet)
   * [Adapt DistNet](FineTune-DistNet)
