@@ -1,6 +1,6 @@
 **Page under construction**
 
-Bacmman offers the possibility to manage a configuration library stored on [github.com](https://github.com/) as [gists](https://help.github.com/en/enterprise/2.13/user/articles/about-gists), that can be either public or private. 
+Bacmman offers the possibility to manage a configuration library stored on [github.com](https://github.com/) as [gists](https://help.github.com/en/enterprise/2.13/user/articles/about-gists), that can be either public or private. Public configuration can be accessed without password, only using the username of the github account where configuration are stored. 
 
 This feature is very useful to manage several configurations, share them. It also allows to copy part of a configuration (such as pre-processing, or the processing pipeline of an object class) into an existing configuration. 
 
@@ -35,3 +35,6 @@ It is possible either:
 - the 'save to remote' button will save the currently diplayed configuration to a new configuration file
 - the 'update remote' button will overwrite the currently displayed configuration to the selected remote configuration file
 Changes made in the 'remote configuration' panel cannot be saved to the remote library. 
+
+# Create a dataset using a configuration file stored in the library
+In the `Dataset` menu choose `New Dataset from Github`, and select a configuration.
