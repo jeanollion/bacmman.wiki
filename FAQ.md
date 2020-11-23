@@ -1,11 +1,14 @@
 # Frequently Asked Questions
 
-### I. I segmented bacteria using on channel (e.g. phase-contrast), how can I compute the mean intensity of another channel (e.g. GFP) within the segmented bacteria ?
+### I. I segmented bacteria using a given detection channel (e.g. phase-contrast), how can I compute the mean intensity of another detection channel (e.g. GFP) within the segmented bacteria ?
 
-You first need to create an object class associated to the other channel (called here `GFP`). This object class doesn't need to contain a processing pipeline.
+You first need to create an object class associated to the other detection channel (called here `GFP`). This object class doesn't need to contain a processing pipeline.
 
-Then add the measurement `ObjectFeatures`, for the parameter `Object class` select the object class of the segmented bacteria. 
-Right-click on the Features parameter and add a feature, select the feature called `Mean`. Select the `GFP` object class for the `Intensity` parameter of the feature.  
+Then add the measurement `ObjectFeatures` and configure it: 
+- for the parameter `Object class` select the object class of the segmented bacteria. 
+- Right-click on the `Features` parameter and add a feature, select the feature called `Mean`. 
+- Within the parameters of the feature select the `GFP` object class for the `Intensity` parameter.  
+
 You can add several features that will be computed within the Bacteria object class (e.g. maximum intensity, SNR, length, area etc...).
 
 ### II. Can I measure the mean gradient magnitude within an object ? 
