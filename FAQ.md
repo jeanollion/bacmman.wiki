@@ -13,3 +13,7 @@ You can add several features that will be computed within the Bacteria object cl
 
 ### II. Can I measure the mean gradient magnitude within an object ? 
 If you want to perform an intensity measurement on an channel after applying pre-filters (such as gradient magnitude): follow the answer to I., then add and element to the `Pre-Filters` parameter, choose `ImageFeature` then `Gradient`.
+
+### III. Two measurements appear in red in the configuration panel but they both are well configured
+This means both measurement have the same target object class and the same output name (column name in the output file), in other words they cannot be distinguished in the output file. 
+You need to either change the target object class, or the name; the latter can usually be changed by a parameter of the measurement module.
