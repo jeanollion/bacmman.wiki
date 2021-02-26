@@ -46,7 +46,7 @@ Upload the dataset file to a google drive.
 
 # Fine-tune DistNet
 Open this notebook In Colab: [![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/19Rvx9qZ7dCltNBXyX0DcNI7uuHSXqVPP)
-Create a local copy by choosing Copy Notebook from the File menu. 
+Create a local copy by choosing `Copy Notebook` from the `File` menu. 
 Follow the instructions on the notebook to perform fine-tuning. 
 
 Download the model, unzip it and replace the previous version. 
