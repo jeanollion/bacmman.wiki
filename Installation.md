@@ -53,8 +53,8 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
 - click somewhere, then _Close_, then _Apply Changes_
 
 ### Install from command line:
-In the pom.xml file of the bacmman module, set the `tensorflow.version` property to 2
-Run the maven command: `mvn clean dependency:copy-dependencies package`
+- In the pom.xml file of the bacmman module, set the `tensorflow.version` property to 2
+- Run the maven command: `mvn clean dependency:copy-dependencies package`
 
 ## Tensorflow 2.x (GPU)
 Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
