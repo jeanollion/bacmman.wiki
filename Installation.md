@@ -18,23 +18,57 @@ Requires Git and Maven 3 and Java 8 or further. Run the following bash commands 
 5. `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 6. for windows users:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 
-# GPU support
-Since version 3.0.0 , bacmman ships with deep learning modules. 
-The execution is done by libtensorflow (n.b.: a dl4j was also implemented but not shipped currently), and the default version as of march 2020 is tensorflow 1.15.0. 
+# Deep Learning
+
+## GPU support for Tensorflow 1.x
+Since version 3.0.0 , bacmman ships with deep learning modules that run with tensorflow 1.x. 
+The execution is done by `libtensorflow`, and the default version as of march 2020 is tensorflow 1.15.0. 
 A previous version of tensorflow can also be used, as long as the saved model are compatible with it. 
 
 The corresponding version of cuda (10.0 for tf-1.15.0) and cudnn (v7.6.5 for cuda 10.0) have to be installed. 
 
-## Install from FIJI:
-To enable GPU support, activate the update site: `BACMMAN-DL-GPU`. To do so:
+### Install from FIJI:
+To enable GPU support, activate the update site: `TF-GPU`. To do so:
 - From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
 - Click _Manage Update Sites_ , then _Add_ , then:
   * enter name: `TF-GPU` 
   * enter url: `https://sites.imagej.net/Tfgpu` 
 - click somewhere, then _Close_, then _Apply Changes_
 
-## Install from command line:
-In the pom.xml file of the bacmmen-tf module: 
+### Install from command line:
+In the pom.xml file of the bacmman-tf1 module: 
 * enable the exclusion to the dependency to libtensorflow_jni 
 * enable the dependency to libtensorflow_jni_gpu
-* run the maven command: `mvn clean dependency:copy-dependencies package`
+Run the maven command: `mvn clean dependency:copy-dependencies package`
+
+## Tensorflow 2.x (CPU)
+Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
+
+### Install from FIJI:
+After having installed bacmman, restart FIJI and activate the update site: `BACMMAN-DL`. To do so:
+- From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
+- Click _Manage Update Sites_ , then _Add_ , then:
+  * enter name: `BACMMAN-DL` 
+  * enter url: `https://sites.imagej.net/BACMMAN-DL` 
+- click somewhere, then _Close_, then _Apply Changes_
+
+### Install from command line:
+In the pom.xml file of the bacmman module, set the `tensorflow.version` property to 2
+Run the maven command: `mvn clean dependency:copy-dependencies package`
+
+## Tensorflow 2.x (GPU)
+Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
+Cuda 11.0 and cudnn 8.x have to be installed. 
+
+### Install from FIJI:
+After having installed bacmman, restart FIJI and activate the update site: `BACMMAN-DL-GPU`. To do so:
+- From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
+- Click _Manage Update Sites_ , then _Add_ , then:
+  * enter name: `BACMMAN-DL-GPU` 
+  * enter url: `https://sites.imagej.net/BACMMAN-DL-GPU` 
+- click somewhere, then _Close_, then _Apply Changes_
+
+### Install from command line:
+- In the pom.xml file of the bacmman module set the `tensorflow.version` property to 2
+- In the pom.xml file of the bacmman-tf2 module set the `javacpp.platform.extension` property to `-gpu`
+- Run the maven command: `mvn clean dependency:copy-dependencies package`
