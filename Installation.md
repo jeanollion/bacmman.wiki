@@ -51,6 +51,7 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
   * enter name: `BACMMAN-DL` 
   * enter url: `https://sites.imagej.net/BACMMAN-DL` 
 - click somewhere, then _Close_, then _Apply Changes_
+- Restart FIJI. 
 
 ### Install from command line:
 - In the pom.xml file of the bacmman module, set the `tensorflow.version` property to 2
@@ -67,6 +68,7 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
   * enter name: `BACMMAN-DL-GPU` 
   * enter url: `https://sites.imagej.net/BACMMAN-DL-GPU` 
 - click somewhere, then _Close_, then _Apply Changes_
+- Restart FIJI. 
 
 ### Install from command line:
 - In the pom.xml file of the bacmman module set the `tensorflow.version` property to 2
