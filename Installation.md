@@ -20,7 +20,7 @@ Requires Git and Maven 3 and Java 8 or further. Run the following bash commands 
 
 # Deep Learning
 
-**Warning: you need to choose either Tensorflow 1x or 2x, and either GPU or CPU version.**
+**Warning: you need to choose either Tensorflow 1x or 2x, and either GPU or CPU version. Note that GPU versions not available for MACOSX**
 
 **If you are not sure whether your machine has a GPU, install the CPU version to start.**
 
@@ -41,6 +41,7 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
 - Run the maven command: `mvn clean dependency:copy-dependencies package`
 
 ## Tensorflow 2.x (GPU)
+**Only for Linux and Windows**
 Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
 [Cuda 11.0](https://developer.nvidia.com/cuda-downloads) and [cudnn 8.x](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html) have to be installed. 
 
@@ -59,6 +60,7 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
 - Run the maven command: `mvn clean dependency:copy-dependencies package`
 
 ## GPU support for Tensorflow 1.x (LEGACY)
+**Only for Linux and Windows**
 Since version 3.0.0 , bacmman ships with deep learning modules that run with tensorflow 1.x. 
 The execution is done by `libtensorflow`, and the default version as of march 2020 is tensorflow 1.15.0. 
 A previous version of tensorflow can also be used, as long as the saved model are compatible with it. 
