@@ -2,7 +2,7 @@
 
 Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/screencast/install.webm) showing the installation process
 
-1. Download and install [FIJI 64-bit](https://imagej.net/software/fiji/downloads) version. 
+1. Download and install <a href="https://imagej.net/software/fiji/downloads" target="_blank" rel="noopener">FIJI 64-bit</a>. 
 2. Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
 3. Restart Fiji.
 4. Choose _Help_ > _Update…_, click _Advanced Mode_ then click _Manage update sites_. Tick the check-boxes next to _BACMMAN_ and _ImageScience_, then click _Close and Apply Changes_. 
