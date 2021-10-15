@@ -13,6 +13,7 @@ Press `F1` to display all the shortcuts (`F1` to hide them).
 ### Splitting
 Semi-automatic splitting requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
+
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_splitter.png" height="250" />
 
 - Select one or several segmented object. 
@@ -45,7 +46,9 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 ### Post-Filtering
 User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
 Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
+
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_post_filters.png" height="250" />
+
 - Select one or several segmented objects
 - Press `ctrl + F`
 <p>
