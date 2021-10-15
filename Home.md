@@ -21,10 +21,11 @@ BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it
 ## Automatic pre-processing
 BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. This allows configuring different pipelines that are adapted to different types of images.
 
-| Raw images |  | Pre-processed images |
-| :---:         |     :---:      |          :---: |
-| <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180">   | <img src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" width="50">     | <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150">    |
-
+<p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150"/>
+</p>
 
 ## Automatic Segmentation and tracking
 BACMMAN can segment and track bacteria and intracellular spots. For that purpose different modules are available and can be configured in the GUI.
