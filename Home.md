@@ -23,7 +23,7 @@ BACMMAN contains various modules for automatic cropping, rotation, flipping, reg
 
 | Raw images |  | Pre-processed images |
 | :---:         |     :---:      |          :---: |
-| <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180">   | <img src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.jpg" width="50">     | <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150">    |
+| <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180">   | <img src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" width="50">     | <img src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150">    |
 
 
 ## Automatic Segmentation and tracking
