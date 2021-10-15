@@ -32,7 +32,7 @@ BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it
 BACMMAN contains various modules for automatic cropping, rotation, flipping, registration etc.. for both phase-contrast images and fluorescence images. This allows configuring different pipelines that are adapted to different types of images.
 
 <p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="180"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/phase_raw.png" height="170"/>
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50"/>
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/phase_preProcessed.png" height="150"/>
 </p>
