@@ -3,7 +3,7 @@
 To edit segmentation and tracking:
 - Open a Kymograph
 - Set the object class you wish to edit as interactive structure.
-- After Splitting / Merging / Region creation: check and update [tracking links](Data-Curation#Tracking-Links).
+- Tracking links can be affected by curation of segmentation (Splitting / Merging / Region creation): always remember check and [correct them](Data-Curation#Tracking-Links).
 
 Press `F1` to display all the shortcuts (`F1` to hide them).
 
@@ -26,16 +26,27 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 - Press `ctrl + C` to segment the objects: they will be displayed in yellow. New objects cannot be created in areas where objects are already created.
 - Press `C` to select the previous tool.
 
+### Post-Filtering
+User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
+- Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
+- Select one or several segmented objects
+- Press `ctrl + F`
+
 ## Manual Curation
 
 ### Splitting
-To split a segmented region simply draw a line using the `freehand line tool` that cuts an object while holding `ctrl` key.
-If the line allows to define two regions, they will be created and displayed in yellow.
+To split a segmented region: 
+- Draw a line using the `freehand line tool` that cuts an object into two parts 
+- Holding `ctrl` key before releasing the mouse button.
+- If the line allows to define two distinct regions, they will be created and displayed in yellow.
 
 ### Creation
-To create a segmented region _de novo_, simply draw its contours using the `freehand line tool` while holding `ctrl + shift` keys.
-The contour should be closed or closed by another segmented region.
-The segmented object will be displayed in yellow.  
+To create a segmented region _de novo_: 
+- Draw its contours using the `freehand line tool`, the `ellipse tool` or the `oval tool`,
+- Hold `ctrl + shift` keys before releasing the mouse button. 
+- The contour should be closed or closed by another segmented region.
+- The segmented object will be displayed in yellow.  
+- To create segmented regions and merge them directly with existing segmented regions that are in contact, Hold `shift` instead of `ctrl + shift`. 
 
 ### Merging
 - Select several segmented objects
@@ -43,7 +54,17 @@ The segmented object will be displayed in yellow.
 
 Merging is performed frame-wise, so segmented object from several frames can be selected.
 
-### Tracking Links
+### Deletion
+- Select one or several segmented objects
+- Press `ctrl + D`
+- Deletion is performed frame-wise, so segmented object from several frames can be selected.
+
+### Pruning: 
+- Select a segmented object 
+- Press `ctrl + P`
+- The selected object as well as all linked objects (at next frames) will be deleted
+
+## Tracking Links
 
 Select several segmented objects from several frames:
 - press `ctrl + L` to link them
