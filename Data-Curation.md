@@ -7,8 +7,9 @@ To edit segmentation and tracking:
 
 Press `F1` to display all the shortcuts (`F1` to hide them).
 
+***
 ## Semi-automatic Curation of Segmentation
-
+***
 ### Splitting
 Semi-automatic splitting requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
@@ -22,6 +23,7 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split2.png" height="150" />
 </p>
 
+***
 ### Creation
 Semi-automatic segmentation requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to create segmented objects from user-defined points.
@@ -37,19 +39,24 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 </p>
 
 
+***
 ### Post-Filtering
 User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
 - Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
 - Select one or several segmented objects
 - Press `ctrl + F`
 <p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter1.png" height="150" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter2.png" height="150" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter1.png" height="150"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter2.png" height="150"/>
 </p>
-_in this example the applied post-filter is a *binary close* filter that removes invaginations_
+in this example the applied post-filter is a **binary close** filter that removes invaginations
+
+***
+
 ## Manual Curation
 
+***
 ### Splitting
 To split a segmented region: 
 - Draw a line using the `freehand line tool` that cuts an object into two parts 
@@ -61,6 +68,7 @@ To split a segmented region:
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/splitM2.png" height="150" />
 </p>
 
+***
 ### Creation
 To create a segmented region _de novo_: 
 - Draw its contours using the `freehand line tool`, the `ellipse tool` or the `oval tool`,
@@ -74,6 +82,7 @@ To create a segmented region _de novo_:
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/segM2.png" height="150" />
 </p>
 
+***
 ### Merging
 - Select several segmented objects
 - Press `ctrl + M`
@@ -85,6 +94,7 @@ To create a segmented region _de novo_:
 
 Merging is performed frame-wise, so segmented object from several frames can be selected.
 
+***
 ### Deletion
 - Select one or several segmented objects
 - Press `ctrl + D`
@@ -95,13 +105,15 @@ Merging is performed frame-wise, so segmented object from several frames can be 
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/delete.png" height="150" />
 </p>
 
+***
 ### Pruning: 
 - Select a segmented object 
 - Press `ctrl + P`
 - The selected object as well as all linked objects (at next frames) will be deleted
 
+***
 ## Tracking Links
-
+***
 Select several segmented objects from several frames:
 - press `ctrl + L` to link them
 - press `ctrl + U` to unlink them
