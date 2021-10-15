@@ -9,7 +9,7 @@ Press `F1` to display all the shortcuts (`F1` to hide them).
 
 ***
 ## Semi-automatic Curation of Segmentation
-***
+
 ### Splitting
 Semi-automatic splitting requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
@@ -56,7 +56,6 @@ in this example the applied post-filter is a **binary close** filter that remove
 
 ## Manual Curation
 
-***
 ### Splitting
 To split a segmented region: 
 - Draw a line using the `freehand line tool` that cuts an object into two parts 
@@ -113,7 +112,7 @@ Merging is performed frame-wise, so segmented object from several frames can be 
 
 ***
 ## Tracking Links
-***
+
 Select several segmented objects from several frames:
 - press `ctrl + L` to link them
 - press `ctrl + U` to unlink them
