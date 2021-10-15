@@ -1,12 +1,22 @@
 # **BACMMAN: BACteria in Mother Machine Analyzer**
-is a software allowing fast and reliable automated image analysis of high-throughput 2D/3D time-series images from mother machine experiments.
-The [mother machine](https://www.cell.com/current-biology/fulltext/S0960-9822(10)00524-5) is a very popular microfluidic device allowing investigating biological processes in bacteria at the single-cell level.
+is a software allowing fast and reliable automated image analysis of high-throughput 2D/3D time-series multi-position microscopy images. 
 
 # Which data can be processed by BACMMAN ?
 
-BACMMAN was designed to analyse data from Mother machine experiments. BACMMAN can segment and track bacteria imaged either in phase-contrast or in fluorescence, as well as segment and track intracellular spots. The intracellular spots can be for instance DNA replication errors, i.e. mismatches which is the case of the data from [Robert et al. Mutation dynamics and fitness effects followed in single cells, Science 2018](http://science.sciencemag.org/content/359/6381/1283). Here, we provide three examples of different datasets analysed by BACMMAN from that publication. To download this data see [Example Datasets](Example-Datasets).
-However, BACMMAN is very modular and  can easily be adapted to analyze other kinds of data. For this, new pre-processing, segmentation, tracking and measurements modules can be developed and easily plugged-in. As an example we provide in the [Developer Documentation](/Developer-Documentation) a [tutorial](Example-of-implementation-of-a-measurement-module) on how to develop a new measurement module and how to plug it into BACMMAN.
+## Mother Machine data
+
+BACMMAN was initially designed to analyse data from Mother machine experiments.
+The [mother machine](https://www.cell.com/current-biology/fulltext/S0960-9822(10)00524-5) is a very popular microfluidic device allowing investigating biological processes in bacteria at the single-cell level.
+BACMMAN can segment and track bacteria imaged either in phase-contrast or in fluorescence, as well as segment and track intracellular spots. The intracellular spots can be for instance DNA replication errors, i.e. mismatches which is the case of the data from [Robert et al. Mutation dynamics and fitness effects followed in single cells, Science 2018](http://science.sciencemag.org/content/359/6381/1283). Here, we provide three examples of different datasets analysed by BACMMAN from that publication. To download this data see [Example Datasets](Example-Datasets).
+
+## Other microscopy data
+However, BACMMAN is very modular and  can easily be adapted to analyze other kinds of data. 
+For this, new pre-processing, segmentation, tracking and measurements modules can be developed and easily plugged-in. As an example we provide in the [Developer Documentation](/Developer-Documentation) a [tutorial](Example-of-implementation-of-a-measurement-module) on how to develop a new measurement module and how to plug it into BACMMAN.
 Also we provide a tutorial showing how [to adapt an existing configuration to other datasets](How-to-Adapt-Configuration) using two publicly available datasets from other labs.
+
+See for instance [TaLiSSman (TrAnsmitted LIght Stack SegMentAtioN)](https://github.com/jeanollion/TaLiSSman/) a deep neural network based method to segment bacteria imaged in transmitted light, that runs in BACMMAN. 
+
+
 BACMMAN relies on [bioformat](https://www.openmicroscopy.org/bio-formats/) so it can in principle use all supported formats.
 
 ## Fluorescence Images
