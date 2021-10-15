@@ -13,6 +13,7 @@ Press `F1` to display all the shortcuts (`F1` to hide them).
 ### Splitting
 Semi-automatic splitting requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_splitter.png" height="250" />
 
 - Select one or several segmented object. 
 - Press `ctrl + S` to split.
@@ -28,6 +29,8 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 Semi-automatic segmentation requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to create segmented objects from user-defined points.
 
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_seg.png" height="250" />
+
 - Press `C` to select the `multi-point tool`
 - Click on the center of objects
 - Press `ctrl + C` to segment the objects: they will be displayed in yellow. New objects cannot be created in areas where objects are already created.
@@ -38,11 +41,11 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split2.png" height="150" />
 </p>
 
-
 ***
 ### Post-Filtering
 User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
-- Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
+Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_post_filters.png" height="250" />
 - Select one or several segmented objects
 - Press `ctrl + F`
 <p>
@@ -61,6 +64,7 @@ To split a segmented region:
 - Draw a line using the `freehand line tool` that cuts an object into two parts 
 - Holding `ctrl` key before releasing the mouse button.
 - If the line allows to define two distinct regions, they will be created and displayed in yellow.
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/menu_freehand.png" height="75" />
 <p>
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/splitM1.png" height="150" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
@@ -75,6 +79,10 @@ To create a segmented region _de novo_:
 - The contour should be closed or closed by another segmented region.
 - The segmented object will be displayed in yellow.  
 - To create segmented regions and merge them directly with existing segmented regions that are in contact, Hold `shift` instead of `ctrl + shift`. 
+<p>
+<img align="top" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/menu_oval.png" height="100" />
+<img align="top" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/menu_freehand.png" height="75" />
+</p>
 <p>
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/segM1.png" height="150" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
