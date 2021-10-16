@@ -7,7 +7,8 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 3. Restart Fiji.
 4. Choose _Help_ > _Update…_, click _Advanced Mode_ then click _Manage update sites_. Tick the check-boxes next to _BACMMAN_ and _ImageScience_, then click _Close and Apply Changes_. 
 5. Restart FIJI. 
-6. From the plugin menu run the _BACMMAN_>_BACteria in Mother Machine ANalyzer_ command. 
+6. Optional : to use modules that rely on deep learning, install deep learning update site (see below)
+7. From the plugin menu run the _BACMMAN_>_BACteria in Mother Machine ANalyzer_ command. 
 
 # Install from command line
 Requires Git and Maven 3 and Java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
@@ -20,9 +21,8 @@ Requires Git and Maven 3 and Java 8 or further. Run the following bash commands 
 
 # Deep Learning
 
-**By default BACMMAN uses Tensorflow 2x (see below for Tensorflow 1x support). You need to choose and either GPU or CPU version. Note that GPU versions are not available for MACOSX**
-
-**If you are not sure whether your machine has a GPU, install the CPU version to start.**
+**By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MACOSX**
+Legacy Tensorflow 1x versions are provided below but not supported anymore. 
 
 ## Tensorflow 2.x (CPU)
 Since version 3.1.0, bacmman includes binding for tensorflow 2.x. 
@@ -43,7 +43,7 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
 ## Tensorflow 2.x (GPU)
 **Only for Linux and Windows**
 Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
-[Cuda 11.0](https://developer.nvidia.com/cuda-downloads) and [cudnn 8.x](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html) have to be installed. 
+[Cuda 11.0, 11.1 or 11.2](https://developer.nvidia.com/cuda-downloads) and [cudnn 8.x](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html) have to be installed. 
 
 ### Install from FIJI:
 After having installed bacmman, restart FIJI and activate the update site: `BACMMAN-DL-GPU`. To do so:
