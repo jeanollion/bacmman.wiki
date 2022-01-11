@@ -6,11 +6,15 @@ It requires to install the ij omero plugin in FIJI, see the [Installation instru
 ## Omero Browser
 Bacmman includes a simple Omero browser, that allows to select images to import. 
 
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/omero/openOmero.png" height="500"/>
+
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/omero/omero.png" height="500"/>
+
 Connecting to the Omero sever requires:
 - the server address (hostname) that can include the port if needed (<server>:<port>)
 - the username
 - the password
-Note that hostname and username are saved in the preferences, which allows bacmman to pre-fill the fields at next startup. The password however is never stored, but is remembered during the current session. 
+Note that `hostname` and `username` are saved in the preferences, which allows BACMMAN to pre-fill the corresponding fields in the omero browser at next startup. The password however is never stored, but is remembered during the current session. 
 
 The browser displays images thumbnails on hover and opens the images on double click. 
 
