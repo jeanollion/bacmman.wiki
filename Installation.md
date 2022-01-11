@@ -19,6 +19,10 @@ Requires Git and Maven 3 and Java 8 or further. Run the following bash commands 
 5. `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 6. for windows users:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 
+# Omero Binding
+Since version 3.3.0 Bacmman can fetch source images directly from a [Omero server](https://www.openmicroscopy.org/omero/).  
+To use this feature, [install the Omero Fiji Plugin](https://omero-guides.readthedocs.io/en/latest/fiji/docs/installation.html) version 5.6+  [from the download page](https://www.openmicroscopy.org/omero/downloads/)
+
 # Deep Learning
 
 **By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MACOSX**
