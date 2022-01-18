@@ -44,8 +44,8 @@ Changes made in the 'remote configuration' panel cannot be saved to the remote l
 ## Manage parts of configurations
 It is also possible to compare only a part of a configuration. In the `Step` panel one can choose:
 - `Whole Configuration`: allows to edit all the elements of the configuration. The whole experiment will be displayed in the `Local Configuration` and `Remote Configuration` panels
-- `Pre-processing`: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `Local Configuration` panel. Remote pre-processing pipelines will be displayed in the `Remote configuration` panel
-- `Processing`: allows to edit processing pipeline of a given object class. When selecting an object class, its processing pipeline will be displayed in the `Local Configuration` panel. Remote processing pipelines will be displayed in the `Remote Configuration` panel.
+- `Pre-processing`: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `Local Configuration` panel. Remote pre-processing pipelines will be displayed in the `Remote Configuration` panel
+- `Processing`: allows to edit processing pipeline of a given object class. When selecting an object class, its processing pipeline will be displayed in the `Local Configuration` panel. Remote processing pipelines will be displayed in the `Remote Configuration` panel. Note that in this mode, the `Remote Configuration` panel will display both remote configuration that contain only one processing pipeline, and also each processing pipeline of remote configuration that contain full configuration, in this case the name will be: _\<configuration name> [\<object class name>]_
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main_processing.png)
 
