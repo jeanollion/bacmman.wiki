@@ -8,11 +8,11 @@ It is also possible to create a dataset directly from a configuration located in
 # Access the library
 Open a dataset, choose the menu command `Import/Export>Online Configuration Library`.
 
-![](https://github.com/jeanollion/bacmman/wiki/resources/gui/open.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/open.png)
 
 The configuration library will be displayed in a new window.
 
-![](https://github.com/jeanollion/bacmman/wiki/resources/gui/main.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main.png)
 
 In the upper panel named `Github Credentials`, the username of the Github account where configurations are stored can be set (eventually a password to to edit configuration access the private one, see section [Login to the library](Online-Configuration-Library#Login-to-the-library))
 
@@ -20,16 +20,16 @@ In the upper panel named `Github Credentials`, the username of the Github accoun
 In the `Remote Configuration File` panels, all available configuration stored on the library are displayed.
 Thumbnails are displayed on hover. When several thumbnails are present (e.g. associated to each object class) they are displayed as an animation.
 
-![](https://github.com/jeanollion/bacmman/wiki/resources/gui/main_thumb.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main_thumb.png)
 
 When selecting a configuration, it is displayed in the `Remote Configuration` panel:
-![](https://github.com/jeanollion/bacmman/wiki/resources/gui/main_select_remote.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main_select_remote.png)
 
 ## Compare configurations
 
 When a dataset is open, it's configuration is displayed in the `Local Configuration` panel and compared to the selected remote configuration: differences are displayed in blue.
 
-![](https://github.com/jeanollion/bacmman/wiki/resources/gui/main_diff.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main_diff.png)
 
 ## Edit a local configuration
 It is possible either:
@@ -49,7 +49,7 @@ It is also possible to compare only a part of a configuration. In the `Step` pan
 - `Pre-processing`: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `Local Configuration` panel. Remote pre-processing pipelines will be displayed in the `Remote configuration` panel
 - `Processing`: allows to edit processing pipeline of a given object class. When selecting an object class, its processing pipeline will be displayed in the `Local Configuration` panel. Remote processing pipelines will be displayed in the `Remote Configuration` panel.
 
-![](https://github.com/jeanollion/bacmman/wiki/resources/gui/main_processing.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main_processing.png)
 
 # Create Dataset from the Library
 Choose the menu command `Dataset>New Dataset from Online Library`
