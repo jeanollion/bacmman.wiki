@@ -36,7 +36,7 @@ It is possible either:
 - to copy the remote configuration to the current configuration by clicking `Copy to Local`
 - to drag and drop elements from the remote configuration to the local configuration.
 
-## Manage parts of configurations 
+## Manage parts of configurations
 It is also possible to compare only a part of a configuration. In the `Step` panel one can choose:
 - `Whole Configuration`: allows to edit all the elements of the configuration. The whole experiment will be displayed in the `Local Configuration` and `Remote Configuration` panels
 - `Pre-processing`: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `Local Configuration` panel. Remote pre-processing pipelines will be displayed in the `Remote configuration` panel
@@ -49,7 +49,7 @@ Choose the menu command `Dataset>New Dataset from Online Library`
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/createDSFromLib.png)
 
 Set the username of the github account where configuration are stored, eventually a password to access private configuration (see next section), select a configuration and click on OK.
-![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/createDSFromLib.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/createDSFromLib2.png)
 
 A new dataset will be created with the selected configuration.
 
