@@ -4,7 +4,7 @@
 * [Example Datasets](Example-Datasets)
 * [Selections](Selections)
 * [Data Curation](Data-Curation)
-* [Online Configuration Library](Edit-and-manage-configuration-with-Github)
+* [Online Configuration Library](Online-Configuration-Library)
 * [Omero](Omero)
 * [FAQ](FAQ)
 * DistNet:
