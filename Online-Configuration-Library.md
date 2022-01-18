@@ -1,5 +1,3 @@
-_This page describes the online library of BACMMAN version>3.3.0 that has been refactored. For earlier versions see [this page](Edit-and-manage-configuration-with-Github)_
-
 BACMMAN offers the possibility to manage configurations on an online library stored on [github.com](https://github.com/) as [gists](https://help.github.com/en/enterprise/2.13/user/articles/about-gists), that can be either public or private. Public configuration can be accessed without password, only using the username of the github account where configuration are stored.
 
 This feature is very useful to manage several configurations, share them. It also allows to copy part of a configuration (such as pre-processing, or the processing pipeline of an object class) into an existing configuration.
@@ -70,3 +68,5 @@ From the configuration library, click on the `Generate Token` button.
 
 - If you already have a token, simply enter the username of the Github account, paste the token and enter a password of your choice, and click on `Store Token`
 - If you do not have a password, you will need to generate one. Follow the instructions. Note that you will need to login in to the Github account.
+
+_Note: This page describes the online library of BACMMAN version>3.3.0 that has been refactored. For earlier versions see [this page](Edit-and-manage-configuration-with-Github)_
