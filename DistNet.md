@@ -96,10 +96,9 @@ To download them:
 4. Unfold the parameters `Tracker` > `Model > Tensorflow Model`. The sub-parameter `Model File` appears in red if the model weights are not there. However it is possible to download them directly from BACMMAN.
 5. Right-click on `Tensorflow Model` and choose `Download Model`. The model weights will be downloaded at the path selected in the `Model File` parameter, that should not appear in red anymore after the download.
 
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_model_weights_not_there.png" height="350" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_dl_model.png" height="350" />
-</p>
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_model_weights_not_there.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_dl_model.png)
+
 
 ## Test DiSTNet
 1. Set the `Frame Range` to `0-49`
@@ -108,9 +107,7 @@ To download them:
 Several interactive kymograph will be displayed, corresponding to the input image and intermediate images.
 Bacteria objects and Tracks can be displayed on those kymograph using the shortcuts.
 
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_test_seg_track.png" height="350" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png" height="350" />
-</p>
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_test_seg_track.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png)
 
 Refer to the hint of the DiSTNet module to parametrize it using the intermediate kymographs.
