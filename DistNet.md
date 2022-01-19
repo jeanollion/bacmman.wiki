@@ -4,8 +4,8 @@ This tutorial is based on the work described in [this publication](https://arxiv
 DiSTNet is a deep learning-based method that simultaneously segment and track bacteria.
 
 We will see how to:
-1. Use the `[Online Configuration Library](Online-Configuration-Library)` to use DiSTNet in BACMMAN
-2. Download the trained weights of DiSNet from the `[Online DL Model Library](Online-DL-Model-Library)`
+1. Use the [Online Configuration Library](Online-Configuration-Library) to use DiSTNet in BACMMAN
+2. Download the trained weights of DiSNet from the [Online DL Model Library](Online-DL-Model-Library)
 3. Perform pre-processing, segmentation & tracking of microchannels and visualize image and results
 4. Use DiSNet
 
@@ -54,8 +54,8 @@ To run pre-processing and microchannel segmentation & tracking,
 To visualize the pre-processed images right-click on the position and choose `Open Pre-Processed Images`
 
 <p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_open_pi.png" height="250" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_pp_image.png" height="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_open_pi.png" height="350" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_pp_image.png" height="350" />
 </p>
 
 To visualize the result of microchannel segmentation and tracking:
@@ -63,8 +63,8 @@ To visualize the result of microchannel segmentation and tracking:
 * Right-click on the position and choose `Open Hyperstack > Microchannels`
 
 <p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_open_mc_hyperstack.png" height="250" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_mc_hyperstack.png" height="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_open_mc_hyperstack.png" height="350" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_mc_hyperstack.png" height="350" />
 </p>
 
 The pre-processed images will open as a interactive hyperstack (multi-channel & multi-frames image stack), on which microchannels can be selected.
@@ -97,8 +97,8 @@ To download them:
 5. Right-click on `Tensorflow Model` and choose `Download Model`. The model weights will be downloaded at the path selected in the `Model File` parameter, that should not appear in red anymore after the download.
 
 <p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_model_weights_not_there.png" height="250" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_dl_model.png" height="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_model_weights_not_there.png" height="350" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/7_dl_model.png" height="350" />
 </p>
 
 ## Test DiSTNet
@@ -109,8 +109,8 @@ Several interactive kymograph will be displayed, corresponding to the input imag
 Bacteria objects and Tracks can be displayed on those kymograph using the shortcuts.
 
 <p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_test_seg_track.png" width="250" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png" width="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_test_seg_track.png" height="350" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png" height="350" />
 </p>
 
 Refer to the hint of the DiSTNet module to parametrize it using the intermediate kymographs.
