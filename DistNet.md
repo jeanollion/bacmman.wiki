@@ -35,10 +35,9 @@ Import the downloaded images into the open dataset, by choosing the menu command
 
 An element will appear in the `Position panel`.
 To visualize the images right click-on the position and choose `Open Input Images`
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/4_open_ii.png" height="250" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/4_inputimage.png" height="250" />
-</p>
+
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/4_open_ii.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/4_inputimage.png)
 
 ## Run Pre-Processing and Microchannel Segmentation & Tracking:
 In this case pre-processing consist of an automatic rotation of the images to have microchannels vertically aligned with the open end towards the lower part of the image.
@@ -53,19 +52,15 @@ To run pre-processing and microchannel segmentation & tracking,
 
 To visualize the pre-processed images right-click on the position and choose `Open Pre-Processed Images`
 
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_open_pi.png" height="350" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_pp_image.png" height="350" />
-</p>
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_open_pi.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/5_pp_image.png)
 
 To visualize the result of microchannel segmentation and tracking:
 * Go to the `Data Browsing` tab
 * Right-click on the position and choose `Open Hyperstack > Microchannels`
 
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_open_mc_hyperstack.png" height="350" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_mc_hyperstack.png" height="350" />
-</p>
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_open_mc_hyperstack.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/6_mc_hyperstack.png)
 
 The pre-processed images will open as a interactive hyperstack (multi-channel & multi-frames image stack), on which microchannels can be selected.
 * To display all segmented microchannels object use the shortcut `crtl + A`
