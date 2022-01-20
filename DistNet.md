@@ -22,7 +22,7 @@ Set `jeanollion` as `username` in the `Github Credentials` panel, and select the
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/2_select_ds.png)
 
-Click `OK`, it will create a new dataset and open it.
+Click `OK`: this will create a new dataset and open it.
 In BACMMAN a dataset is a configuration associated to multi-position/multi-channel/muti-frame input images.
 The configuration can be checked in the `Configuration` tab.
 
