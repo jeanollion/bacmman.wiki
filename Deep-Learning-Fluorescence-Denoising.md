@@ -49,17 +49,18 @@ All the tranformations performed during pre-processing are listed.
 We will add the denoising of the RFP channel just after the second item named `RemoveStripesSignalExclusion`.
 To to so, right-click on it and choose `Add`:
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c1_add_prefilter.png)
+
 This will add an item in the list. Then select `DLFilterSimple` in the `Available Modules` panel:
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c2_set_dlfilter.png)
 
 This module simply run a deep learning based filter on one channel. To configure it:
 Set `Channel on which apply transformation` to `RFP `.
-The `model` parameter indicate which deep learning framework will be used to run the model.
-Click on it an choose TF2Engine (which corresponds to the Tensorflow v2.x framework):
+The `model` parameter allows to define which deep learning framework will be used to run the model.
+Click on it an choose `TF2Engine` (which corresponds to the Tensorflow v2.x framework):
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c3_set_tf2engine.png)
 
-To further configure it, we will use the [Online DL Model Library](Online-DL-Model-Library), which contains the model weights as well as metadata on each sets of weights. BACMMAN can use this metadata to configure the parameters of the module, and download the trained weights.
+To further configure it, we will use the [Online DL Model Library](Online-DL-Model-Library), which contains the model weights as well as associated metadata. BACMMAN can use this metadata to configure the parameters of the module, and download the trained weights.
 
 To do so, right-click on `Tensorflow model` and choose `Configure from Library`:
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c4_configure_from_library.png)
@@ -68,7 +69,7 @@ Set `jeanollion` as `username` in the `Github Credentials` panel, select the mod
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c5_configureParameter.png)
 
-This will configure the selected parameter. In particular it filled the parameter called `Model ID` (under the parameter `Tensorflow model`) and this allows BACMMAN to download the model weights. You can see that the model weights are not on the disk because the parameter `Model file` appears in ref.
+This will configure the selected parameter. In particular it filled the parameter called `Model ID` (under the parameter `Tensorflow model`) and this allows BACMMAN to download the model weights. You can see that the model weights are not on the disk because the parameter `Model file` appears in red.
 To do download the model weights:
 1. Create a folder to download the weights to (for instance a folder named DLModels in the working directory)
 2. Right-click on the `Model file` parameter and select the folder you juste created.
@@ -80,11 +81,9 @@ We can now test the transformation. To do so right click on the item you created
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c7_test_transfo.png)
 
-These two images should be displayed:
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c8_before_denoise.png" width="250" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c9_after_denoise.png" height="250" />
-</p>
+Those two images should be displayed:
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c8_before_denoise.png)
+![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c9_after_denoise.png)
 
 ## Configure DL-based Denoising for the other channel:
 Follow the same steps to add a filter for the other channel:
