@@ -2,7 +2,7 @@
 
 
 This tutorial is based on the work described in [this publication](https://arxiv.org/abs/2102.08023).
-This is a deep learning-based method that allows a very efficient denoising, without needing clean data. The drawback is that when it is train on a dataset, it can only be used on this dataset (or dataset with same acquisition parameters and same type of samples).
+This is a deep learning-based method that allows a very efficient denoising, without needing clean data. The drawback is that when it is train on a dataset, it can only be used on this dataset (or dataset with same acquisition parameters and same type of samples). Another limitation of this method is that noise cannot be structured. However, you will see that the sample images of this tutorial have strong banding noise, but as it is removed before applying denoising, the method still works, with limited performances though. 
 
 We will see how to:
 1. Create a dataset from the [Online Configuration Library](Online-Configuration-Library)
