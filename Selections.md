@@ -34,9 +34,6 @@ An empty selection appears in the `Selections` panel
 <img align="center" src="resources/selections/manual_create2.png" height="450"/>
 </p>
 
-![alt text](resources/selections/manual_create1.png "Logo Title Text 1")
-
-
 To add or remove objects from this selection:
 - select them on a kymograph.
 - right-click on the selection and choose add or remove objects.
