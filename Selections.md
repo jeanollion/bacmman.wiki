@@ -8,10 +8,11 @@ They can also be exported to .csv files to be analysed with a R or Pandas (pytho
 Selection are lists of the object's *barcode* i.e. the indices that allow to identify an object: `frame index` - `parent indices` - `index within parent`.  
 
 ## Why are they useful ?
-To illustrate the benefit of using selections, consider our work in [Robert et al. 2018](http://science.sciencemag.org/content/359/6381/1283), in which rare, slowly growing cells strongly affect the results because a part of them is lysing.
+To illustrate the benefit of using selections, consider our work in [Robert et al. 2018](http://science.sciencemag.org/content/359/6381/1283), in which rare and slowly growing cells strongly affect the results because a part of them is in a lysis process:
 - Using R/Python, we can create a selection corresponding to slowly growing cells
 - display this selection on kymographs in BACMMAN for visual inspection
 - correct any segmentation or tracking errors.
+
 
 - Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time have for the whole dataset
 - They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors.
@@ -110,7 +111,7 @@ print(f"number of objects: {data_subset.shape[0]}")
 saveAndOpenSelection(data_subset, dsName, 1, "long cells", address='127.0.0.1', port=25335, python_proxy_port=25334)
 ```
 
-- The selection is directly added to the chosen dataset in BACMMAN, which will be automatically open if necessary. This dataset should be present in the current (or recent) working directory set in BACMMAN. 
+- The selection is directly added to the chosen dataset in BACMMAN, which will be automatically open if necessary. This dataset should be present in the current (or recent) working directory set in BACMMAN.
 - If an error occurs, it can be a problem of communication between java and python: BACMMAN includes a python gateway that is able to listen to queries from python. In the menu `Misc> Python Gateway` you can set the _adress_, _port_ and _python port_ and they must match with those set as argument of the `saveAndOpenSelection` function.
 
 # Naviguate Selections
@@ -124,7 +125,7 @@ To export selections in a tabular format that can be imported in R or pandas:
 - Select the appropriate selection(s) in the `Selections` panel
 - Run the `Extract Selections` command from the `Run` menu and choose a folder.
 
-Here is a code snippet to import this selection to Python:
+Here is a code snippet to import a selection into Python:
 ```python
 dsName = "dataset1" # change to the actual name of the experiment
 folder_path = "/data/Images/BACMMAN/" # change this path so that it points to the folder containing experiment folders
