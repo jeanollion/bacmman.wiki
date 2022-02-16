@@ -30,9 +30,12 @@ All the selections of the current dataset are automatically saved in the databas
 Create a selection by pressing the `Create selection` button in the `Selections` panel of the `Data Browsing` tab.
 An empty selection appears in the `Selections` panel
 <p>
-<img align="center" src="resources/selections/manual_create1.png" height="250" onmouseover="this.height='450'" onmouseout="this.height='250'" />
+<img align="center" src="resources/selections/manual_create1.png" height="450"/>
 <img align="center" src="resources/selections/manual_create2.png" height="450"/>
 </p>
+
+![alt text](resources/selections/manual_create1.png "Logo Title Text 1")
+
 
 To add or remove objects from this selection:
 - select them on a kymograph.
