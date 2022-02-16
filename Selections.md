@@ -1,5 +1,5 @@
 # Introduction
-## What are selections
+## What are selections ?
 Selections are subsets of an object class in a given dataset.
 Selections can either be generated from R or Pandas (python), or directly for the GUI.
 It is possible to navigate selection in the GUI of bacmman in order to visualize and correct errors.
@@ -9,13 +9,15 @@ Selection are lists of the object's *barcode* i.e. the indices that allow to ide
 
 ## Why are they useful ?
 To illustrate the benefit of using selections, consider our work in [Robert et al. 2018](http://science.sciencemag.org/content/359/6381/1283), in which rare, slowly growing cells strongly affect the results because a part of them is lysing.
-Using R/Python, we can create a selection corresponding to slowly growing cells, display this selection on kymographs in BACMMAN for visual inspection, and correct any segmentation or tracking errors. Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time have for the whole dataset
-They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors.
-They can therefore reduce, by several orders of magnitude, the time required for manual editing.
-More generally, selections are a useful tool for facilitating the understanding of specific behaviour observed in rare cells, which can be selected and visualized easily.
+- Using R/Python, we can create a selection corresponding to slowly growing cells
+- display this selection on kymographs in BACMMAN for visual inspection
+- correct any segmentation or tracking errors.
 
-Selection also allow to visualize simultaneously elements from several object classes.
-
+- Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time have for the whole dataset
+- They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors.
+- They can therefore reduce, by several orders of magnitude, the time required for manual editing.
+- More generally, selections are a useful tool for facilitating the understanding of specific behaviour observed in rare cells, which can be selected and visualized easily.
+- Selection also allow to visualize simultaneously elements from several object classes.
 
 # Create Selections
 
@@ -41,7 +43,8 @@ To add or remove objects from this selection:
 <img align="center" src="resources/selections/manual_create4.png" height="500"/>
 </p>
 
-The number of objects in the selection and the index of their object class are indicated next to the selection name.
+The number of objects in the selection and their object class are indicated next to the selection name.
+Note that a given selection can contain only objects from a single object class.
 
 <p>
 <img align="center" src="resources/selections/manual_create5.png" height="500"/>
@@ -107,10 +110,8 @@ print(f"number of objects: {data_subset.shape[0]}")
 saveAndOpenSelection(data_subset, dsName, 1, "long cells", address='127.0.0.1', port=25335, python_proxy_port=25334)
 ```
 
-    number of objects: 5
-
-
-- If an error occurs, if can be a problem of communication between java and python. BACMMAN includes a python gateway that is able to listen to queries from python. In the menu `Misc> Python Gateway` you can set the _adress_, _port_ and _python port_ and they must match with those set as argument of the `saveAndOpenSelection` function.
+- The selection is directly added to the chosen dataset in BACMMAN, which will be automatically open if necessary. This dataset should be present in the current (or recent) working directory set in BACMMAN. 
+- If an error occurs, it can be a problem of communication between java and python: BACMMAN includes a python gateway that is able to listen to queries from python. In the menu `Misc> Python Gateway` you can set the _adress_, _port_ and _python port_ and they must match with those set as argument of the `saveAndOpenSelection` function.
 
 # Naviguate Selections
 - To navigate a selection, right-click on the selection and select Enable Navigation.
