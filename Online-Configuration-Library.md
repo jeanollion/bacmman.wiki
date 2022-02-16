@@ -62,11 +62,11 @@ A new dataset will be created with the selected configuration.
 Login to an account is necessary to access private configurations and to store/edit configurations on the server.
 To do so, an access token (a long password) is required. As it is impossible to remember, BACMMAN will encrypt and store the token on the machine, and associate it with a user-defined password that is much easier to remember. This password is required to decrypt the token and will never be stored on the machine. It will be _remembered_ until BACMMAN is closed.
 
-From the configuration library, click on the `Generate Token` button.
+From the configuration library, click on the `Generate Token` button. The following window will be displayed:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/generate_token.png)
 
 - If you already have a token, simply enter the username of the Github account, paste the token and enter a password of your choice, and click on `Store Token`
-- If you do not have a password, you will need to generate one. Follow the instructions. Note that you will need to login in to the Github account.
+- If you do not have a password, you will need to generate one. To do so, follow the instructions (points 1 to 6). Note that you will need to login in to the Github account, and paste the code that is generated from BACMMAN at points 2 (not the one displayed in this page)
 
 _Note: This page describes the online library of BACMMAN version>3.3.0 that has been refactored. For earlier versions see [this page](Edit-and-manage-configuration-with-Github)_
