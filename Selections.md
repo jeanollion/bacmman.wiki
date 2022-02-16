@@ -9,12 +9,13 @@ Selection are lists of the object's *barcode* i.e. the indices that allow to ide
 
 ## Why are they useful ?
 To illustrate the benefit of using selections, consider our work in [Robert et al. 2018](http://science.sciencemag.org/content/359/6381/1283), in which rare and slowly growing cells strongly affect the results because a part of them is in a lysis process:
-- Using R/Python, we can create a selection corresponding to slowly growing cells
-- display this selection on kymographs in BACMMAN for visual inspection
-- correct any segmentation or tracking errors.
-Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time have for the whole dataset
+- Using [R](#create-selections-from-r)/[Python](#create-selections-from-python), a selection corresponding to slowly growing cells can be generated
+- This selection can be displayed on kymographs in BACMMAN for visual inspection
+- As BACMMAN allows to [navigate selection](#naviguate-selections), any segmentation or tracking errors in this subset can be corrected
 
-- They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors. They can therefore allow to reduce, by several orders of magnitude, the time required for manual editing.
+Selections can therefore be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time if one had to inspect the whole dataset.
+
+- They can also be used to detect cells/tracks with abnormal characteristics that are likely to correspond to segmentation or tracking errors. They can therefore allow to reduce, by several orders of magnitude, the time required for manual editing.
 - More generally, selections are a useful tool for facilitating the understanding of specific behaviour observed in rare cells, which can be selected and visualized easily.
 - Selection also allow to visualize simultaneously elements from several object classes.
 
