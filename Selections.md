@@ -31,6 +31,7 @@ Create a selection by pressing the `Create selection` button in the `Selections`
 An empty selection appears in the `Selections` panel
 <p>
 <img align="center" src="resources/selections/manual_create1.png" height="450"/>
+<img src="resources/selections/manual_create1.png" onmouseover="this.src='resources/selections/manual_create2.png'" onmouseout="this.src='resources/selections/manual_create1.png'" />
 <img align="center" src="resources/selections/manual_create2.png" height="450"/>
 </p>
 
