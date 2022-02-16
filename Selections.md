@@ -12,11 +12,9 @@ To illustrate the benefit of using selections, consider our work in [Robert et a
 - Using R/Python, we can create a selection corresponding to slowly growing cells
 - display this selection on kymographs in BACMMAN for visual inspection
 - correct any segmentation or tracking errors.
+Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time have for the whole dataset
 
-
-- Selections can thus be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time have for the whole dataset
-- They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors.
-- They can therefore reduce, by several orders of magnitude, the time required for manual editing.
+- They can also be used to detect cells with abnormal characteristics that are likely to correspond to segmentation or tracking errors. They can therefore allow to reduce, by several orders of magnitude, the time required for manual editing.
 - More generally, selections are a useful tool for facilitating the understanding of specific behaviour observed in rare cells, which can be selected and visualized easily.
 - Selection also allow to visualize simultaneously elements from several object classes.
 
