@@ -4,7 +4,7 @@ This feature is very useful to manage several configurations, share them. It als
 It is also possible to create a dataset directly from a configuration located in a library ([Create Dataset from the Library](Online-Configuration-Library#Create-Dataset-from-the-Library)).
 
 # Access the library
-Open a dataset, choose the menu command `Import/Export>Online Configuration Library`.
+Open the library from the menu command `Import/Export>Online Configuration Library`.
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/open.png)
 
@@ -62,7 +62,8 @@ A new dataset will be created with the selected configuration.
 Login to an account is necessary to access private configurations and to store/edit configurations on the server.
 To do so, an access token (a long password) is required. As it is impossible to remember, BACMMAN will encrypt and store the token on the machine, and associate it with a user-defined password that is much easier to remember. This password is required to decrypt the token and will never be stored on the machine. It will be _remembered_ until BACMMAN is closed.
 
-From the configuration library, click on the `Generate Token` button. The following window will be displayed:
+- Open the library from the menu command `Import/Export>Online Configuration Library`.
+- Click on the `Generate Token` button. The following window will be displayed:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/generate_token.png)
 
