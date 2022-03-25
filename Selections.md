@@ -1,7 +1,7 @@
 # Introduction
 ## What are selections ?
 Selections are subsets of an object class in a given dataset.
-Selections can either be generated from R or Pandas (python), or directly for the GUI.
+Selections can either be generated from [R](#Create-Selections-from-R), [Python](#Create-Selections-from-Python), [Matlab](#Create-Selections-from-Matlab) or directly for the GUI.
 It is possible to navigate selection in the GUI of bacmman in order to visualize and correct errors.
 They can also be exported to .csv files to be analysed with a R or Pandas (python).
 
@@ -94,6 +94,44 @@ Operations on one or several selections are available through right-click on sel
 - See [this script](https://gist.githubusercontent.com/jeanollion/e96e1f140bd036860bfe187eab8c46c1/raw/dataset1_RScript.R)
 - After exporting selections: from the `Data browsing` tab, click on the `Reload Selections` button in the `Selections` panel.
 
+Here is the code of the R function to export selection:
+```R
+#install.packages(c("rjson")) # uncomment and run this command if this package is not installed
+saveSelection = function(data, objectTypeIdx, selectionName, xpPath, indexCol="Indices", positionCol="Position", print=FALSE) { # function to save selections 
+	#Arguments: 
+	#>"data" = subset to save. 
+	#>"objectTypeIdx" = index of the object type. 
+	#>"selectionName" = name given to the selection. if a selection with the same name already exist, it will be overriden. 
+	#>"dbPath" = path of the experiment folder    
+	require(rjson)
+    sel = split(as.character(data[[indexCol]]), factor(data[[positionCol]]))
+    if (print) {print(sel)}
+    if (length(sel)==0) {
+        print("Empty list, will not be saved")
+        return(F)
+    } else {
+        sel.path = file.path(xpPath, "Output", "Selections")
+        if (!dir.exists(sel.path)) { # check path and create if necessary
+            if (!dir.exists(xpPath)) {
+                print(paste("experiment path not found: ", xpPath, "not found, cannot save selection"))
+                return(F)
+            }
+            dir.create(sel.path, recursive = T)
+            if (!dir.exists(sel.path)) {
+                print(paste("coud not create selection dir: ", sel.path, ", cannot save selection"))
+                return(F)
+            }
+        }
+        file.path = file.path(sel.path, paste0(selectionName, ".txt"))
+        json = toJSON(list('name' = selectionName, "structureIdx"=objectTypeIdx, "objects"=sel))
+        if (print) print(json)
+        write(json, file.path)
+        print(paste(nrow(data), "objects saved to file:", file.path))
+        return(T)
+    }
+}
+```
+
 ## Create Selections from Python
 
 We provide a [python package](https://github.com/jeanollion/PyBacmman) that contains useful function to interact with BACMMAN from pandas
@@ -113,7 +151,12 @@ saveAndOpenSelection(data_subset, dsName, 1, "long cells", address='127.0.0.1', 
 - The selection is directly added to the chosen dataset in BACMMAN, which will be automatically open if necessary. This dataset should be present in the current (or recent) working directory set in BACMMAN.
 - If an error occurs, it can be a problem of communication between java and python: BACMMAN includes a python gateway that is able to listen to queries from python. In the menu `Misc> Python Gateway` you can set the _adress_, _port_ and _python port_ and they must match with those set as argument of the `saveAndOpenSelection` function.
 
-# Naviguate Selections
+## Create Selections from Matlab
+
+A collection of scripts to interact with BACMMAN developed by Daniel Thédié (El Karoui Lab) can be found [here](https://gitlab.com/MEKlab/Bacmman_scripts/).
+The function to export selection can be found [here](https://gitlab.com/MEKlab/Bacmman_scripts/-/blob/main/Utilities/Create_selection.m).
+
+# Navigate Selections
 - To navigate a selection, right-click on the selection and select Enable Navigation.
 - The commands `Navigate Next` and `Navigate Previous` (see `Shortcuts > Navigation/Display` (F1) ) will center the kymograph/hyperstack view on the next (or previous) objects of the selection.
 - If no objects are present in the current kymograph after (or before) the current view, executing the command twice will open the next (or previous) kymograph containing objects of the selection.
