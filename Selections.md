@@ -1,27 +1,28 @@
 # Introduction
 ## What are selections ?
-Selections are subsets of an object class in a given dataset.
-Selections can either be generated from [R](#Create-Selections-from-R), [Python](#Create-Selections-from-Python), [Matlab](#Create-Selections-from-Matlab) or directly for the GUI.
-It is possible to navigate selection in the GUI of bacmman in order to visualize and correct errors.
-They can also be exported to .csv files to be analysed with a R or Pandas (python).
-
-Selection are lists of the object's *barcode* i.e. the indices that allow to identify an object: `frame index` - `parent indices` - `index within parent`.  
+- Selections are subsets of an object class in a given dataset.
+- Selections can either be generated from [R](#Create-Selections-from-R), [Python](#Create-Selections-from-Python), [Matlab](#Create-Selections-from-Matlab) or directly for the [GUI](#From-BACMMAN).
+- It is possible to [navigate](#Navigate-Selections) selection in the GUI of bacmman in order to visualize and correct errors in a targeted way.
+- They can also be exported to .csv files to be analyzed with a R or Pandas (python).
 
 ## Why are they useful ?
 To illustrate the benefit of using selections, consider our work in [Robert et al. 2018](http://science.sciencemag.org/content/359/6381/1283), in which rare and slowly growing cells strongly affect the results because a part of them is in a lysis process:
 - Using [R](#create-selections-from-r)/[Python](#create-selections-from-python), a selection corresponding to slowly growing cells can be generated
-- This selection can be displayed on kymographs in BACMMAN for visual inspection
+- This selection can be displayed on kymographs/hyperstacks in BACMMAN for visual inspection
 - As BACMMAN allows to [navigate selection](#naviguate-selections), any segmentation or tracking errors in this subset can be corrected
 
 Selections can therefore be used to ensure error-free processing for a particularly interesting subset of the data, which would take to much time if one had to inspect the whole dataset.
 
 - They can also be used to detect cells/tracks with abnormal characteristics that are likely to correspond to segmentation or tracking errors. They can therefore allow to reduce, by several orders of magnitude, the time required for manual editing.
-- More generally, selections are a useful tool for facilitating the understanding of specific behaviour observed in rare cells, which can be selected and visualized easily.
+- More generally, selections are a useful tool for facilitating the understanding of specific behavior observed in rare cells, which can be selected and visualized easily.
 - Selection also allow to visualize simultaneously elements from several object classes.
 
 # Create Selections
 
 All the selections of the current dataset are automatically saved in the database and will appear in the list of the `Selections` panel.
+
+Under-the-hood, selection are simply a list of are lists of the object's *barcode* associated to a position. *Barcode* is the indices that allow to identify an object within a given position: `frame index` - `parent indices` - `index within parent`. 
+To identify an object in a dataset with several positions, they must be associated with the name of the position.
 
 ## From BACMMAN
 
@@ -135,7 +136,9 @@ saveSelection = function(data, objectTypeIdx, selectionName, xpPath, indexCol="I
 ## Create Selections from Python
 
 We provide a [python package](https://github.com/jeanollion/PyBacmman) that contains useful function to interact with BACMMAN from pandas
-
+```
+pip install PyBacmman
+```
 [This Notebook](http://nbviewer.jupyter.org/gist/jeanollion/1131043adecc42bd51aa23af2f34f06c?flush_cache=true) illustrates how to create selections in python and export them to BACMMAN.
 
 - Let say we have a dataframe `data` of measurement imported from BACMMAN.
@@ -153,8 +156,8 @@ saveAndOpenSelection(data_subset, dsName, 1, "long cells", address='127.0.0.1', 
 
 ## Create Selections from Matlab
 
-A collection of scripts to interact with BACMMAN developed by Daniel Thédié (El Karoui Lab) can be found [here](https://gitlab.com/MEKlab/Bacmman_scripts/).
-The function to export selection can be found [here](https://gitlab.com/MEKlab/Bacmman_scripts/-/blob/main/Utilities/Create_selection.m).
+- A collection of scripts to interact with BACMMAN developed by Daniel Thédié (El Karoui Lab) can be found [here](https://gitlab.com/MEKlab/Bacmman_scripts/).
+- The function to export selection can be found [here](https://gitlab.com/MEKlab/Bacmman_scripts/-/blob/main/Utilities/Create_selection.m).
 
 # Navigate Selections
 - To navigate a selection, right-click on the selection and select Enable Navigation.
