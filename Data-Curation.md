@@ -1,11 +1,12 @@
 # Data Curation
 
 To edit segmentation and tracking:
-- Open a Kymograph
-- Set the object class you wish to edit as interactive structure.
+- Open an interactive _Kymograph_ or _Hyperstack_
+- Set the object class you wish to edit as _interactive structure_, and select the objects you wish to edit. 
+- Note that you can select whole tracks in track mode (press `S` to toggle ON/OFF track mode). This is useful to [split](#Splitting) / [merge](#Merging) / [post-filter](#Post-Filtering) whole tracks at once. 
 - Tracking links can be affected by curation of segmentation (Splitting / Merging / Region creation): always remember check and [correct them](Data-Curation#Tracking-Links).
-
 Press `F1` to display all the shortcuts (`F1` to hide them).
+
 
 ***
 ## Semi-automatic Curation of Segmentation
@@ -14,7 +15,7 @@ Press `F1` to display all the shortcuts (`F1` to hide them).
 Semi-automatic splitting requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
 
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_splitter.png" height="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_splitter.png" height="350" />
 
 - Select one or several segmented object. 
 - Press `ctrl + S` to split.
@@ -30,7 +31,7 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 Semi-automatic segmentation requires an algorithm.
 It can be set in the parameter of the object class, alternatively some Segmenters are able to create segmented objects from user-defined points.
 
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_seg.png" height="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_seg.png" height="350" />
 
 - Press `C` to select the `multi-point tool`
 - Click on the center of objects
@@ -47,7 +48,7 @@ It can be set in the parameter of the object class, alternatively some Segmenter
 User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
 Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
 
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_post_filters.png" height="250" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_post_filters.png" height="350" />
 
 - Select one or several segmented objects
 - Press `ctrl + F`
@@ -131,4 +132,4 @@ Select several segmented objects from several frames:
 
 _Notes:_
 - When several objects at frame F and several object at frame F+1 are selected, an algorithm that minimizes globally distances will choose the links.
-- Whether segmented objects can merge / split in time is defined in the parameters of the object class.
+- Whether segmented objects can merge / split in time is defined in the parameters of the object class. If a merge / split link is assigned to an object class that do not accept them, an error will be flagged for the link. 
