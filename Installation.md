@@ -14,7 +14,7 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 Requires Git and Maven 3 and Java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
 1. `git clone https://github.com/jeanollion/bacmman.git` 
 2. `cd bacmman`
-3. `mvn clean dependency:copy-dependencies package`
+3. `mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true`
 4. `cd bacmman-ij1_/target`
 5. `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 6. for windows users:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
