@@ -5,7 +5,7 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 1. Download and install [FIJI 64-bit](https://imagej.net/software/fiji/downloads). 
 2. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
 4. Click _Advanced Mode_ then click _Manage update sites_. 
-5. Select _BACMMAN_ and _ImageScience_, then click _Apply Changes_. 
+5. Select `BACMMAN` and _ImageScience_, then click _Apply Changes_. 
 6. Restart FIJI. 
 7. Optional : to use modules that rely on deep learning, install deep learning update site (see below)
 8. From the plugin menu run the _BACMMAN_>_BACteria in Mother Machine ANalyzer_ command. 
@@ -35,8 +35,8 @@ Since version 3.1.0, bacmman includes binding for tensorflow 2.x.
 After having installed BACMMAN, restart FIJI and activate the update site: `BACMMAN-DL`. To do so:
 1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
 2. Click _Advanced Mode_ then click _Manage update sites_. 
-3. If _BACMMAN-DL-GPU_ is selected, deselect it. 
-4. Select _BACMMAN-DL_, then click _Apply Changes_. 
+3. If `BACMMAN-DL-GPU` is selected, deselect it. 
+4. Select `BACMMAN-DL`, then click _Apply Changes_. 
 5. Restart FIJI. 
 
 
@@ -47,14 +47,14 @@ After having installed BACMMAN, restart FIJI and activate the update site: `BACM
 ## Tensorflow 2.x (GPU)
 **Only for Linux and Windows**
 Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
-[Cuda 11.0, 11.1 or 11.2](https://developer.nvidia.com/cuda-downloads) and [cudnn 8.x](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html) have to be installed. 
+[Cuda 11.0, 11.1 or 11.2](https://developer.nvidia.com/cuda-downloads) and [cudnn 8.x](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html) need to be installed. 
 
 ### Install from FIJI:
 After having installed bacmman, restart FIJI and activate the update site: `BACMMAN-DL-GPU`. To do so:
 1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
 2. Click _Advanced Mode_ then click _Manage update sites_. 
-3. If _BACMMAN-DL_ is selected, deselect it. 
-4. Select _BACMMAN-DL-GPU_, then click _Apply Changes_. 
+3. If `BACMMAN-DL` is selected, deselect it. 
+4. Select `BACMMAN-DL-GPU`, then click _Apply Changes_. 
 5. Restart FIJI. 
 
 ### Install from command line:
