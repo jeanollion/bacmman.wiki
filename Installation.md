@@ -12,12 +12,13 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 
 # Install from command line
 Requires Git and Maven 3 and Java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
-1. `git clone https://github.com/jeanollion/bacmman.git` 
-2. `cd bacmman`
-3. `mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true`
-4. `cd bacmman-ij1_/target`
-5. `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
-6. for windows users:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
+1. to clone (download) the source code, execute: `git clone https://github.com/jeanollion/bacmman.git` 
+2. move to the directory: `cd bacmman`
+3. to download dependencies and compile, execute: `mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true`
+4. move to the directory: `cd bacmman-ij1_/target`
+5. to run bacmman from the terminal, execute: 
+   - for unix OS: `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1` 
+   - or for windows:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 
 # Omero Binding
 Since version 3.3.0 Bacmman can fetch source images directly from a [Omero server](https://www.openmicroscopy.org/omero/).  
