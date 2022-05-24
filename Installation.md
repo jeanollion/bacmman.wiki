@@ -14,9 +14,10 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 Requires Git and Maven 3 and Java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
 1. to clone (download) the source code, execute: `git clone https://github.com/jeanollion/bacmman.git` 
 2. move to the directory: `cd bacmman`
-3. to download dependencies and compile, execute: `mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true`
-4. move to the directory: `cd bacmman-ij1_/target`
-5. to run bacmman from the terminal, execute: 
+3. If you will use deep learning modules: modify the pom.xml file of the bacmman-tf2 sub-directory and set your OS in the `javacpp.platform` property and whether you use GPU or not in the `javacpp.platform.extension` property. Note that GPU is not supported for MacOS
+4. to download dependencies and compile, execute: `mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true`
+5. move to the directory: `cd bacmman-ij1_/target`
+6. to run bacmman from the terminal, execute: 
    - for unix OS: `java -cp dependency/*:bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1` 
    - or for windows:  `java -cp .\dependency\*;.\bacmman-ij1_-<VERSION>.jar bacmman.binding.IJ1`
 
