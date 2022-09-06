@@ -5,10 +5,22 @@ To edit segmentation and tracking:
 - Set the object class you wish to edit as _interactive structure_, and select the objects you wish to edit. 
 - Note that you can select whole tracks in track mode (press `S` to toggle ON/OFF track mode). This is useful to [split](#Splitting) / [merge](#Merging) / [post-filter](#Post-Filtering) whole tracks at once. 
 - Tracking links can be affected by curation of segmentation (Splitting / Merging / Region creation): always remember check and [correct them](Data-Curation#Tracking-Links).
-Press `F1` to display all the shortcuts (`F1` to hide them).
+- A simple [undo](#Undo) feature is available
+- Press `F1` to display all the shortcuts (`F1` to hide them).
 
 
 ***
+## Undo feature
+
+When performing manual curation, mistakes can easily happen. 
+BACMMAN provides a simple undo mechanism to revert changes to last commit.  
+One has to commit the changes frequently. 
+
+- Activate it from the menu `Misc > Manual Curation > Safe Mode (undo)` 
+- After making changes you want to keep, commit them from the menu: `Misc > Manual Curation > Commit Changes`
+- To rollback to last commit from the menu: `Misc > Manual Curation > Revert Changes`
+- Note that safe mode implies a slower access to database, so it should be off when processing large datasets. 
+
 ## Semi-automatic Curation of Segmentation
 
 ### Splitting
