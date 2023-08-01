@@ -90,7 +90,7 @@ To split a segmented region:
 ***
 ### Creation
 To create a segmented region _de novo_: 
-- Draw its contours using the `freehand line tool`, the `ellipse tool` or the `oval tool`,
+- Draw its contours using the `freehand line tool`, the `ellipse tool` or the `oval tool`, or paint it using the `selection brush tool`
 - Hold `ctrl + shift` keys before releasing the mouse button. 
 - The contour should be closed or closed by another segmented region.
 - The segmented object will be displayed in yellow.  
@@ -104,6 +104,10 @@ To create a segmented region _de novo_:
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/segM2.png" height="150" />
 </p>
+
+### Rub Out
+- draw the area to erase with the `selection brush tool`
+- Hold `ctrl + shift` keys before releasing the mouse button. 
 
 ***
 ### Merging
