@@ -1,5 +1,3 @@
-**Page under construction**
-
 Bacmman offers the possibility to manage a configuration library stored on [github.com](https://github.com/) as [gists](https://help.github.com/en/enterprise/2.13/user/articles/about-gists), that can be either public or private. Public configuration can be accessed without password, only using the username of the github account where configuration are stored. 
 
 This feature is very useful to manage several configurations, share them. It also allows to copy part of a configuration (such as pre-processing, or the processing pipeline of an object class) into an existing configuration. 

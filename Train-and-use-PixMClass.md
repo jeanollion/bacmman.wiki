@@ -28,6 +28,7 @@ For cell segmentation, one typically defines 3 categories of pixels: inside cell
   - Select the 3 object classes of the training set
   - To export all the images that contain at least one segmented object, leave the `Selection` parameter to `NEW` and no position selected, otherwise specific position or [Selections](https://github.com/jeanollion/bacmman/wiki/Selections) can be chosen. 
   - Click on the `Extract` button
+![](https://github.com/jeanollion/bacmman/wiki/resources/pixmclass/export_trainingset.png)
 - Set the training parameters:
   - set a name for the trained model (`Model Name` parameter of the `Training` section) 
   - select the previously exported file (`File Path` in the first element of the `Dataset List` section)
@@ -36,6 +37,7 @@ For cell segmentation, one typically defines 3 categories of pixels: inside cell
 - Start the training by clicking on the `Start` button of the Training panel
 - If training is stopped before the end, model can be exported by clicking on the `Save Model` button.
 - When training stops click on `Export to Library` to export the trained model to your [online library](https://github.com/jeanollion/bacmman/wiki/Online-Configuration-Library)
+![](https://github.com/jeanollion/bacmman/wiki/resources/pixmclass/config_training.png)
 
 ## Prediction
 - This step currently requires to [install Tensorflow](https://github.com/jeanollion/bacmman/wiki/Installation#deep-learning) and can be performed with or without a GPU. 
@@ -43,3 +45,4 @@ For cell segmentation, one typically defines 3 categories of pixels: inside cell
 - Import some images
 - From the `Configuration Test` tab, choose `Processing` in the `Step` panel and right-click on `Tensorflow Model` to choose `Configure from Library` as in the screenshot. The library will open, choose the previously uploaded model and click on `Configure Parameter`
 - To test the prediction, right-click on `Segmentation algorithm` and choose `Test Segmenter`
+![](https://github.com/jeanollion/bacmman/wiki/resources/pixmclass/configure_model.png)
