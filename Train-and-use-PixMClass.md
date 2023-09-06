@@ -1,6 +1,8 @@
 # PixMClass : a multiclass pixel classifier
 PixMClass is a segmentation method based on neural network that classifies pixel into background/forground/contour. 
-It has been used in the work [Near-infrared co-illumination of fluorescent proteins reduces photobleaching and phototoxicity](https://doi.org/10.1038/s41587-023-01893-7). It is similar to [Ilastik pixel classification](https://www.ilastik.org/documentation/pixelclassification/pixelclassification) procedure, but uses a deep neural network.
+It has been described used in the work [Near-infrared co-illumination of fluorescent proteins reduces photobleaching and phototoxicity](https://doi.org/10.1038/s41587-023-01893-7). Please cite this work when using this method. 
+
+It is similar to [Ilastik pixel classification](https://www.ilastik.org/documentation/pixelclassification/pixelclassification) procedure, but uses a deep neural network.
 
 Make sure [Docker](https://github.com/jeanollion/bacmman/wiki/Installation#docker) is installed. 
 
