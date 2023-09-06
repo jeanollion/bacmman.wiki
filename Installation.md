@@ -64,46 +64,18 @@ After having installed bacmman, restart FIJI and activate the update site: `BACM
 - In the pom.xml file of the bacmman-tf2 module set the `javacpp.platform.extension` property to `-gpu`
 - Run the maven command: `mvn clean dependency:copy-dependencies package`
 
-## Tensorflow 1.x CPU (LEGACY)
-Since version 3.0.0 , bacmman ships with deep learning modules that run with tensorflow 1.x. 
-The execution is done by `libtensorflow`, and the default version as of march 2020 is tensorflow 1.15.0. 
-A previous version of tensorflow can also be used, as long as the saved model are compatible with it. 
+## Docker
+Since version 3.6.0 bacmman can train neural networks on GPUs through Docker, which is one of the easiest way to train and use neural network on Nvidia GPUs. 
+It requires a Nvidia GPU, Linux or Windows 11 (Windows 10 requires a few more steps not detailed here).
+Below are details the steps to install Docker as well as a GPU passthrough.
 
-### Install from FIJI:
-To enable GPU support, activate the update site: `BACMMAN-TF`. To do so:
-- From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
-- Click _Manage Update Sites_ , then _Add_ , then:
-  * enter name: `BACMMAN-TF` 
-  * enter url: `https://sites.imagej.net/BACMMAN-TF` 
-- click somewhere, then _Close_, then _Apply Changes_
+### Windows 11
+- if not already done, [install Nvidia drivers](https://www.nvidia.com/Download/index.aspx). Running the command `nvidia-smi` allows to check that driver are properly installed. 
+- [install WSL2](https://learn.microsoft.com/en-us/windows/wsl/install)
+- [install Docker Desktop](https://www.docker.com/products/docker-desktop/)
+- when starting Docker, if an error related to virtualization, make sure [virtualization is enabled in the BIOS](https://docs.docker.com/desktop/troubleshoot/topics/#virtualization)
+- in docker settings, make sure WSL2-based engine is used. 
 
-### Install from command line:
-- In the pom.xml file of the bacmman module set the `tensorflow.version` property to 1
-- In the pom.xml file of the bacmman-tf1 module: 
-   - disable the exclusion to the dependency to libtensorflow_jni 
-   - disable the dependency to libtensorflow_jni_gpu
-Run the maven command: `mvn clean dependency:copy-dependencies package`
-
-
-## Tensorflow 1.x with GPU support (LEGACY)
-**Only for Linux and Windows**
-Since version 3.0.0 , bacmman ships with deep learning modules that run with tensorflow 1.x. 
-The execution is done by `libtensorflow`, and the default version as of march 2020 is tensorflow 1.15.0. 
-A previous version of tensorflow can also be used, as long as the saved model are compatible with it. 
-
-The corresponding version of cuda (10.0 for tf-1.15.0) and cudnn (v7.6.5 for cuda 10.0) have to be installed. 
-
-### Install from FIJI:
-To enable GPU support, activate the update site: `BACMMAN-TF-GPU`. To do so:
-- From FIJI: Choose _Help_ > _Update…_ and perform updates by clicking on Apply changes.
-- Click _Manage Update Sites_ , then _Add_ , then:
-  * enter name: `BACMMAN-TF-GPU` 
-  * enter url: `https://sites.imagej.net/BACMMAN-TF-GPU` 
-- click somewhere, then _Close_, then _Apply Changes_
-
-### Install from command line:
-- In the pom.xml file of the bacmman module set the `tensorflow.version` property to 1
-- In the pom.xml file of the bacmman-tf1 module: 
-   - enable the exclusion to the dependency to libtensorflow_jni 
-   - enable the dependency to libtensorflow_jni_gpu
-Run the maven command: `mvn clean dependency:copy-dependencies package`
+### Linux 
+- [install Docker](https://docs.docker.com/desktop/install/linux-install/)
+- install [Nvidia container toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#install-guide)
