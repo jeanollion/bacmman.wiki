@@ -75,6 +75,7 @@ Below are details the steps to install Docker as well as a GPU passthrough.
 - [install Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - when starting Docker, if an error related to virtualization, make sure [virtualization is enabled in the BIOS](https://docs.docker.com/desktop/troubleshoot/topics/#virtualization)
 - in docker settings, make sure WSL2-based engine is used. 
+- if WSL-related errors appear while training: disable `Windows hypervisor platform` in the settings section called `Turn Windows features on or off`  
 
 ### Linux 
 - [install Docker](https://docs.docker.com/desktop/install/linux-install/)
