@@ -1,6 +1,7 @@
 [Home](Home)
 
 * [Installation](Installation)
+* [Change Log](Change-Log)
 * GUI
   * [Example Datasets](Example-Datasets)
   * [Selections](Selections)
