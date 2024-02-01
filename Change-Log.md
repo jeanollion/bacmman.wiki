@@ -2,7 +2,7 @@
 - added feature: in track mode, ctrl + click displays a track and all connected tracks
 - added feature for Kymographs: display next/previous tracks; this is useful to review kymographs that contains several layers of objects in the direction of the kymograph, in which track links would overlap. This is the case of large microchannels for instance.   
  
-### Version 3.8
+### Version 3.8.0
 - Both Kymographs and Hyperstacks now use lazy-loading of images (meaning they load each slice when needed) which improves responsiveness. 
 - Kymographs are now multichannel
 - Kymographs are sliced: each slice correspond to several timepoints. The amount of timepoints per frame is defined in the menu `Misc > Interactive Image Options > Kymograph Options`, it depends on the size of each frame. 
@@ -13,4 +13,4 @@
 - A color for ROIs can be configured per each object class. 
 - Improved memory management: videos that do not fit in memory can be processed, intermediate images will be automatically stored on the disk, in the folder of the database, and removed afterwards. 
 
-_better late than never!!!_
+_better late than never!!! updates are listed from January 2024 on_
