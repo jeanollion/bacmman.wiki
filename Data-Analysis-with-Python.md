@@ -7,13 +7,13 @@ Selections are subsets of segmented objects.
 They can be created either in BACMMAN or in python.
 See [this page](https://github.com/jeanollion/bacmman/wiki/Selections) for more details on how to use selection in BACMMAN.
 
-[This Notebook](http://nbviewer.jupyter.org/gist/jeanollion/1131043adecc42bd51aa23af2f34f06c?flush_cache=true) illustrates how to:
+This tutorial illustrates how to:
 - Read measurements exported from BACMMAN
 - Import selections created in BACMMAN
 - Create selections in python and export them to BACMMAN:
 
 ## Dependencies
-
+Version >=0.6.1 of PyBacmman is required (`pip install --upgrade PyBacmman`)
 
 ```python
 pip install PyBacmman matplotlib
@@ -23,28 +23,38 @@ pip install PyBacmman matplotlib
 ```python
 import pandas as pd
 import os
-from pybacmman.selections import saveAndOpenSelection
+from pybacmman.dataset import Dataset
 ```
+
+# Dataset Object
+- a Dataset object is created by giving the path to the dataset folder that contains the configuration file
+- if this folder contains a configuration file, a valid dataset object will be created, and the object class names will be imported
+
+```python
+folder_path = "/storage/Images/Workshop" # change this path so that it points to the folder containing experiment folders
+dsName = "MotherMachine"
+ds = Dataset(os.path.join(folder_path, dsName))
+print(ds)
+```
+> MotherMachine oc=['Microchannels', 'Bacteria'] path=/storage/Images/Workshop/MotherMachine
+
+- object class names can be modified
+```python
+ds.set_object_class_name("Microchannels", "MC")
+ds.set_object_class_name(-1, "Bact")
+print(ds)
+```
+> MotherMachine oc=['MC', 'Bact'] path=/storage/Images/Workshop/MotherMachine
 
 ## Import Measurements from BACMMAN
 
-- The next command will read measurments exported from bacmman
-
-
-```python
-dsName = "dataset1" # change to the actual name of the experiment
-objectClassIdx = 1
-folder_path = "/data/Images/BACMMAN/" # change this path so that it points to the folder containing experiment folders
-data = pd.read_csv(os.path.join(folder_path, dsName, f"{dsName}_{objectClassIdx}.csv"), sep=';') # 1 is for the object class #1 = bacteria
-```
-
+- The next command will read measurements exported from bacmman
+- `1` is for the object class #1 = bacteria. alternatively object class name can also be used
 
 ```python
-data
+data = ds.get_data(1) 
+print(data)
 ```
-
-
-
 
 <div>
 
@@ -346,8 +356,6 @@ data
 </div>
 
 
-
-
 ```python
 ax = data.GrowthRateArea.hist(bins=100, range=(-0.01, 0.05))
 ax.set_xlabel("Growth Rate")
@@ -364,19 +372,9 @@ ax.set_title("Bacteria MutH Growth Rate")
 
 
 ```python
-dsName = "dataset1" # change to the actual name of the experiment
-folder_path = "/data/Images/BACMMAN/" # change this path so that it points to the folder containing experiment folders
-selection = pd.read_csv(os.path.join(folder_path, dsName, f"{dsName}_Selections.csv"), sep=';') # 1 is for the object class #1 = bacteria
+selection = ds.get_selections()
+print(selection)
 ```
-
-
-```python
-selection
-```
-
-
-
-
 <div>
 <table border="1" class="dataframe">
   <thead>
@@ -494,34 +492,53 @@ selection
 </table>
 </div>
 
-
-
-You can use this selection to subset a dataframe: use both _Position_ and _Indices_ columns to identify an object.  
-
+A selection can be used to subset a dataframe:
+- either through the function pandas.subset_by_DataFrame use both _Position_ and _Indices_ columns to identify an object (in case several dataset are involved --see DatasetList section-- use also _DatasetName_).
+- or directly by indicating its name in dataset.get_data
 
 ```python
-from pybacmman.pandas import subsetByDataframe
-subset = subsetByDataframe(data, selection, on=["Position", "Indices"])
+from pybacmman.pandas import subset_by_DataFrame
+subset = subset_by_DataFrame(data, selection, on=["Position", "Indices"])
 print(f"number of rows in data: {data.shape[0]}, selection: {selection.shape[0]} subset: {subset.shape[0]}")
 ```
+> number of rows in data: 2787, selection: 28 subset: 28
 
-    number of rows in data: 2787, selection: 28 subset: 28
+```python
+subset2 = ds.get_data(1, "long cells")
+print(f"number of rows in data: {data.shape[0]}, selection: {selection.shape[0]} subset: {subset2.shape[0]}")
+```
+> number of rows in data: 2787, selection: 28 subset: 28
 
 
 ## Export Selections To BACMMAN
 
 - The next command will create a subset of data containing only long cells, and save it as a selection directly into BACMMAN.
 - BACMMAN should be open before executing this command.
-
+- BACMMAN includes a python gateway that is able to listen to queries from python. In the menu Misc> Python Gateway you can set the adress, port and python port and they must match with those set as argument of the _store_selection_ function. If an error occurs, it can be a problem of communication between java and python
+- In case BACMMAN is not open or a communication error occurs, at text file will be saved and BACMMAN will read it next time it will be open. 
 
 
 ```python
-data_subset = data[data.Length>8]
+data_subset = data[data.Length>7]
 print(f"number of objects: {data_subset.shape[0]}")
-saveAndOpenSelection(data_subset, dsName, 1, "long cells", address='127.0.0.1', port=25335, python_proxy_port=25334)
+ds.store_selection(data_subset, 1, "long cells", address='127.0.0.1', port=25333, python_proxy_port=25334)
 ```
+> number of objects: 4
 
-    number of objects: 5
+# Dataset List Object
+- DatasetList objects are designed to manipulate several datasets 
+- They can be created either by: 
+  - passing a list of Dataset objects 
+  - or by passing a folder path that contains several dataset folders. 
+  - In the latter case a filter can be passed in order to select only a subset of existing datasets. Filter can be either a part of the dataset name or a function on the names
+- Retained object classes are the common object classes between all datasets
+- get_data will concatenate data from each dataset in the DatasetList object
+- save_selection will save the corresponding object from each dataset
 
-
-- If an error occurs, if can be a problem of communication between java and python. BACMMAN includes a python gateway that is able to listen to queries from python. In the menu Misc> Python Gateway you can set the adress, port and python port and they must match with those set as argument of the _saveAndOpenSelection_ function.
+```python
+from pybacmman.dataset import DatasetList
+name_filter = lambda f:"JL" in f or "FL17" in f
+dsl  = DatasetList(path = folder_path, filter=name_filter)
+print(dsl)
+```
+ 
