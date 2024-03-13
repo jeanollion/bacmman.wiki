@@ -12,68 +12,6 @@ To edit segmentation and tracking:
 - Press `F1` to display all the shortcuts (`F1` to hide them).
 
 ***
-## Undo feature
-
-When performing manual curation, mistakes can easily happen. 
-BACMMAN provides a simple undo mechanism to revert changes to last commit.  
-One has to commit the changes frequently. 
-
-- Activate it from the menu `Misc > Manual Curation > Safe Mode (undo)` 
-- After making changes you want to keep, commit them from the menu: `Misc > Manual Curation > Commit Changes`
-- To rollback to last commit from the menu: `Misc > Manual Curation > Revert Changes`
-- Note that safe mode implies a slower access to database, so it should be off when processing large datasets. 
-
-## Semi-automatic Curation of Segmentation
-
-### Splitting
-Semi-automatic splitting requires an algorithm.
-It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
-
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_splitter.png" height="350" />
-
-- Select one or several segmented object. 
-- Press `ctrl + S` to split.
-- Each selected object will be split in two (if possible).  
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split1.png" height="150" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split2.png" height="150" />
-</p>
-
-***
-### Creation
-Semi-automatic segmentation requires an algorithm.
-It can be set in the parameter of the object class, alternatively some Segmenters are able to create segmented objects from user-defined points.
-
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_seg.png" height="350" />
-
-- Press `C` to select the `multi-point tool`
-- Click on the center of objects
-- Press `ctrl + C` to segment the objects: they will be displayed in yellow. New objects cannot be created in areas where objects are already created.
-- Press `C` to select the previous tool.
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/seg1.png" height="150" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split2.png" height="150" />
-</p>
-
-***
-### Post-Filtering
-User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
-Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
-
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_post_filters.png" height="350" />
-
-- Select one or several segmented objects
-- Press `ctrl + F`
-<p>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter1.png" height="150"/>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50"/>
-<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter2.png" height="150"/>
-</p>
-in this example the applied post-filter is a **binary close** filter that removes invaginations
-
-***
 
 ## Manual Curation
 
@@ -134,11 +72,62 @@ Merging is performed frame-wise, so segmented object from several frames can be 
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/delete.png" height="150" />
 </p>
 
-***
 ### Pruning: 
 - Select a segmented object 
 - Press `ctrl + P`
 - The selected object as well as all linked objects (at next frames) will be deleted
+
+***
+
+## Semi-automatic Curation of Segmentation
+
+### Splitting
+Semi-automatic splitting requires an algorithm.
+It can be set in the parameter of the object class, alternatively some Segmenters are able to split segmented object.
+
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_splitter.png" height="350" />
+
+- Select one or several segmented object. 
+- Press `ctrl + S` to split.
+- Each selected object will be split in two (if possible).  
+<p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split1.png" height="150" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split2.png" height="150" />
+</p>
+
+***
+### Creation
+Semi-automatic segmentation requires an algorithm.
+It can be set in the parameter of the object class, alternatively some Segmenters are able to create segmented objects from user-defined points.
+
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_seg.png" height="350" />
+
+- Press `C` to select the `multi-point tool`
+- Click on the center of objects
+- Press `ctrl + C` to segment the objects: they will be displayed in yellow. New objects cannot be created in areas where objects are already created.
+- Press `C` to select the previous tool.
+<p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/seg1.png" height="150" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split2.png" height="150" />
+</p>
+
+***
+### Post-Filtering
+User-defined post-filters can be applied to selected objects during manual curation. This is useful for instance to apply a binary closing or to filter objects according to size.
+Post-filters are set in the parameters of the object class to be edited (parameter `Manual Post-Filters`)
+
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/config_manual_post_filters.png" height="350" />
+
+- Select one or several segmented objects
+- Press `ctrl + F`
+<p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter1.png" height="150"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50"/>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/postfilter2.png" height="150"/>
+</p>
+in this example the applied post-filter is a **binary close** filter that removes invaginations
 
 ***
 ## Tracking Links
@@ -151,3 +140,16 @@ Select several segmented objects from several frames:
 _Notes:_
 - When several objects at frame F and several object at frame F+1 are selected, an algorithm that minimizes globally distances will choose the links.
 - Whether segmented objects can merge / split in time is defined in the parameters of the object class. If a merge / split link is assigned to an object class that do not accept them, an error will be flagged for the link. 
+
+*** 
+
+## Undo feature
+
+When performing manual curation, mistakes can easily happen. 
+BACMMAN provides a simple undo mechanism to revert changes to last commit.  
+One has to commit the changes frequently. 
+
+- Activate it from the menu `Misc > Manual Curation > Safe Mode (undo)` 
+- After making changes you want to keep, commit them from the menu: `Misc > Manual Curation > Commit Changes`
+- To rollback to last commit from the menu: `Misc > Manual Curation > Revert Changes`
+- Note that if the program is closed without committing changes, they are lost. 
