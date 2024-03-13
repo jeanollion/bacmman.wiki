@@ -3,6 +3,7 @@
 To edit segmentation and tracking:
 - Open an interactive _Kymograph_ or _Hyperstack_
 - Set the object class you wish to edit as _interactive structure_ (it can be changed by pressing i when an interactive image is active): all actions will be performed on this object class. 
+- Hold `Shift` to add objects to the current selection
 - When an action requires drawing with an imageJ tool (e.g. freehand line) first draw, and before releasing the mouse press the modifiers key(s) (e.g. Ctrl, Shift, Alt).
 - All the shortcuts only work when the active image is an interactive images (_Kymograph_ or _Hyperstack_)
 - Note that you can select whole tracks in track mode (press `S` to toggle ON/OFF track mode). This is useful to [split](#Splitting) / [merge](#Merging) / [post-filter](#Post-Filtering) whole tracks at once. 
