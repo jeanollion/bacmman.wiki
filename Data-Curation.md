@@ -2,12 +2,14 @@
 
 To edit segmentation and tracking:
 - Open an interactive _Kymograph_ or _Hyperstack_
-- Set the object class you wish to edit as _interactive structure_, and select the objects you wish to edit. 
+- Set the object class you wish to edit as _interactive structure_ (it can be changed by pressing i when an interactive image is active): all actions will be performed on this object class. 
+- When an action requires drawing with an imageJ tool (e.g. freehand line) first draw, and before releasing the mouse press the modifiers key(s) (e.g. Ctrl, Shift, Alt).
+- All the shortcuts only work when the active image is an interactive images (_Kymograph_ or _Hyperstack_)
 - Note that you can select whole tracks in track mode (press `S` to toggle ON/OFF track mode). This is useful to [split](#Splitting) / [merge](#Merging) / [post-filter](#Post-Filtering) whole tracks at once. 
-- Tracking links can be affected by curation of segmentation (Splitting / Merging / Region creation): always remember check and [correct them](Data-Curation#Tracking-Links).
+- Tracking links are propagated automatically as much as possible when performing curation of segmentation (Splitting / Merging / Region creation), but it is sometimes impossible so always remember check (Ctrl + Q) and [correct them](Data-Curation#Tracking-Links). 
+- Always edit the parent object class before the child object class (e.g. microchannel is parent class of bacteria in the case of bacteria growing in microchannels). After editing a parent object class, segmentation and tracking of children class may need to be re-run (except when deleting a whole parent track).
 - A simple [undo](#Undo) feature is available
 - Press `F1` to display all the shortcuts (`F1` to hide them).
-
 
 ***
 ## Undo feature
