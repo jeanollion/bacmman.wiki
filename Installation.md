@@ -78,5 +78,5 @@ Below are details the steps to install Docker as well as a GPU passthrough.
 - if WSL-related errors appear while training: disable `Windows hypervisor platform` in the settings section called `Turn Windows features on or off`  
 
 ### Linux 
-- [install Docker](https://docs.docker.com/desktop/install/linux-install/)
+- [install Docker Engine](https://docs.docker.com/engine/install/)
 - install [Nvidia container toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#install-guide)
