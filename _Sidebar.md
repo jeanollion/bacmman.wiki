@@ -11,6 +11,7 @@
   * [Omero](Omero)
 * Tutorials:
   * [DiSTNet](DistNet)
+  * [DiSTNet2D](DistNet2D)
   * [Deep Learning Denoising](Deep-Learning-Fluorescence-Denoising)
   * [Adapt DistNet](FineTune-DistNet)
   * [Data Analysis with Python](Data-Analysis-with-Python)
