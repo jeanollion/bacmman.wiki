@@ -3,9 +3,10 @@ is a software allowing fast and reliable automated image analysis of high-throug
 
 # Which data can be processed by BACMMAN ?
 
+BACMMAN was initially designed to analyse data from Mother machine experiments, but has now been extended to 3D data, and 2D+time data. 
+
 ## Mother Machine data
 
-BACMMAN was initially designed to analyse data from Mother machine experiments.
 The [mother machine](https://www.cell.com/current-biology/fulltext/S0960-9822(10)00524-5) is a very popular microfluidic device allowing investigating biological processes in bacteria at the single-cell level.
 BACMMAN can segment and track bacteria imaged either in phase-contrast or in fluorescence, as well as segment and track intracellular spots. The intracellular spots can be for instance DNA replication errors, i.e. mismatches which is the case of the data from [Robert et al. Mutation dynamics and fitness effects followed in single cells, Science 2018](http://science.sciencemag.org/content/359/6381/1283). Here, we provide three examples of different datasets analysed by BACMMAN from that publication. To download this data see [Example Datasets](Example-Datasets).
 
