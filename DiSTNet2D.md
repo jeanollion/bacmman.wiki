@@ -8,4 +8,4 @@ We will see how to:
 2. Run the analysis
 3. Visualize and export results
 
-If necessary, [install bacmman](Installation), along with Tensorflow 2. If you do not know which option to choose between CPU and GPU, choose CPU.
+If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow the [Install From FIJI](Installation#install-from-fiji) and the [Tensorflow 2.x (CPU)](Installation#tensorflow-2x-cpu) or [Tensorflow 2.x (GPU)](Installation#tensorflow-2x-gpu) instructions. If you do not know which option to choose between CPU and GPU, choose CPU.
