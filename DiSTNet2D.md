@@ -25,3 +25,42 @@ Click Load Public Configuration.
 Select Distnet2D > PhC-C2DH-PA14 (or Fluo-C2DH-HBEC). 
 Choose a local name for the dataset.
 Click OK.
+
+## Downloading sample video
+Go to Import/Export > Sample dataset > Cell tracking > Bacteria 2D (or Human Cells 2D). 
+Choose a local folder to save the .tif file.
+Click Download.
+
+## Loading and processing a video
+Load video into BACMMAN:
+Click on the Home tab.
+Right-click in the Position window area.
+Select Import/re-link image.
+Navigate to the folder where the .tif file is saved and select the file.
+
+Test in simplified mode:
+Click on the Configuration test tab.
+Select Simplified in the Test mode area.
+Select Processing in the Step area.
+You can reduce the frame range to speed up computation: Right-click on the Frame range area
+and move the sliders.
+Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation.
+The first time you launch, there may be a long initialization of the database (dozens of seconds). o CPU processing time for the bacterial sample dataset:
+Macbook early 2015, with MacOS Mojave: 10 seconds/frame
+PC with Intel Core i7-8559U and Windows 11: 3 seconds/frame
+PC with Intel Core i7-8700 and Windows 11: 2 seconds/frame
+AMD Ryzen 3 5425u with Ubuntu 22.04: 3 seconds/frame
+The results are displayed in a "Hyperstack" window, where each color represents a track. The EDM and center map are displayed as well.
+
+Test in advanced mode:
+Click on the Configuration test tab.
+Select Advanced in the Test mode area. The configuration tree now shows all available options
+for the Prediction, Segmentation, and Tracking stages. By default, all settings are adequate for processing the provided datasets, but you can adjust them as needed. Right-click on an option to explore the possible values (among a drop-down menu or a numerical value).
+Select Processing in the Step area.
+You can reduce the frame range to speed up computation: Right-click on the Frame range area
+and move the sliders.
+Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation
+In advanced mode, all predicted proxies are displayed along the result window (EDM, GDCM,
+centers, dX, dY). Feel free to explore all the proxies, change settings and see the effect on the results. For instance, if you increase the Tracker:DistNet2D > Segmentation > Min Max EDM Threshold, less cells will be detected.
+The post-processing stage can be turned off with the option Tracking>Post- Processing>NO_POST_PROCESSING.
+If you are satisfied with the current configuration, you can now process the entire movie.
