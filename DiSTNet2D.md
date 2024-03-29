@@ -39,7 +39,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 1. Click on the `Configuration test` tab.
 2. Select `Simplified` in the _Test mode_ area.
 3. Select `Processing` in the _Step_ area.
-4. You can reduce the frame range to speed up computation: Right-click on the Frame range area and move the sliders.
+4. You can reduce the frame range to speed up computation: Right-click on the _Frame range_ area and move the sliders.
 5. Right-click on `DistNet2D > Test Segmentation and Tracking` to launch the computation.
 6. The first time you launch, there may be a long initialization of the database (dozens of seconds).
 
@@ -56,7 +56,7 @@ The results are displayed in a "Hyperstack" window, where each color represents 
 2. Select `Advanced` in the _Test mode_ area. The configuration tree now shows all available options for the Prediction, Segmentation, and Tracking stages. By default, all settings are adequate for processing the provided datasets, but you can adjust them as needed. 
 3. Right-click on an option to explore the possible values (among a drop-down menu or a numerical value).
 4. Select `Processing` in the _Step_ area.
-5. You can reduce the frame range to speed up computation: Right-click on the Frame range area and move the sliders.
+5. You can reduce the frame range to speed up computation: Right-click on the _Frame range_ area and move the sliders.
 6. Right-click on `DistNet2D > Test Segmentation and Tracking` to launch the computation.
 7. In advanced mode, all predicted proxies are displayed along the result window (EDM, GDCM, centers, dX, dY). Feel free to explore all the proxies, change settings and see the effect on the results. For instance, if you increase the `Tracker:DistNet2D > Segmentation > Min Max EDM Threshold`, less cells will be detected.
 9. The post-processing stage can be turned off with the option `Tracking>Post- Processing>NO_POST_PROCESSING`.
