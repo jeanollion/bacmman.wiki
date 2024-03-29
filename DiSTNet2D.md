@@ -12,7 +12,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 
 ## Launching Bacmman
 1. Start the BACMMAN plugin
-2. In Fiji, go to Plugins > BACMMAN > BACteria in Mother Machine ANalyzer.
+2. In Fiji, go to `Plugins > BACMMAN > BACteria in Mother Machine ANalyzer`
 3. Set Working directory (at the first use): Right-click on the Working directory area and select a folder where you want to store BACMMAN data.
 
 ## Creating a new dataset
