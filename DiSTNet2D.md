@@ -24,25 +24,27 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 6. Click OK.
 
 ## Downloading sample video
-Go to Import/Export > Sample dataset > Cell tracking > Bacteria 2D (or Human Cells 2D). 
-Choose a local folder to save the .tif file.
-Click Download.
+1. Go to Import/Export > Sample dataset > Cell tracking > Bacteria 2D (or Human Cells 2D). 
+2. Choose a local folder to save the .tif file.
+3. Click Download.
 
 ## Loading and processing a video
-Load video into BACMMAN:
-Click on the Home tab.
-Right-click in the Position window area.
-Select Import/re-link image.
-Navigate to the folder where the .tif file is saved and select the file.
+1.Load video into BACMMAN:
+* Click on the Home tab.
+* Right-click in the Position window area.
+* Select Import/re-link image.
+* Navigate to the folder where the .tif file is saved and select the file.
 
-Test in simplified mode:
-Click on the Configuration test tab.
-Select Simplified in the Test mode area.
-Select Processing in the Step area.
-You can reduce the frame range to speed up computation: Right-click on the Frame range area
-and move the sliders.
-Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation.
-The first time you launch, there may be a long initialization of the database (dozens of seconds). o CPU processing time for the bacterial sample dataset:
+2. Test in simplified mode:
+* Click on the Configuration test tab.
+* Select Simplified in the Test mode area.
+* Select Processing in the Step area.
+* You can reduce the frame range to speed up computation: Right-click on the Frame range area
+* and move the sliders.
+* Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation.
+* The first time you launch, there may be a long initialization of the database (dozens of seconds).
+
+CPU processing time for the bacterial sample dataset:
 Macbook early 2015, with MacOS Mojave: 10 seconds/frame
 PC with Intel Core i7-8559U and Windows 11: 3 seconds/frame
 PC with Intel Core i7-8700 and Windows 11: 2 seconds/frame
