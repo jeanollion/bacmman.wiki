@@ -58,7 +58,50 @@ The results are displayed in a "Hyperstack" window, where each color represents 
 4. Select Processing in the Step area.
 5. You can reduce the frame range to speed up computation: Right-click on the Frame range area and move the sliders.
 6. Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation
-7. In advanced mode, all predicted proxies are displayed along the result window (EDM, GDCM,
-8. centers, dX, dY). Feel free to explore all the proxies, change settings and see the effect on the results. For instance, if you increase the Tracker:DistNet2D > Segmentation > Min Max EDM Threshold, less cells will be detected.
+7. In advanced mode, all predicted proxies are displayed along the result window (EDM, GDCM, centers, dX, dY). Feel free to explore all the proxies, change settings and see the effect on the results. For instance, if you increase the Tracker:DistNet2D > Segmentation > Min Max EDM Threshold, less cells will be detected.
 9. The post-processing stage can be turned off with the option Tracking>Post- Processing>NO_POST_PROCESSING.
 10. If you are satisfied with the current configuration, you can now process the entire movie.
+
+### Process the entire movie
+1. Click the Home tab.
+2. Select the position you want to process in the Position window area, select Bacteria in the Objects area, select Segment and Track in the Tasks area.
+3. Go to menu Run > Run selected task.
+4. The result database is automatically saved on the hard drive in the subfolder corresponding to
+the position, within the folder defined as the working directory.
+
+## Visualizing and editing results
+### Visualize the results:
+1. After the processing is complete, go to the Data Browsing tab.
+2. Right-click on the position name corresponding to the position you analyzed in the Segmentation & Tracking Results area.
+3. Select Open Hyperstack > Bacteria.
+4. A window showing the analyzed movie opens. To display the results, press Ctrl+Q.
+5. In track mode, the contour of each cell is colored according to its track ID. Each press on Ctrl+Q randomizes the contour colors. In object mode, all contours are displayed in pink. To switch between modes, press S.
+6. All the shortcuts are listed in the Help window (F1).
+
+### Edit the results:
+* You can make edits to the results such as creating a cell, splitting a cell, merging multiple cells, and more.
+* You can create or delete links.
+* Refer to the Help windows (F1) for the complete lists of tools, and this page about [data curation](Data-Curation) for further assistance.
+* All changes are automatically saved on the database file (unless the safe mode is activated, by pressing U).
+
+## Exporting data
+### Export as tabular data:
+1. Go to menu Options > Measurements > Extract by position. Select true.
+2. Click on the Home tab.
+3. Select the position you want to process in the Position window area, select Bacteria in the Objects area, select Measurements in the Task area.
+4. Go to menu Run > Run selected task.
+5. The software performs measurements on every track.
+6. Select the position you want to process in the Position window area, select Bacteria in the Objects area, select Extract measurements in the Task area. o Select the menu Run > Run selected task.
+7. A .csv file is created in the dataset folder.
+
+### Export as label image:
+1. Click on the Data Browsing tab.
+2. Right-click on the position you want to process and select Create Selection > Viewfield.
+3. Click on the Home tab.
+4. Right-click in the Tasks to execute area and select Extract Dataset > Add new dataset extraction task to list.
+5. Click on Viewfield in the Selections area.
+6. Right-click on output file and enter a name for the file.
+7. Click on the arrow left to Features, then on the arrow next to Feature #0. Right-click on Feature
+and select Modules > Labels.
+8. Click OK. Then, right-click in the Tasks to execute area and select Run all tasks.
+9. A .hdf5 file is created in the dataset folder. This file contains the label images and can be opened within Fiji.
