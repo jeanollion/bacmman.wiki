@@ -29,7 +29,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 3. Click Download.
 
 ## Loading and processing a video
-1.Load video into BACMMAN:
+1. Load video into BACMMAN:
 * Click on the Home tab.
 * Right-click in the Position window area.
 * Select Import/re-link image.
