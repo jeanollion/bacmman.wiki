@@ -51,15 +51,14 @@ CPU processing time for the bacterial sample dataset:
 
 The results are displayed in a "Hyperstack" window, where each color represents a track. The EDM and center map are displayed as well.
 
-Test in advanced mode:
-Click on the Configuration test tab.
-Select Advanced in the Test mode area. The configuration tree now shows all available options
-for the Prediction, Segmentation, and Tracking stages. By default, all settings are adequate for processing the provided datasets, but you can adjust them as needed. Right-click on an option to explore the possible values (among a drop-down menu or a numerical value).
-Select Processing in the Step area.
-You can reduce the frame range to speed up computation: Right-click on the Frame range area
-and move the sliders.
-Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation
-In advanced mode, all predicted proxies are displayed along the result window (EDM, GDCM,
-centers, dX, dY). Feel free to explore all the proxies, change settings and see the effect on the results. For instance, if you increase the Tracker:DistNet2D > Segmentation > Min Max EDM Threshold, less cells will be detected.
-The post-processing stage can be turned off with the option Tracking>Post- Processing>NO_POST_PROCESSING.
-If you are satisfied with the current configuration, you can now process the entire movie.
+### Test in advanced mode:
+1. Click on the Configuration test tab.
+2. Select Advanced in the Test mode area. The configuration tree now shows all available options for the Prediction, Segmentation, and Tracking stages. By default, all settings are adequate for processing the provided datasets, but you can adjust them as needed. 
+3. Right-click on an option to explore the possible values (among a drop-down menu or a numerical value).
+4. Select Processing in the Step area.
+5. You can reduce the frame range to speed up computation: Right-click on the Frame range area and move the sliders.
+6. Right-click on DistNet2D > Test Segmentation and Tracking to launch the computation
+7. In advanced mode, all predicted proxies are displayed along the result window (EDM, GDCM,
+8. centers, dX, dY). Feel free to explore all the proxies, change settings and see the effect on the results. For instance, if you increase the Tracker:DistNet2D > Segmentation > Min Max EDM Threshold, less cells will be detected.
+9. The post-processing stage can be turned off with the option Tracking>Post- Processing>NO_POST_PROCESSING.
+10. If you are satisfied with the current configuration, you can now process the entire movie.
