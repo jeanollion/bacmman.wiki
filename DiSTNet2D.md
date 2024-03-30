@@ -24,7 +24,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 6. Click `OK`.
 
 ## Downloading sample video
-1. Go to` Import/Export > Sample dataset > Cell tracking > Bacteria 2D` (or `Human Cells 2D`). 
+1. Go to `Import/Export > Sample dataset > Cell tracking > Bacteria 2D` (or `Human Cells 2D`). 
 2. Choose a local folder to save the .tif file.
 3. Click `Download`.
 
