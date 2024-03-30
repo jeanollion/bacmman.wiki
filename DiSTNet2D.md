@@ -30,7 +30,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 
 ## Loading and processing a video
 ### Load video into BACMMAN:
-1. Click on the `Home tab.`
+1. Click on the `Home tab`.
 2. Right-click in the _Position window_ area.
 3. Select `Import/re-link image`.
 4. Navigate to the folder where the .tif file is saved and select the file.
