@@ -64,7 +64,7 @@ The results are displayed in a "Hyperstack" window, where each color represents 
 
 ### Process the entire movie
 1. Click the `Home` tab.
-2. Select the position you want to process in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Segment and Track` in the _Tasks_ area.
+2. Select the position you want to process in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Segment and Track` in the _Tasks_ area. 
 3. Go to menu `Run > Run selected task`.
 4. The result database is automatically saved on the hard drive in the subfolder corresponding to
 the position, within the folder defined as the working directory.
