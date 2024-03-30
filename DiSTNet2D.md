@@ -62,7 +62,7 @@ The results are displayed in a "Hyperstack" window, where each color represents 
 9. The post-processing stage can be turned off with the option `Tracking>Post- Processing>NO_POST_PROCESSING`.
 10. If you are satisfied with the current configuration, you can now process the entire movie.
 
-### Process the entire movie
+### Process the entire movie:
 1. Click the `Home` tab.
 2. Select the position you want to process in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Segment and Track` in the _Tasks_ area. 
 3. Go to menu `Run > Run selected task`.
