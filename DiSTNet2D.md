@@ -17,7 +17,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow t
 
 ## Creating a new dataset
 1. Go to `Dataset > New dataset from online library`.
-2. Enter username: XXXXXX. (To be released soon)
+2. Enter username: `jeanollion`
 3. Click `Load Public Configuration`.
 4. Select `Distnet2D > PhC-C2DH-PA14` (or `Fluo-C2DH-HBEC`). 
 5. Choose a local name for the dataset.
