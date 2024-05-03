@@ -10,6 +10,8 @@ We will see how to:
 
 If necessary, [install bacmman](Installation), along with Tensorflow 2. Follow the [Install From FIJI](Installation#install-from-fiji) and the [Tensorflow 2.x (CPU)](Installation#tensorflow-2x-cpu) or [Tensorflow 2.x (GPU)](Installation#tensorflow-2x-gpu) instructions. If you do not know which option to choose between CPU and GPU, choose CPU.
 
+This should work smoothly on Linux, Windows, and MacOS X with Intel CPU. Recent Apple computers (M1/M2/M3) are [https://github.com/tensorflow/java/issues/394](unsupported).
+
 ## Launching Bacmman
 1. Start the BACMMAN plugin
 2. In Fiji, go to `Plugins > BACMMAN > BACteria in Mother Machine ANalyzer`
