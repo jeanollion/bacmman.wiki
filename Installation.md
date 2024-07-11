@@ -51,8 +51,8 @@ After having installed BACMMAN, restart FIJI and activate the update site: `BACM
 ## Tensorflow 2.x (GPU)
 **Only for Linux and Windows**
 Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
-- Install [Cuda 11.0, 11.1 or 11.2](https://developer.nvidia.com/cuda-downloads). 
-- Install [cudnn 8.x](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html).
+- Install [Cuda 11.0, 11.1 or 11.2](https://developer.nvidia.com/cuda-11.2.0-download-archive). 
+- Install [cudnn 8.x](https://developer.nvidia.com/rdp/cudnn-archive).
 - Note that the GPU driver do not need to be v460, it can be a recent one (the CUDA Version displayed with nvidia-smi do not need to be the same as installed previously) 
 - Since installation of this version of CUDA can be cubersome we provide detailed instructions [here](Install-CUDA-11.2)
 - Choose one of the two following method to install the related bacmman dependencies:
