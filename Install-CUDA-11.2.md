@@ -13,3 +13,8 @@
 - `export PATH=$CUDA_HOME:$PATH`
 - `export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH` 
 - `sudo apt-get install libcublas-12-0`
+
+
+Windows
+- Install [Cuda 11.2](https://developer.nvidia.com/cuda-11.2.0-download-archive). 
+- Install [cudnn 8.9.7 for cuda 11.x](https://developer.nvidia.com/rdp/cudnn-archive).
