@@ -17,4 +17,7 @@
 
 Windows
 - Install [Cuda 11.2](https://developer.nvidia.com/cuda-11.2.0-download-archive). 
-- Install [cudnn 8.9.7 for cuda 11.x](https://developer.nvidia.com/rdp/cudnn-archive).
+- Install cudnn
+  - Download and unzip [cudnn 8.9.7 for cuda 11.x](https://developer.nvidia.com/rdp/cudnn-archive).
+  - Find CUDA installation folder, for instance: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.2\
+  - Copy respective files from cuDNN to CUDA installation folder. From bin to bin, include to include, lib/x64 to lib/x64
