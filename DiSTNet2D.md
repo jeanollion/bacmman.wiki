@@ -1,6 +1,6 @@
 # Segmentation and Tracking with DiSTNet2D
 
-This tutorial is based on the work described in [this publication](https://arxiv.org/abs/2310.19641).
+This tutorial is based on the work described in [this publication](https://journals.aps.org/prxlife/abstract/10.1103/PRXLife.2.023004).
 DiSTNet2D is a deep learning-based method that simultaneously segment and track bacteria, leveraging temporal information from neighboring frames.
 
 We will see how to:
