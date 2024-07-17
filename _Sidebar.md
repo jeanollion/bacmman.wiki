@@ -10,10 +10,8 @@
   * [Online Configuration Library](Online-Configuration-Library)
   * [Omero](Omero)
 * Tutorials:
-  * [DiSTNet](DistNet)
+  * [Generic Segmentation with PixMClass](Train-and-use-PixMClass)
   * [DiSTNet2D](DistNet2D)
-  * [Deep Learning Denoising](Deep-Learning-Fluorescence-Denoising)
-  * [Adapt DistNet](FineTune-DistNet)
   * [Data Analysis with Python](Data-Analysis-with-Python)
 * [Adapt configuration](How-to-Adapt-Configuration)
 * Extend BACMMAN
