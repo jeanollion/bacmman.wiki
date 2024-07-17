@@ -1,3 +1,5 @@
+_EDIT 07/2024: DiSTNet is now deprecated. Please use DiSTNet2D, that performs much better event for mother machine data._
+
 DistNet is described in [this publication](https://arxiv.org/abs/2003.07790). 
 In order to segment and track bacteria whose aspect differ substantially from the bacteria DistNet was trained on, a training is necessary to get optimal performances. 
 It is either possible to train DistNet from scratch or to fine-tune it. The second option requires a smaller dataset than the first one. 
