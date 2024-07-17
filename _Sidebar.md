@@ -12,7 +12,7 @@
 * Tutorials:
   * [Generic Segmentation with PixMClass](Train-and-use-PixMClass)
   * [DiSTNet2D](DistNet2D)
-  * [Train DiSTNet2D)(Training-DiSTNet2D)
+  * [Train DiSTNet2D](Training-DiSTNet2D)
   * [Data Analysis with Python](Data-Analysis-with-Python)
 * [Adapt configuration](How-to-Adapt-Configuration)
 * Extend BACMMAN
