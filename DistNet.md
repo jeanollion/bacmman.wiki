@@ -1,3 +1,5 @@
+_EDIT 07/2024: DiSTNet is now deprecated. Please use DiSTNet2D, that performs much better event for mother machine data._
+
 # Deep Bacteria Segmentation and Tracking with DistNet: Bacmman Module
 
 This tutorial is based on the work described in [this publication](https://arxiv.org/abs/2003.07790).
