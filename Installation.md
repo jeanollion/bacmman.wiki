@@ -28,10 +28,10 @@ To use this feature,  install the update site `OMERO 5.5-5.6`
 # Deep Learning
 
 **By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MACOSX**
-Legacy Tensorflow 1x versions are provided below but not supported anymore. 
 
 ## Tensorflow 2.x (CPU)
-**Only for Linux, Windows, and MacOS X with Intel CPU.** Recent Apple computers (M1/M2/M3) are [unsupported](https://github.com/tensorflow/java/issues/394).
+**Only for Linux, Windows, and MacOS X with Intel CPU.** 
+Recent Apple computers (M1/M2/M3) are [not supported yet](https://github.com/tensorflow/java/issues/394).
 
 Since version 3.1.0, bacmman includes binding for tensorflow 2.x. 
 
