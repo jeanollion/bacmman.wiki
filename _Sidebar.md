@@ -15,7 +15,6 @@
   * [Train DiSTNet2D](Training-DiSTNet2D)
   * [Data Analysis with Python](Data-Analysis-with-Python)
   * [Adapt configuration](How-to-Adapt-Configuration)
-  * Extend BACMMAN
   * [Developer Documentation](Developer-Documentation)
   * [Implementation of a module](Example-of-implementation-of-a-measurement-module)
 * [Command line mode](Headless-Mode)
