@@ -1,6 +1,7 @@
 # PixMClass : a multiclass pixel classifier
-PixMClass is a segmentation method based on neural network that classifies pixel into background/forground/contour. 
-It has been described used in the work [Near-infrared co-illumination of fluorescent proteins reduces photobleaching and phototoxicity](https://doi.org/10.1038/s41587-023-01893-7). Please cite this work when using this method. 
+PixMClass is a segmentation method based on neural network that classifies pixel into background/forground/contour categories with very low training set requirement. 
+
+It has been described and used in the work [Near-infrared co-illumination of fluorescent proteins reduces photobleaching and phototoxicity](https://doi.org/10.1038/s41587-023-01893-7). Please cite this work when using this method. 
 
 It is similar to [Ilastik pixel classification](https://www.ilastik.org/documentation/pixelclassification/pixelclassification) procedure, but uses a deep neural network.
 
@@ -45,7 +46,7 @@ For cell segmentation, one typically defines 3 categories of pixels: inside cell
 ## Prediction
 - This step currently requires to [install Tensorflow](https://github.com/jeanollion/bacmman/wiki/Installation#deep-learning) and can be performed with or without a GPU. 
 - Create a new dataset from the online library, `username = jeanollion`, `folder = Seg3Class`, `configuration = Prediction`.
-- Import some images
+- Import some images. Samples can be downloaded from the menu `Import/Export > Sample Datasets > Segmentation > Neutrophils`
 - From the `Configuration Test` tab, choose `Processing` in the `Step` panel and right-click on `Tensorflow Model` to choose `Configure from Library` as in the screenshot. The library will open, choose the previously uploaded model and click on `Configure Parameter`
 - To test the prediction, right-click on `Segmentation algorithm` and choose `Test Segmenter`
 ![](https://github.com/jeanollion/bacmman/wiki/resources/pixmclass/configure_model.png)
