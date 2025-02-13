@@ -15,7 +15,7 @@
 - `sudo apt-get install libcublas-12-0`
 
 
-Windows
+# Windows
 - Install [Cuda 11.2](https://developer.nvidia.com/cuda-11.2.0-download-archive). 
 - Install cudnn
   - Download and unzip [cudnn 8.9.7 for cuda 11.x](https://developer.nvidia.com/rdp/cudnn-archive).
