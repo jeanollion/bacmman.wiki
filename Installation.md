@@ -72,7 +72,7 @@ Since version 3.1.0, bacmman includes binding with tensorflow 2.x.
 ## Docker
 Since version 3.6.0 bacmman can train neural networks on GPUs through Docker, which is one of the easiest way to train and use neural network on Nvidia GPUs. 
 It requires a Nvidia GPU, Linux or Windows 11 (Windows 10 requires a few more steps not detailed here).
-Below are details the steps to install Docker as well as a GPU passthrough.
+Below are details the steps to install Docker as well as a GPU passthrough (windows and linux only).
 
 ### Windows 11
 - if not already done, [install Nvidia drivers](https://www.nvidia.com/Download/index.aspx). Running the command `nvidia-smi` allows to check that driver are properly installed. 
@@ -88,4 +88,4 @@ Below are details the steps to install Docker as well as a GPU passthrough.
 - If the message `error: Access denied` change the access rights: `sudo chmod 666 /var/run/docker.sock`
 
 ### Mac
-- [Install docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/) for your CPU architecture : apple silicon (M1, M2, M3..) or intel.
+- [Install Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/) for your CPU architecture : Apple Silicon (M1, M2, M3..) or Intel.
