@@ -86,3 +86,6 @@ Below are details the steps to install Docker as well as a GPU passthrough.
 - [Install Docker Engine](https://docs.docker.com/engine/install/)
 - Install [Nvidia container toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#install-guide)
 - If the message `error: Access denied` change the access rights: `sudo chmod 666 /var/run/docker.sock`
+
+### Mac
+- [Install docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/) for your CPU architecture : apple silicon (M1, M2, M3..) or intel.
