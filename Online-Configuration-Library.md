@@ -53,7 +53,7 @@ It is also possible to compare only a part of a configuration. In the `Step` pan
 Since version 3.8.2, a block imported from the library keeps track of it's ID in the library. This allows to easily update it when the remote version changes. 
 Update is performed either: 
 - manually: right-click menu on the block in the configuration tree and select `update from configuration library`. 
-- or when downloading a whole configuration that has blocks that have their own independent entries in the library. Those blocks are updated if the variable `auto update` is true (available on right-click on the block in the configuration tree). 
+- or when downloading a whole configuration from the library that has blocks that have their own independent entries in the library. Those blocks are updated if the variable `auto update` is true (available on right-click on the block in the configuration tree). 
 
 ![](resources/configuration_library/block_id.png)
 
