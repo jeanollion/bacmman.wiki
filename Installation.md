@@ -75,12 +75,12 @@ It requires a Nvidia GPU, Linux or Windows 11 (Windows 10 requires a few more st
 Below are details the steps to install Docker as well as a GPU passthrough (windows and linux only).
 
 ### Windows 11
-- if not already done, [install Nvidia drivers](https://www.nvidia.com/Download/index.aspx). Running the command `nvidia-smi` allows to check that driver are properly installed. 
-- [install WSL2](https://learn.microsoft.com/en-us/windows/wsl/install)
+- if not already done and if docker is to be used for neural network training or prediction, [install Nvidia drivers](https://www.nvidia.com/Download/index.aspx). Running the command `nvidia-smi` allows to check that driver are properly installed. 
+- install WSL2: run `wsl --install` in a power shell with administrative rights and restart the computer. [more information](https://learn.microsoft.com/en-us/windows/wsl/install)
 - [install Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - when starting Docker, if an error related to virtualization, make sure [virtualization is enabled in the BIOS](https://docs.docker.com/desktop/troubleshoot/topics/#virtualization)
 - in docker settings, make sure WSL2-based engine is used. 
-- if WSL-related errors appear while training: disable `Windows hypervisor platform` in the settings section called `Turn Windows features on or off`  
+- if WSL-related errors appear while training a neural network: disable `Windows hypervisor platform` in the settings section called `Turn Windows features on or off`  
 
 ### Linux 
 - [Install Docker Engine](https://docs.docker.com/engine/install/)
