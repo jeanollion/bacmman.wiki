@@ -55,6 +55,8 @@ Update is performed either:
 - manually: right-click menu on the block in the configuration tree and select `update from configuration library`. 
 - or when downloading a whole configuration that has blocks that have their own independent entries in the library. Those blocks are updated if the variable `auto update` is true (available on right-click on the block in the configuration tree). 
 
+![](resources/configuration_library/block_id.png)
+
 # Create Dataset from the Library
 Choose the menu command `Dataset>New Dataset from Online Library`
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/createDSFromLib.png)
