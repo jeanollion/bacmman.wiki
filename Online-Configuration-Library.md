@@ -41,13 +41,19 @@ You need to be logged in in to be able to edit configurations in the library. Se
 Changes made in the 'remote configuration' panel cannot be saved to the remote library.
 
 
-## Manage parts of configurations
+## Manage configurations blocks
 It is also possible to compare only a part of a configuration. In the `Step` panel one can choose:
-- `Whole Configuration`: allows to edit all the elements of the configuration. The whole experiment will be displayed in the `Local Configuration` and `Remote Configuration` panels
-- `Pre-processing`: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `Local Configuration` panel. Remote pre-processing pipelines will be displayed in the `Remote Configuration` panel
-- `Processing`: allows to edit processing pipeline of a given object class. When selecting an object class, its processing pipeline will be displayed in the `Local Configuration` panel. Remote processing pipelines will be displayed in the `Remote Configuration` panel. Note that in this mode, the `Remote Configuration` panel will display both remote configuration that contain only one processing pipeline, and also each processing pipeline of remote configuration that contain full configuration, in this case the name will be: _\<configuration name> [\<object class name>]_
+- `Whole Configuration`: allows to edit all the elements of the configuration. The whole experiment will be displayed in the `Local Configuration` and `Remote Configuration` panels. 
+- `Pre-processing`: allows to edit pre-processing for each position and/or template. When selecting either the template or a position, and its pre-processing pipeline will be displayed in the `Local Configuration` panel. Remote pre-processing pipelines will be displayed in the `Remote Configuration` panel. Pre-processing pipelines are visible either in `Configuration` or `Configuration Test` tabs. 
+- `Processing`: allows to edit processing pipeline of a given object class. When selecting an object class, its processing pipeline will be displayed in the `Local Configuration` panel. Remote processing pipelines will be displayed in the `Remote Configuration` panel. Note that in this mode, the `Remote Configuration` panel will display both remote configuration that contain only one processing pipeline, and also each processing pipeline of remote configuration that contain full configuration, in this case the name will be: _\<configuration name> [\<object class name>]_ . Processing pipelines are visible either in `Configuration` or `Configuration Test` tabs. 
+- `Measurement`: edit the measurement list. Measurement list is available in the `Configuration` tab. 
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/configuration_library/main_processing.png)
+
+Since version 3.8.2, a block imported from the library keeps track of it's ID in the library. This allows to easily update it when the remote version changes. 
+Update is performed either: 
+- manually: right-click menu on the block in the configuration tree and select `update from configuration library`. 
+- or when downloading a whole configuration that has blocks that have their own independent entries in the library. Those blocks are updated if the variable `auto update` is true (available on right-click on the block in the configuration tree). 
 
 # Create Dataset from the Library
 Choose the menu command `Dataset>New Dataset from Online Library`
