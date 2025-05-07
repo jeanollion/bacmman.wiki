@@ -76,7 +76,7 @@ Below are details the steps to install Docker as well as a GPU passthrough (wind
 
 ### Windows 11
 - if not already done and if docker is to be used for neural network training or prediction, [install Nvidia drivers](https://www.nvidia.com/Download/index.aspx). Running the command `nvidia-smi` allows to check that driver are properly installed. 
-- install WSL2: run `wsl --install` in a power shell with administrative rights and restart the computer. [more information](https://learn.microsoft.com/en-us/windows/wsl/install)
+- install WSL2: run `wsl --install` in a power shell with administrator rights and restart the computer. [more information](https://learn.microsoft.com/en-us/windows/wsl/install)
 - [install Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - when starting Docker, if an error related to virtualization, make sure [virtualization is enabled in the BIOS](https://docs.docker.com/desktop/troubleshoot/topics/#virtualization)
 - in docker settings, make sure WSL2-based engine is used. 
