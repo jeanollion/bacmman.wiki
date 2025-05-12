@@ -21,7 +21,8 @@ A Docker container is a running instance of a Docker image, providing an isolate
 The `Run Notebook` panel allows to manage the notebook sever on which a notebook will be executed. 
 Select the Docker image (usually the latest version). 
 When clicking on the `Start` button, a container will be created associated to the selected port and working directory. 
-The notebook server associated to this container is accessible from a web browser at the address 127.0.0.0:<port>. <port> is usually 8888, but it can be changed if not free. 
+The notebook server associated to this container is accessible from a web browser at the address 127.0.0.1:8888. 
+The port is usually 8888, but it can be changed if it is not free (for instance if another container is already running on this port). 
 If the docker image is not already installed, BACMMAN will install it (this can take a few minutes depending on the internet connection speed).
 
 # Notebook library
