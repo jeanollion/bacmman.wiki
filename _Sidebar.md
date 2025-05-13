@@ -8,6 +8,7 @@
   * [Selections](Selections)
   * [Data Curation](Data-Curation)
   * [Online Configuration Library](Online-Configuration-Library)
+  * [Data Analysis](Data-Analysis)
   * [Omero](Omero)
 * Tutorials:
   * [Generic Segmentation with PixMClass](Train-and-use-PixMClass)
