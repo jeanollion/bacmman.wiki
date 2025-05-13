@@ -25,6 +25,8 @@ The notebook server associated to this container is accessible from a web browse
 The port is usually 8888, but it can be changed if it is not free (for instance if another container is already running on this port). 
 If the docker image is not already installed, BACMMAN will install it (this can take a few minutes depending on the internet connection speed).
 
+See [this page](Data-Analysis-with-Python) for an example of data analysis using python and the [PyBacmman library](https://pypi.org/project/PyBacmman/). 
+
 # Notebook library
 Similarly to [configuration](Online-Configuration-Library) and [dl model](Online-DL-Model-Library) libraries, BACMMAN allows to store and exchange notebooks through a github account.  
 
