@@ -1,3 +1,16 @@
+### Version 3.8.4
+- New [Data Analysis](Data-Analysis) tab with Jupyter Notebook library and Jupyter Notebook sever (though docker)
+- Module parameters have changed for:
+  - BoundingBox measurement is now more consistent with RelativePosition measurement (no retro-compatibility)
+  - DiSTnet2D: regarding tracking > post-processing: `range` parameter is not under post-processing and renamed 'post-processing range' (no retro-compatibility). `Post-processing` is now a list (retro-compatibility is ensured)
+
+### Version 3.8.3
+- Added DockerEngine for neural network prediction (in addtion to TF2Engine). Requires [Docker](https://github.com/jeanollion/bacmman/wiki/Installation#docker) with GPU passthrough. 
+
+### Version 3.8.2
+- Configuration library: configuration blocks keep track of their ID to facilitate update of configurations made of different blocks. See [this page](https://github.com/jeanollion/bacmman/wiki/Online-Configuration-Library#manage-configurations-blocks) for more information. 
+- Reduce memory footprint for pre-processing
+
 ### Version 3.8.1
 - Added feature: in track mode, ctrl + click displays a track and all connected tracks
 - Added feature for Kymographs: display next/previous tracks; this is useful to review kymographs that contains several layers of objects in the direction of the kymograph, in which track links would overlap. This is the case of large microchannels for instance. The minimal distance between links is controlled by the parameter: `Misc > Interactive Image Options > Kymograph Options > Display Track Distance`. 
