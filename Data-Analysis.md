@@ -1,41 +1,41 @@
 # Introduction
-In BACMMAN, the term data analysis refers to the analysis of measurements. 
-The `Data Analysis` tab allows to manage data analysis notebooks through an online library, and provide a user friendly way to execute a Jupyter Notebook.
-A Jupyter Notebook is an interactive documents that displays code cells and their output below (graphs, tables etc..).
-Display the data analysis tab from the menu command  `Run > Data Analysis`
+In BACMMAN, the term _data analysis_ refers to the analysis of measurements. 
+The `Data Analysis` tab allows to manage data analysis notebooks through an online library and provides a user-friendly way to execute a Jupyter Notebook.
+A Jupyter Notebook is an interactive document that displays code cells along with their output below (graphs, tables etc..).
+To open the data analysis tab, select `Run > Data Analysis` from the menu.
 
 ![](resources/data_analysis.png)
 
-Start by setting a working directory, either by typing the directory or through right-click menu, which gives the option to choose a directory or to recall a previously chosen directory. 
-Click on Set + Load button to set the directory. 
-The working directory is the root directory for the `Local Notebooks` browser (see [Notebook library section](#notebook-library)) and for the Notebook server (see [Notebook sever section](#notebook-library)).
+Start by setting a working directory, either by typing the path manually or using right-click menu, which  allows you to choose a new directory or recall a previously selected one.
+Click the Set + Load button to confirm your choice and set the directory. 
+The working directory serves as the root directory for both the `Local Notebooks` browser (see [Notebook library section](#notebook-library)) and the Notebook server (see [Notebook server section](#notebook-library)).
 
-# Notebook sever
-The notebook server is a a program allowing to edit and execute notebooks interactively. 
+# Notebook server
+The notebook server is a program that allows you to edit and execute notebooks interactively. 
 
-This functionality requires installation of [docker](https://github.com/jeanollion/bacmman/wiki/Installation#docker), the part related to GPU is not necessary.
-Docker is a platform that allows to package applications and their dependencies into portable containers, ensuring they run consistently across different environments.
-A Docker image contains a list of software, which includes everything needed to run it: code, runtime, libraries, and settings. 
+This functionality requires the installation of [Docker](https://github.com/jeanollion/bacmman/wiki/Installation#docker); however, the GPU-related components are not necessary.
+Docker is a platform that packages applications and their dependencies into portable containers, ensuring they run consistently across different environments.
+A Docker image contains a list of softwares and includes everything needed to run them: code, runtime, libraries, and settings. 
 A Docker container is a running instance of a Docker image, providing an isolated and portable environment for executing the software.
 
 The `Run Notebook` panel allows to manage the notebook sever on which a notebook will be executed. 
-Select the Docker image (usually the latest version). 
-When clicking on the `Start` button, a container will be created associated to the selected port and working directory. 
+Select the Docker image (typically the latest version). 
+When clicking the `Start` button, a container will be created and associated to the selected port and working directory. 
 The notebook server associated to this container is accessible from a web browser at the address 127.0.0.1:8888. 
-The port is usually 8888, but it can be changed if it is not free (for instance if another container is already running on this port). 
-If the docker image is not already installed, BACMMAN will install it (this can take a few minutes depending on the internet connection speed).
+The default port is 8888, but it can be changed if it is already in use (for instance if another container is running on the same port). 
+If the Docker image is not already installed, BACMMAN will download and install it (this may take a few minutes, depending on the internet connection speed).
 
 See [this page](Data-Analysis-with-Python) for an example of data analysis using python and the [PyBacmman library](https://pypi.org/project/PyBacmman/). 
 
 # Notebook library
-Similarly to [configuration](Online-Configuration-Library) and [dl model](Online-DL-Model-Library) libraries, BACMMAN allows to store and exchange notebooks through a github account.  
+Similarly to [configuration](Online-Configuration-Library) and [dl model](Online-DL-Model-Library) libraries, BACMMAN allows you to store and exchange notebooks via a Github account.  
 
-The left panel named `Local Notebooks` allows to browse Notebooks located in the working directory. 
-Double click on a notebook to execute it in the selected container if any, or to create a new container. 
-Right click on a notebook to upload it to the server (authentication is required). 
+The left panel, `Local Notebooks`, lets you browse Notebooks located in the working directory. 
+Double-click a notebook to execute it in the selected container (if one is running) or to launch a new container. 
+Right-click a notebook to upload it to the server (authentication is required). 
 
-The right panel named `Remote Notebooks` allows to browse Notebooks located on the server. 
-Some notebooks are private and require authentication to be seen. 
-Right click on a notebook to download it.
+The right panel, `Remote Notebooks`, lets you browse Notebooks stored on the server. 
+Some notebooks are private and require authentication to be accessed. 
+Right-click a notebook to download it.
 
-For authentication, see [this page](Online-Configuration-Library#Login-to-the-library)
+For authentication instructions, see [this page](Online-Configuration-Library#Login-to-the-library).
