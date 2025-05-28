@@ -18,7 +18,7 @@ Docker is a platform that packages applications and their dependencies into port
 A Docker image contains a list of softwares and includes everything needed to run them: code, runtime, libraries, and settings. 
 A Docker container is a running instance of a Docker image, providing an isolated and portable environment for executing the software.
 
-The `Run Notebook` panel allows to manage the notebook sever on which a notebook will be executed. 
+The `Run Notebook` panel allows you to manage the notebook server on which a notebook will be executed. 
 Select the Docker image (typically the latest version). 
 When clicking the `Start` button, a container will be created and associated to the selected port and working directory. 
 The notebook server associated to this container is accessible from a web browser at the address 127.0.0.1:8888. 
