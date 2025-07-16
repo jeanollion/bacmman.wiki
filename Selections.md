@@ -24,6 +24,8 @@ All the selections of the current dataset are automatically saved in the databas
 Under-the-hood, selection are simply a list of are lists of the object's *barcode* associated to a position. *Barcode* is the indices that allow to identify an object within a given position: `frame index` - `parent indices` - `index within parent`. 
 To identify an object in a dataset with several positions, they must be associated with the name of the position.
 
+_CAUTION: As selection are list of indices, if objects are modified after creating selections, the content of selection may change; in particular, set the option from the menu `Misc > Manual Curation > Relabel objects` to `false` to avoid change in object indices (label) during manual curation._
+
 ## From BACMMAN
 
 ### Manual creation
