@@ -14,6 +14,9 @@ To edit segmentation and tracking:
 
 ***
 
+_CAUTION: Manual curation can interfere with existing [selections](Selections). As selection are list of indices, if objects are modified after creating selections, the content of selection may change; in particular, set the option from the menu `Misc > Manual Curation > Relabel objects` to `false` to avoid change in object indices (label) during manual curation._
+
+
 ## Manual Curation
 
 ### Splitting
