@@ -16,7 +16,7 @@ If you are working on a cluster with SLURM installed follow the instructions bel
 Your folder should look like this:
 ```bash
 training_dataset_folder/
-├── pixmclass_training_env/                  # Sub folder with the same name, will contain training loss logs
+├── training_dataset_folder/                 # Sub folder with the same name, will contain training loss logs
 ├── training_configuration.json              # Training configuration
 ├── extracted_dataset_1.h5                   # dataset extracted using BACMMAN
 ├── extracted_dataset_2.h5                   # There can be multiple datasets
