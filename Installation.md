@@ -33,8 +33,7 @@ To use this feature,  install the update site `OMERO 5.5-5.6`
 **By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MACOSX**
 
 ## Tensorflow 2.x (CPU)
-**Only for Linux, Windows, and MacOS X with Intel CPU.** 
-Recent Apple computers (M1/M2/M3) are [not supported yet](https://github.com/tensorflow/java/issues/394).
+Recent Apple computers (with Apple silicon CPU) are now supported (from November 2025). See the note in step #4 of the installation procedure in FIJI.
 
 Since version 3.1.0, bacmman includes binding for tensorflow 2.x. 
 
@@ -43,7 +42,7 @@ After having installed BACMMAN, restart FIJI and activate the update site: `BACM
 1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
 2. Click _Advanced Mode_ then click _Manage update sites_. 
 3. If `BACMMAN-DL-GPU` is selected, deselect it. 
-4. Select `BACMMAN-DL`, then click _Apply Changes_. 
+4. Select `BACMMAN-DL`, then click _Apply Changes_. (Note for recent Apple computers with Apple silicon CPU (ARM architecture): deselect BACMMAN-DL, manually add the unlisted site [BACMMAN-TF2](https://sites.imagej.net/BACMMAN-TF2/), then click _Apply Changes_) 
 5. Restart FIJI. 
 
 
