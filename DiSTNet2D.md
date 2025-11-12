@@ -47,9 +47,10 @@ This should work smoothly on Linux, Windows, and MacOS X with Intel CPU. Since N
 
 CPU processing time for the bacterial sample dataset:
 * Macbook early 2015, with MacOS Mojave: 10 seconds/frame
+* Macbook air M4 2025, with MacOS Sequoia: 1.8 seconds/frame
 * PC with Intel Core i7-8559U and Windows 11: 3 seconds/frame
 * PC with Intel Core i7-8700 and Windows 11: 2 seconds/frame
-* AMD Ryzen 3 5425u with Ubuntu 22.04: 3 seconds/frame
+* AMD Ryzen 3 5425u, with Ubuntu 22.04: 3 seconds/frame
 
 The results are displayed in a "Hyperstack" window, where each color represents a track. The EDM and center map are displayed as well.
 
