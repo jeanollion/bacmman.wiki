@@ -33,7 +33,7 @@ To use this feature,  install the update site `OMERO 5.5-5.6`
 **By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MACOSX**
 
 ## Tensorflow 2.x (CPU)
-Recent Apple computers (with Apple silicon CPU) are now supported (from November 2025). See the note in step #4 of the installation procedure in FIJI.
+Recent Apple computers (with Apple silicon CPU) are now supported (from November 2025). See below the note in step #4 of the installation procedure from FIJI. This procedure will be made easier in the near future as tensorflow-java libraries will be updated.
 
 Since version 3.1.0, bacmman includes binding for tensorflow 2.x. 
 
