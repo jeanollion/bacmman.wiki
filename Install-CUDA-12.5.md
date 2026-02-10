@@ -3,8 +3,8 @@
   - choose a Nvidia driver
   - Check that the command `nvidia-smi` displays the GPU. 
 - Install [CUDA 12.5](https://developer.nvidia.com/cuda-12-5-0-download-archive) and follow the `runfile (local)` option instructions.  
-  - export PATH=/usr/local/cuda/bin:$PATH
-  - export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
+  - run `export PATH=/usr/local/cuda/bin:$PATH`
+  - run `export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH`
 - Install [cudnn 9.3 for cuda 12.x](https://developer.nvidia.com/cudnn-9-3-0-download-archive) and follow instruction for cuda 12 (last command is `sudo apt-get -y install cudnn-cuda-12`). 
 
 # Windows
