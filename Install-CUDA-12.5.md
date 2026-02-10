@@ -9,7 +9,7 @@
 
 # Windows
 - Install [Cuda 12.5](https://developer.nvidia.com/cuda-12-5-0-download-archive). 
-- Install cudnn
+- Install cudnn 9.3
   - Download and unzip [cudnn 9.3 for cuda 12.x](https://developer.nvidia.com/rdp/cudnn-archive).
   - Find CUDA installation folder, for instance: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.5\
   - Copy respective files from cuDNN to CUDA installation folder. From bin to bin, include to include, lib/x64 to lib/x64
