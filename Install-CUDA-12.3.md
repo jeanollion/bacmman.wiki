@@ -6,7 +6,6 @@
   - `wget https://developer.download.nvidia.com/compute/cuda/12.3.0/local_installers/cuda_12.3.0_545.23.06_linux.run` 
   - `sudo sh cuda_12.3.0_545.23.06_linux.run --toolkit --silent --override`
   - export PATH=/usr/local/cuda/bin:$PATH
-  - export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
 - Install cudnn
   - Download [cudnn 8.9.7 for cuda 12.x](https://developer.nvidia.com/rdp/cudnn-archive).
   - sudo dpkg -i cudnn-local-repo-ubuntu2204-8.9.7.29_1.0-1_amd64.deb
