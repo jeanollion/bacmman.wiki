@@ -10,6 +10,8 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 7. Optional : to use modules that rely on deep learning, install deep learning update site (see below)
 8. From the plugin menu run the _BACMMAN_>_BACteria in Mother Machine ANalyzer_ command. 
 
+**Note: for Mac Silicon start Fiji using the following command:** `/Applications/Fiji/Fiji.app/Contents/MacOS/fiji-macos-arm64`
+
 # Install from command line
 Requires Git and Maven 3 and Java 8 or further. Run the following bash commands (replace `<VERSION>` by the actual version):
 1. to clone (download) the source code, execute: `git clone https://github.com/jeanollion/bacmman.git` 
@@ -30,19 +32,16 @@ To use this feature,  install the update site `OMERO 5.5-5.6`
 
 # Deep Learning
 
-**By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MACOSX**
+**By default BACMMAN uses Tensorflow 2x. You need to choose and either GPU or CPU version (choose CPU if you are not sure whether your machine has a GPU). Note that GPU versions are not available for MacOSX. Since march 2026 GPU versions are not available anymore for Windows, use WSL**
 
 ## Tensorflow 2.x (CPU)
-Recent Apple computers (with Apple silicon CPU) are now supported (from November 2025). See below the note in step #4 of the installation procedure from FIJI. This procedure will be made easier in the near future as tensorflow-java libraries will be updated.
-
-Since version 3.1.0, bacmman includes binding for tensorflow 2.x. 
 
 ### Install from FIJI:
-After having installed BACMMAN, restart FIJI and activate the update site: `BACMMAN-DL`. To do so:
+After having installed BACMMAN, restart FIJI and activate the update site: `BACMMAN-TF2`. To do so:
 1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
 2. Click _Advanced Mode_ then click _Manage update sites_. 
-3. If `BACMMAN-DL-GPU` is selected, deselect it. 
-4. Select `BACMMAN-DL`, then click _Apply Changes_. (Note for recent Apple computers with Apple silicon CPU (ARM architecture): deselect BACMMAN-DL, manually add the unlisted site [BACMMAN-TF2](https://sites.imagej.net/BACMMAN-TF2/), then click _Apply Changes_) 
+3. If `BACMMAN-TF2-GPU` or `BACMMAN-DL-GPU` or `BACMMAN-TF2` is selected, deselect it. 
+4. Select `BACMMAN-TF2`, then click _Apply Changes_.
 5. Restart FIJI. 
 
 
@@ -51,17 +50,15 @@ After having installed BACMMAN, restart FIJI and activate the update site: `BACM
 - Run the maven command: `mvn clean dependency:copy-dependencies package`
 
 ## Tensorflow 2.x (GPU)
-**Only for Linux and Windows**
-Since version 3.1.0, bacmman includes binding with tensorflow 2.x. 
-- Install [Cuda 11.0, 11.1 or 11.2](https://developer.nvidia.com/cuda-11.2.0-download-archive). 
-- Install [cudnn 8.x](https://developer.nvidia.com/rdp/cudnn-archive).
-- Note that the GPU driver do not need to be v460, it can be a recent one (the CUDA Version displayed with nvidia-smi do not need to be the same as installed previously) 
-- Since installation of this version of CUDA can be cubersome we provide detailed instructions [here](Install-CUDA-11.2)
+**Only for Linux**
+**Since March 2026 CUDA version has changed** 
+
+- Install [Cuda 12.5 and cudnn 9.3](Install-CUDA-12.5). 
 - Choose one of the two following method to install the related bacmman dependencies:
-  - Install from FIJI: after having installed bacmman, restart FIJI and activate the update site: `BACMMAN-DL-GPU`. To do so:
+  - Install from FIJI: after having installed bacmman, restart FIJI and activate the update site: `BACMMAN-TF2-GPU`. To do so:
     1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
     2. Click _Advanced Mode_ then click _Manage update sites_. 
-    3. If `BACMMAN-DL` is selected, deselect it. 
+    3. If `BACMMAN-TF2` or `BACMMAN-DL` or `BACMMAN-DL-GPU` is selected, deselect it. 
     4. Select `BACMMAN-DL-GPU`, then click _Apply Changes_. 
     5. Restart FIJI. 
   - Install from command line:
