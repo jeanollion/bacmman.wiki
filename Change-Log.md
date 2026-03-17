@@ -1,3 +1,13 @@
+### Version 3.9.0
+- Improved memory management for large images (in XY via tiled images as well as Z and T axis) 
+- Changed histogram bin size computation method, default is FREEDMAN_DIACONIS 
+- Improved support for 3D images, new 3D annotation tools. 
+- GUI: tasks: removed track only and added export masks and contours. 
+- Deep learning: 
+  - switched from tensorflow 0.4.1 to 1.1.0: requires cuda 12.5 for GPU. Improved support for mac silicon, dropped support for windows (use WSL instead). Installation procedure is updated. 
+  - support for mixed precision. 
+- DiSTNet2D: improved memory management, new architecture (TemPy), new hyperparameters
+
 ### Version 3.8.4
 - New [Data Analysis](Data-Analysis) tab with Jupyter Notebook library and Jupyter Notebook server (through docker)
 - Module parameters have been changed:
