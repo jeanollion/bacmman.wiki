@@ -30,6 +30,7 @@ To split a segmented region:
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/splitM2.png" height="150" />
 </p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/split.gif" height="256" />
 
 ***
 ### Creation
@@ -48,6 +49,7 @@ To create a segmented region _de novo_:
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/segM2.png" height="150" />
 </p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/create.gif" height="256" />
 
 ### Rub Out
 - draw the area to erase with the `selection brush tool`
@@ -62,6 +64,7 @@ To create a segmented region _de novo_:
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/merge2.png" height="150" />
 </p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/merge.gif" height="256" />
 
 Merging is performed frame-wise, so segmented object from several frames can be selected.
 
@@ -75,6 +78,7 @@ Merging is performed frame-wise, so segmented object from several frames can be 
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/right-arrow.png" height="50" />
 <img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/delete.png" height="150" />
 </p>
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/delete.gif" height="256" />
 
 ### Pruning: 
 - Select a segmented object 
@@ -140,6 +144,8 @@ Select several segmented objects from several frames:
 - press `ctrl + L` to link them
 - press `ctrl + U` to unlink them
 - press `ctrl + R` to reset all associated links
+
+<img align="center" src="https://github.com/jeanollion/bacmman/wiki/resources/manual_curation/link.gif" height="256" />
 
 _Notes:_
 - When several objects at frame F and several object at frame F+1 are selected, an algorithm that minimizes globally distances will choose the links.
