@@ -25,4 +25,9 @@
   - `source ~/.bashrc`
 - Install cuDNN:
   - `sudo apt-get -y install cudnn-cuda-12`
+- To install Fiji within WSL: 
+  - first [download](https://imagej.net/software/fiji/downloads) the Linux version from Windows
+  - unzip it from WSL
+  - start Fiji by typing `./fiji` from the Fiji folder.
+
 
