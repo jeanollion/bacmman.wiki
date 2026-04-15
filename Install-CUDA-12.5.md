@@ -8,26 +8,26 @@
 - Install [cudnn 9.3 for cuda 12.x](https://developer.nvidia.com/cudnn-9-3-0-download-archive) and follow instruction for cuda 12 (last command is `sudo apt-get -y install cudnn-cuda-12`). 
 
 # WSL, on Windows 10 or 11:
-- First start Powershell in administrator mode. [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) with `wsl --install`.
-- Start Ubuntu by typing: `ubuntu`.
-- Install CUDA: 
+- First launch Powershell in administrator mode. [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) with `wsl --install`.
+- Start Ubuntu by typing: `ubuntu`. Follow the on-screen instructions to set up your username and password.
+- Install CUDA toolkit: 
   - `wget https://developer.download.nvidia.com/compute/cuda/repos/debian12/x86_64/cuda-keyring_1.1-1_all.deb`
   - `sudo dpkg -i cuda-keyring_1.1-1_all.deb`
   - `sudo apt-get update`
   - `sudo apt install cuda-toolkit-12-5`
-- Set environment variables:
+- Configure environment variables:
   - `nano ~/.bashrc`
-  - Add these lines at the very end of the file:\
+  - At the end of the file, append::\
 `# CUDA 12.5`\
 `export PATH=/usr/local/cuda-12.5/bin:$PATH`\
 `export LD_LIBRARY_PATH=/usr/local/cuda-12.5/lib64:$LD_LIBRARY_PATH`
-  - save and exit
-  - `source ~/.bashrc`
+  - Save the file (Ctrl+O, then Enter), exit (Ctrl+X)
+  - Apply the changes: `source ~/.bashrc`
 - Install cuDNN:
   - `sudo apt-get -y install cudnn-cuda-12`
 - To install Fiji within WSL: 
   - first [download](https://imagej.net/software/fiji/downloads) the Linux version from Windows
-  - unzip it from WSL
+  - unzip it from WSL. Note: WSL can access your Windows file system. The C: drive is mounted under /mnt/c in WSL.
   - start Fiji by typing `./fiji` from the Fiji folder.
 
 
