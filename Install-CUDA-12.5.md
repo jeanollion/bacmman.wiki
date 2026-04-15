@@ -17,9 +17,9 @@
 - Set environment variables:
 > `nano ~/.bashrc`
 Add these lines at the very end of the file:
-# CUDA 12.5
-export PATH=/usr/local/cuda-12.5/bin:$PATH
-export LD_LIBRARY_PATH=/usr/local/cuda-12.5/lib64:$LD_LIBRARY_PATH
+`# CUDA 12.5`\
+`export PATH=/usr/local/cuda-12.5/bin:$PATH`\
+`export LD_LIBRARY_PATH=/usr/local/cuda-12.5/lib64:$LD_LIBRARY_PATH`\
 > save and exit
 > `source ~/.bashrc`
 - Install cuDNN:
