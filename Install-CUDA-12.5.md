@@ -10,18 +10,18 @@
 # WSL, on Windows 10 or 11:
 - First start Powershell in administrator mode. [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) with `wsl --install`.
 - Install CUDA: 
-> `wget https://developer.download.nvidia.com/compute/cuda/repos/debian12/x86_64/cuda-keyring_1.1-1_all.deb`
-> `sudo dpkg -i cuda-keyring_1.1-1_all.deb`
-> `sudo apt-get update`
-> `sudo apt install cuda-toolkit-12-5`
+  - `wget https://developer.download.nvidia.com/compute/cuda/repos/debian12/x86_64/cuda-keyring_1.1-1_all.deb`
+  - `sudo dpkg -i cuda-keyring_1.1-1_all.deb`
+  - `sudo apt-get update`
+  - `sudo apt install cuda-toolkit-12-5`
 - Set environment variables:
-> `nano ~/.bashrc`
-Add these lines at the very end of the file:
+  - `nano ~/.bashrc`
+  - Add these lines at the very end of the file:\
 `# CUDA 12.5`\
 `export PATH=/usr/local/cuda-12.5/bin:$PATH`\
 `export LD_LIBRARY_PATH=/usr/local/cuda-12.5/lib64:$LD_LIBRARY_PATH`\
-> save and exit
-> `source ~/.bashrc`
+  - save and exit
+  - source ~/.bashrc`
 - Install cuDNN:
-> `sudo apt-get -y install cudnn-cuda-12`
+  - `sudo apt-get -y install cudnn-cuda-12`
 
