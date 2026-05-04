@@ -1,7 +1,5 @@
 # Segmentation and Tracking with DiSTNet2D
-
-This tutorial is based on the work described in [this publication](https://journals.aps.org/prxlife/abstract/10.1103/PRXLife.2.023004).
-DiSTNet2D is a deep learning-based method that simultaneously segment and track bacteria, leveraging temporal information from neighboring frames.
+DiSTNet2D is a deep learning-based method that simultaneously segment and track moving objects, leveraging temporal information from neighboring frames. The method is described in [this publication](https://journals.aps.org/prxlife/abstract/10.1103/PRXLife.2.023004)
 
 We will see how to:
 1. Import trained weights and load a movie to analyze it with DiSTNet2D in BACMMAN
@@ -99,12 +97,12 @@ the position, within the folder defined as the working directory.
 8. A .csv file is created in the dataset folder.
 
 ### Export as label image:
-1. Click on the `Data Browsing` tab.
-2. Right-click on the position you want to process and select `Create Selection > Viewfield`.
-3. Click on the `Home` tab.
-4. Right-click in the _Tasks to execute_ area and select `Extract Dataset > Add new dataset extraction task to list`.
-5. Click on `Viewfield` in the _Selections_ area.
-6. Right-click on `output file` and enter a name for the file.
-7. Click on the arrow left to `Features`, then on the arrow next to `Feature #0`. Right-click on `Feature` and select `Modules > Labels`.
-8. Click `OK`. Then, right-click in the _Tasks to execute_ area and select `Run all tasks`.
-9. A .hdf5 file is created in the dataset folder. This file contains the label images and can be opened within Fiji.
+1. Click on the `Home` tab.
+2. Select the positions you want to export as label images in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Export Masks` in the _Task_ area.
+3. Go to menu `Run > Run selected task`.
+4. A .hdf5 file is created in the dataset folder. This file contains the label images and can be opened within Fiji.
+
+
+***
+
+The legacy version of this tutorial, associated to the PRX Life publication and to the version of BACMMAN and DiSTNet2D at the time of the publication, can be found here.
