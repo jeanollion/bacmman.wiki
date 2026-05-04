@@ -1,5 +1,5 @@
 # Segmentation and Tracking with DiSTNet2D
-DiSTNet2D is a deep learning-based method that simultaneously segment and track moving objects, leveraging temporal information from neighboring frames. The method is described in [this publication](https://journals.aps.org/prxlife/abstract/10.1103/PRXLife.2.023004)
+DiSTNet2D is a deep learning-based method that simultaneously segment and track moving objects, leveraging temporal information from neighboring frames. The method is described in [this publication](https://journals.aps.org/prxlife/abstract/10.1103/PRXLife.2.023004).
 
 We will see how to:
 1. Import trained weights and load a movie to analyze it with DiSTNet2D in BACMMAN
