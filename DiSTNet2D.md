@@ -92,7 +92,7 @@ the position, within the folder defined as the working directory.
 3. Select the position you want to process in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Measurements` in the _Task_ area.
 4. Go to menu `Run > Run selected task`.
 5. The software performs measurements on every track.
-6. Select the position you want to process in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Extract measurements` in the _Task_ area. 
+6. Select the position you want to process in the _Position window_ area, select `Bacteria` in the _Objects_ area, select `Export measurements` in the _Task_ area. 
 7. Select the menu `Run > Run selected task`.
 8. A .csv file is created in the dataset folder.
 
