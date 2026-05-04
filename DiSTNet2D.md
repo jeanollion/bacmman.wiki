@@ -105,4 +105,4 @@ the position, within the folder defined as the working directory.
 
 ***
 
-The legacy version of this tutorial, associated to the PRX Life publication and to the version of BACMMAN and DiSTNet2D at the time of the publication, can be found here.
+The legacy version of this tutorial, associated to the PRX Life publication and to the version of BACMMAN and DiSTNet2D at the time of the publication, can be found [here](https://github.com/jeanollion/bacmman/wiki/DiSTNet2D-(legacy-version)).
