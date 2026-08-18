@@ -5,7 +5,7 @@ In this tutorial we will create a BACMMAN Singularity/Apptainer image and use it
 Create a file `bacmman.def` with the following content:
 ```bash
 Bootstrap: docker
-From: nvidia/cuda:11.2.2-cudnn8-devel-ubuntu20.04
+From: nvidia/cuda:12.9.2-cudnn-devel-ubuntu22.04
 
 %post
     apt-get update && apt-get install -y --no-install-recommends \
@@ -14,27 +14,22 @@ From: nvidia/cuda:11.2.2-cudnn8-devel-ubuntu20.04
         wget curl git ca-certificates unzip zip \
         build-essential
 
-    # TensorFlow 2.11.0 GPU
-    python3 -m pip install --upgrade pip
-    python3 -m pip install tensorflow==2.11.0
-
     # Optional: Verify installations
     java -version
-    python3 -c "import tensorflow as tf; print(tf.__version__)"
 
+    # Download and build BACMMAN
     cd /opt
     git clone https://github.com/jeanollion/bacmman.git
     cd bacmman
-    mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true
-    cd bacmman-headless/target/
-    cd dependency/
+    mvn clean dependency:copy-dependencies package -Dmaven.test.skip=true -Djavacpp.platform.extension=-gpu
+    cd bacmman-headless/target/dependency/
     JAR_FILE=$(find . -maxdepth 1 -name "objectbox-linux-*.jar" | head -n 1)
     jar xf "$JAR_FILE" native/libobjectbox-jni-linux-x64.so
     mv native/libobjectbox-jni-linux-x64.so ../libobjectbox-jni-linux-x64.so 
 
 %labels
     Author Irshad Abibouraguimane
-    Version 0.4
+    Version 0.5
 
 %runscript
     echo "Running Bacmman on task: $1"
@@ -48,6 +43,7 @@ From: nvidia/cuda:11.2.2-cudnn8-devel-ubuntu20.04
     cd /opt/bacmman/bacmman-headless/target
     JAR_FILE=$(find . -maxdepth 1 -name "bacmman-headless-*.jar" -printf "%f\n" | head -n 1)
     java -cp dependency/*:$JAR_FILE bacmman.ui.ProcessTasks $1 
+
 
 ```
 
