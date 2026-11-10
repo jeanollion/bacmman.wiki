@@ -59,7 +59,7 @@ After having installed BACMMAN, restart FIJI and activate the update site: `BACM
     1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
     2. Click _Advanced Mode_ then click _Manage update sites_. 
     3. If `BACMMAN-TF2` or `BACMMAN-DL` or `BACMMAN-DL-GPU` is selected, deselect it. 
-    4. Select `BACMMAN-DL-GPU`, then click _Apply Changes_. 
+    4. Select `BACMMAN-TF2-GPU`, then click _Apply Changes_. 
     5. Restart FIJI. 
   - Install from command line:
     - In the pom.xml file of the bacmman-tf2 module set the `javacpp.platform.extension` property to `-gpu`
