@@ -5,16 +5,16 @@ This tutorial is based on the work described in [this publication](https://arxiv
 This is a neural-network-based method that allows a very efficient denoising, without needing clean data. The drawback is that when it is train on a dataset, it can only be used on this dataset (or dataset with same acquisition parameters and same type of samples). Another limitation of this method is that noise cannot be structured. However, you will see that the sample images of this tutorial have strong banding noise, but as it is removed before applying denoising, the method still works, with limited performances though. 
 
 We will see how to:
-1. Create a dataset from the [Online Configuration Library](Online-Configuration-Library)
-2. Configure neural-network-based denoising using the [Online DL Model Library](Online-DL-Model-Library)
-3. Download the trained weights of the denoising module from the [Online DL Model Library](Online-DL-Model-Library)
+1. Create a dataset from the [Configuration Library](Online-Configuration-Library)
+2. Configure neural-network-based denoising using the [DL Model Library](Online-DL-Model-Library)
+3. Download the trained weights of the denoising module from the [DL Model Library](Online-DL-Model-Library)
 
 If necessary, [install bacmman](Installation), along with Tensorflow 2. If you do not know which option to choose between CPU and GPU, choose CPU.
 
 ## Create a Dataset  
 Important: If using bacmman for the first time: choose a working directory through right-click on the panel below `Working Directory`.
 We will start by creating a dataset using the default template of BACMMAN:
-Choose menu command: `Dataset > New Dataset from Online Library`.
+Choose menu command: `Dataset > New dataset from Library`.
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/1_new_ds.png)
 
@@ -62,7 +62,7 @@ Click on it an choose `TF2Engine` (which corresponds to the Tensorflow v2.x fram
 
 ## Configure DL-based Denoising
 
-To further configure it, we will use the [Online DL Model Library](Online-DL-Model-Library), which contains the model weights as well as associated metadata. BACMMAN can use this metadata to configure the parameters of the module, and download the trained weights.
+To further configure it, we will use the [DL Model Library](Online-DL-Model-Library), which contains the model weights as well as associated metadata. BACMMAN can use this metadata to configure the parameters of the module, and download the trained weights.
 
 To do so, right-click on `Tensorflow model` and choose `Configure from Library`:
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_denoising/c4_configure_from_library.png)

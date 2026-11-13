@@ -7,7 +7,9 @@
   * [Visualization](Visualization)
   * [Selections](Selections)
   * [Data Curation](Data-Curation)
-  * [Online Configuration Library](Online-Configuration-Library)
+  * [Configuration Library](Online-Configuration-Library)
+  * [DL Model Library](Online-DL-Model-Library)
+  * [Repositories (GitHub, GitLab, local)](Repositories)
   * [Data Analysis](Data-Analysis)
   * [Omero](Omero)
 * Tutorials:

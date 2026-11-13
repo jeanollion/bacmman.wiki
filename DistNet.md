@@ -6,8 +6,8 @@ This tutorial is based on the work described in [this publication](https://arxiv
 DiSTNet is a deep learning-based method that simultaneously segment and track bacteria.
 
 We will see how to:
-1. Use the [Online Configuration Library](Online-Configuration-Library) to use DiSTNet in BACMMAN
-2. Download the trained weights of DiSNet from the [Online DL Model Library](Online-DL-Model-Library)
+1. Use the [Configuration Library](Online-Configuration-Library) to use DiSTNet in BACMMAN
+2. Download the trained weights of DiSNet from the [DL Model Library](Online-DL-Model-Library)
 3. Perform pre-processing, segmentation & tracking of microchannels and visualize image and results
 4. Use DiSNet
 
@@ -16,7 +16,7 @@ If necessary, [install bacmman](Installation), along with Tensorflow 2. If you d
 ## Create a Dataset  
 Important: If using bacmman for the first time: choose a working directory through right-click on the panel below `Working Directory`.
 We will start by creating a dataset using the default template of BACMMAN:
-Choose menu command: `Dataset > New Dataset from Online Library`.
+Choose menu command: `Dataset > New dataset from Library`.
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/1_new_ds.png)
 
@@ -72,7 +72,7 @@ The pre-processed images will open as a interactive hyperstack (multi-channel & 
 ## Configure DiSTNet
 The configuration template we used do not use DiSTNet to segmente & track bacteria.
 ### To configure DiSTNet:
-1. Open the _Configuration Library_ from the menu `Import > Online Configuration Library`
+1. Open the _Configuration Library_ from the menu `Import/Export > Configuration Library`
 2. Set `jeanollion` as `username` if necessary
 3. Select the `Step` named `Processing`
 4. Select the following configuration `ExampleDatasets > dataset1_distnet [Bacteria]` in the `Remote Configuration File` panel

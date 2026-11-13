@@ -1,6 +1,6 @@
 # Introduction
 In BACMMAN, the term _data analysis_ refers to the analysis of measurements. 
-The `Data Analysis` tab allows to manage data analysis notebooks through an online library and provides a user-friendly way to execute a Jupyter Notebook.
+The `Data Analysis` tab allows to manage data analysis notebooks through a library and provides a user-friendly way to execute a Jupyter Notebook.
 A Jupyter Notebook is an interactive document that displays code cells along with their output below (graphs, tables etc..).
 To open the data analysis tab, select `Run > Data Analysis` from the menu.
 
@@ -28,7 +28,7 @@ If the Docker image is not already installed, BACMMAN will download and install 
 See [this page](Data-Analysis-with-Python) for an example of data analysis using python and the [PyBacmman library](https://pypi.org/project/PyBacmman/). 
 
 # Notebook library
-Similarly to [configuration](Online-Configuration-Library) and [dl model](Online-DL-Model-Library) libraries, BACMMAN allows you to store and exchange notebooks via a Github account.  
+Similarly to [configuration](Online-Configuration-Library) and [dl model](Online-DL-Model-Library) libraries, BACMMAN allows you to store and exchange notebooks via a [repository](Repositories): a GitHub account, a GitLab account or a local folder.  
 
 The left panel, `Local Notebooks`, lets you browse Notebooks located in the working directory. 
 Double-click a notebook to execute it in the selected container (if one is running) or to launch a new container. 
@@ -38,4 +38,4 @@ The right panel, `Remote Notebooks`, lets you browse Notebooks stored on the ser
 Some notebooks are private and require authentication to be accessed. 
 Right-click a notebook to download it.
 
-For authentication instructions, see [this page](Online-Configuration-Library#Login-to-the-library).
+For authentication instructions, see the [Repositories](Repositories#connect-to-a-repository) page.

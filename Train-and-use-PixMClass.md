@@ -11,7 +11,7 @@ Make sure [Docker](https://github.com/jeanollion/bacmman/wiki/Installation#docke
 For cell segmentation, one typically defines 3 categories of pixels: inside cells, outside cells and cell outer edges (third category allows a better separation of neighboring cells).
 
 ### Generate a training set using BACMMAN software:
-- create a new dataset from the online library, `username = jeanollion`, `folder = Seg3Class`, `configuration = TrainingSet`. For help see the [doc](https://github.com/jeanollion/bacmman/wiki/Online-Configuration-Library#create-dataset-from-the-library).
+- create a new dataset from the library, `username = jeanollion`, `folder = Seg3Class`, `configuration = TrainingSet`. For help see the [doc](https://github.com/jeanollion/bacmman/wiki/Online-Configuration-Library#create-dataset-from-the-library).
 - import images:
   - from the configuration tab set the import method that correspond to your images;
   - run the command `import/re-link images` from the menu `Run` : position should appear in the position list
@@ -43,12 +43,12 @@ For cell segmentation, one typically defines 3 categories of pixels: inside cell
   - click on `Set + Write` button to save the parameters
 - Start the training by clicking on the `Start` button of the Training panel
 - If training is stopped before the end, model can be exported by clicking on the `Save Model` button.
-- When training stops click on `Export to Library` to export the trained model to your [online library](https://github.com/jeanollion/bacmman/wiki/Online-Configuration-Library)
+- When training stops click on `Export To Library`: the [DL Model library](Online-DL-Model-Library#store-a-model-from-the-training-tab) opens. Set your repository and click `Store Model From Training` to store the trained model
 ![](https://github.com/jeanollion/bacmman/wiki/resources/pixmclass/config_training.png)
 
 ## Prediction
 - This step currently requires to [install Tensorflow](https://github.com/jeanollion/bacmman/wiki/Installation#deep-learning) and can be performed with or without a GPU. 
-- Create a new dataset from the online library, `username = jeanollion`, `folder = Seg3Class`, `configuration = Prediction`.
+- Create a new dataset from the library, `username = jeanollion`, `folder = Seg3Class`, `configuration = Prediction`.
 - Import some images. Samples can be downloaded from the menu `Import/Export > Sample Datasets > Segmentation > Neutrophils`
 - From the `Configuration Test` tab, choose `Processing` in the `Step` panel and right-click on `Tensorflow Model` to choose `Configure from Library` as in the screenshot. The library will open, choose the previously uploaded model and click on `Configure Parameter`
 - To test the prediction, right-click on `Segmentation algorithm` and choose `Test Segmenter`

@@ -1,3 +1,30 @@
+### Next version (in development)
+- Libraries in GitHub, GitLab or local repositories (see [Repositories](Repositories)):
+  - Configurations, DL models and notebooks can be stored in a GitHub account (gists), a GitLab account (snippets, on gitlab.com or a self-hosted server) or a local folder.
+  - Tokens can be generated for GitHub and GitLab. They are stored per repository type and server.
+  - Links to configurations and model files are bare ids for GitHub and URLs for other repositories.
+- New `Import/Export > Synchronize Libraries...` window: copies configurations, DL models and notebooks from one repository to another. It is incremental and symmetric, converts links between items, and can optionally delete items and overwrite changes. DL model weights can be stored in a separate account. See [Synchronize Libraries](Repositories#synchronize-libraries).
+- `Import/Export` menu: `Online Configuration Library` and `Online DL Model library` are renamed `Configuration Library` and `DL Model Library`. `Dataset > New dataset from Online Library` is renamed `New dataset from Library`.
+- [Configuration library](Online-Configuration-Library):
+  - New `Repository A vs Repository B` mode and `Scope` selector. Configurations can be edited, dragged and dropped in both trees, and unsaved modifications are indicated.
+  - Transfer between repositories: `Overwrite B to A` / `Overwrite A to B` replace the selected configuration. `Copy B to A` / `Copy A to B` create a new configuration in the folder selected in the other repository.
+  - When a block linked with auto update is modified, it can be saved to the linked configuration or unlinked.
+  - `Edit configuration in library` works with configurations of any repository.
+  - The `Duplicate to another account` actions are removed: use the synchronization window instead.
+- [DL Model library](Online-DL-Model-Library):
+  - Optional model file account, to store model weights in another account of the same server.
+  - `Export To Library` in the training tab enables the `Store Model From Training` button of the library. Connection errors can be fixed and retried from the library.
+  - Deleting a model also deletes its model file (and all its parts) from the account that holds it, unless another model of the library uses it (e.g. a duplicated model). If the file can't be deleted, the model is kept and a warning with the file URL is displayed in the log.
+  - `Configure From Library` stores a URL for model files stored on GitLab or in a local folder. Before, they were wrongly read as GitHub ids.
+- Pre-processing:
+  - The root objects are adjusted to the number of frames of the position.
+  - An explicit error is raised if stored objects don't match the size of the pre-processed images, or if pre-processed channels have different sizes.
+- `ImageStabilizerXY`: new `Remove Black Borders` option.
+- `ModeFit`: better estimation when the main peak is not well sampled.
+- Progress monitoring: progress never goes backward. Processing steps and image import report detailed sub-steps.
+- Memory: images displayed by the transformation test are released when their window is closed. This fixes OutOfMemoryError after several tests.
+- Headless test command line tool (configuration test without user interface).
+
 ### Version 3.9.0
 - Improved memory management for large images (in XY via tiled images as well as Z and T axis) 
 - Changed histogram bin size computation method, default is FREEDMAN_DIACONIS 

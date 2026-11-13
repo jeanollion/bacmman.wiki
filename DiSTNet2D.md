@@ -16,7 +16,7 @@ This should work smoothly on Linux, Windows, and MacOS X with Intel CPU. Since N
 3. Set Working directory (at the first use): Right-click on the _Working directory_ area and select a folder where you want to store BACMMAN data.
 
 ## Creating a new dataset
-1. Go to `Dataset > New dataset from online library`.
+1. Go to `Dataset > New dataset from Library`.
 2. Enter username: **jeanollion**
 3. Click `Load Public Configuration`.
 4. Select `Distnet2D > PhC-C2DH-PA14` (or `Fluo-C2DH-HBEC`). 
