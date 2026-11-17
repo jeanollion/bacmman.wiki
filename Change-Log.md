@@ -1,4 +1,21 @@
-### Next version (in development)
+### Version 4.0.0
+**Changes that can modify results.** Datasets processed with an earlier version may give different values when they are processed again:
+- Image features (`ImageFeature`, and modules based on it such as `SpotSegmenter`): derivatives of the Gaussian are now computed exactly. **Laplacian values are higher than before** (up to about 25% at small scales), as well as other second-derivative values (Hessian). Thresholds applied to these values, for instance in `SpotSegmenter`, may need to be increased.
+- Rotation and translation of images (e.g. `AutoRotationXY`, `ImageStabilizerXY`): new interpolation methods, and the image is cropped exactly after rotation. Pixel values can differ slightly.
+- Thresholds computed from histograms: the default bin size method is now `SHIMAZAKI_SHINOMOTO` (`FREEDMAN_DIACONIS` is renamed `FREEDMAN_DIACONIS_IQR`), and `IJAutoThresholder` always uses 256 bins. Thresholds can differ slightly.
+- `FeatureFilter` and `FeatureFilterOR`: objects whose feature can't be computed (value NaN) are now kept. They were removed before.
+- Deep learning: when `Scale Image by Image` is off, the intensity scaling is computed once on the whole movie (`DLFilter`, `ProbabilityMapSegmenter`, `DiSTNet2D`, `DiSTNet2DSegmenter`, `DLObjectClassifier`). Before, it was computed on each batch of frames.
+- `SpineLength`, `SpineWidth` and spine coordinates are more accurate (smoothed contours and spine), and anisotropy is taken into account in 3D. Values differ slightly.
+- Bug fix: the time of objects read from the image metadata (calibrated time points) was wrong since version 3.8.1. Run the measurements again to correct existing datasets.
+
+**Compatibility:**
+- Time points are stored in a compact format: older versions can't read the time points of datasets saved with this version.
+- The `NonLocalMeansDenoise` pre-filter is removed: configurations that use it must be modified.
+- Renamed modules: the object feature `Category` is now `CategoryIndex`, and the post-filter `DLObjectClassifier` is now `DLObjectClassifierPF`. Configurations that use them must be set again.
+- Python ([PyBacmman](Data-Analysis-with-Python)): connecting to BACMMAN now requires a token, for security. It is set automatically in the Jupyter servers started by BACMMAN. When python runs outside of these servers, copy the token displayed in the log when the Python gateway starts (environment variable `PYBACMMAN_TOKEN`, or argument `token=` of `store_selection`). PyBacmman 0.6.8 or higher is required.
+- Paths are stored with `/` in configurations: datasets can be moved between Windows and Linux / macOS.
+
+**New features and improvements:**
 - Libraries in GitHub, GitLab or local repositories (see [Repositories](Repositories)):
   - Configurations, DL models and notebooks can be stored in a GitHub account (gists), a GitLab account (snippets, on gitlab.com or a self-hosted server) or a local folder.
   - Tokens can be generated for GitHub and GitLab. They are stored per repository type and server.
@@ -24,6 +41,33 @@
 - Progress monitoring: progress never goes backward. Processing steps and image import report detailed sub-steps.
 - Memory: images displayed by the transformation test are released when their window is closed. This fixes OutOfMemoryError after several tests.
 - Headless test command line tool (configuration test without user interface).
+- [Data Analysis](Data-Analysis) tab redesigned: working directory and repository side by side, buttons for all actions, notebooks can be displayed and edited in BACMMAN, unsaved modifications are indicated. The most recent Docker image is selected by default.
+- Links to local repositories are stored relative to the dataset folder, so that a dataset and a library can be moved together.
+- Spot detection and tracking: new post-filter `SpotQualityFilter`, `NestedSpotTracker` can compute the spot quality, intensity normalization can estimate the background with `ModeFit`.
+- New thresholders `TrimmedOtsu` (robust to a few very bright objects), `MinimumError` and `ModeFit`. New automatic scalers `FluorescenceAutoScaler` and `MotherMachinePhCAutoScaler` (phase contrast mother machine images).
+- New track post-filters: `SplitMergeFilter`; `ExtendTrack` can extend tracks backward or in both directions.
+- Object classes: secondary list of manual post-filters. Selections: new filters (has gaps, track ends, out of bounds).
+- Acquisition times are read for all image import modes.
+- Kymographs: the displayed frames stay in place when scrolling to another slice.
+- Progress bars for tasks and sub-tasks, including deep learning predictions.
+- Faster startup when Docker is not running, fixes for Docker on Windows.
+- Dependencies aligned with Fiji, with security updates.
+
+### Version 3.9.1
+**Changes that can modify results:**
+- `SpotSegmenterRS`: important bug fix in the filter on the distance to the seed.
+- 3D images: bug fix in the distance map (anisotropy), and `BinaryDilate` works object by object (`Erode` and `Dilate` are renamed `BinaryErode` and `BinaryDilate`, existing configurations are converted).
+- `CropMicrochannelsPhase2D`: the search at the ends respects the bounds; in single peak mode, the crop margin is not limited by the distance limit.
+- `DiSTNet2D`: modified criterion on center displacement, isolated track fragments are merged.
+
+**New features and improvements:**
+- `DiSTNet2D`: first version for 3D images, new `Class Balanced Loss Masking` parameter for training.
+- `DLObjectClassifier` can be used as a track post-filter.
+- `LAPTracker`: new distances between objects (medoid, experimental).
+- Dataset extraction: crop around the area with most objects.
+- Running segmentation and tracking from the `Data Browsing` tab is restored, and doesn't freeze the interface.
+- Confirmation before deleting a selection. The list of datasets is sorted.
+- Faster reading and writing of images stored on disk (large movies), bug fixes for 3D objects.
 
 ### Version 3.9.0
 - Improved memory management for large images (in XY via tiled images as well as Z and T axis) 
@@ -34,6 +78,33 @@
   - switched from tensorflow 0.4.1 to 1.1.0: requires cuda 12.5 for GPU. Improved support for mac silicon, dropped support for windows (use WSL instead). Installation procedure is updated. 
   - support for mixed precision. 
 - DiSTNet2D: improved memory management, new architecture (TemPy), new hyperparameters
+
+### Version 3.8.7
+- `DiSTNet2D`: support for tracking with gaps (new model version), gap closing, multiple input channels.
+- New tracker `SegmentAroundAndLink`. New pre-filter `DivideBackground`.
+- `PixMClass`: configurable architecture, multichannel prediction with `ProbabilityMapSegmenter`.
+- Measurements can be extracted for the selected selections only. Selections: new `Delete` command, reorganized right-click menu.
+- Keyboard shortcuts `b` / `n` change the size of the brush tool.
+- Docker images (training, data analysis) are checked and updated automatically.
+- Faster loading of configurations from the library.
+- [Data Analysis](Data-Analysis) tab: improved start of the Jupyter server.
+- Number of Z planes stored for each channel.
+
+### Version 3.8.6
+- `DiSTNet2D` and `DiSTNet2DSegmenter`: several input channels and labels, prediction of object categories. Training: dataset extraction harmonized (the `timelapse` option is removed).
+- `PercentileScaler`: optional soft saturation.
+- `ExtractZAxis`: plane can be chosen as a ratio of the stack.
+- Newly created selections are displayed. After manual creation of objects, only the created objects are selected.
+- Bug fix: image import failed with positions whose indices differ by a factor of 10 (e.g. 1 and 10).
+
+### Version 3.8.5
+**Compatibility:** `IntensityMeasurement`: the `usePreFilter` option is removed (configurations using it must be checked), and the channel is chosen directly instead of the object class (existing configurations are converted).
+- Object classes: new `Dimension Mode` option to distinguish 2D and 3D objects (manual creation of 3D objects merges objects of adjacent planes), new `Allow Overlap` option used by the brush and free line tools.
+- Manual erase respects tracks. Warning before manual curation actions on many objects.
+- New modules: `FCS` (fluorescence correlation spectroscopy, with autocorrelation) and `IntensityPiecewiseTransformation`. Intensity measurements on the central plane.
+- `DiSTNet2D`: several input channels. Test mode displays pre-filtered images.
+- `ome.tiff` files are read with Bio-Formats. Clearer error messages when images can't be read.
+- Configurations are loaded more robustly: parameters are matched by name first.
 
 ### Version 3.8.4
 - New [Data Analysis](Data-Analysis) tab with Jupyter Notebook library and Jupyter Notebook server (through docker)

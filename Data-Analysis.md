@@ -1,41 +1,59 @@
 # Introduction
-In BACMMAN, the term _data analysis_ refers to the analysis of measurements. 
-The `Data Analysis` tab allows to manage data analysis notebooks through a library and provides a user-friendly way to execute a Jupyter Notebook.
-A Jupyter Notebook is an interactive document that displays code cells along with their output below (graphs, tables etc..).
-To open the data analysis tab, select `Run > Data Analysis` from the menu.
+In BACMMAN, _data analysis_ means the analysis of measurements, for instance plotting the growth rate of cells or comparing conditions.
+The `Data Analysis` tab helps you manage and run **Jupyter notebooks**. A notebook is an interactive document that contains blocks of code (in Python or R) and their results below them: graphs, tables, text.
 
-![](resources/data_analysis.png)
+Open the tab with the menu command `Run > Data Analysis`. The command is available when [Docker](Installation#docker) is installed.
 
-Start by setting a working directory, either by typing the path manually or using right-click menu, which  allows you to choose a new directory or recall a previously selected one.
-Click the Set + Load button to confirm your choice and set the directory. 
-The working directory serves as the root directory for both the `Local Notebooks` browser (see [Notebook library section](#notebook-library)) and the Notebook server (see [Notebook server section](#notebook-library)).
+![](resources/data_analysis/data_analysis.png)
 
-# Notebook server
-The notebook server is a program that allows you to edit and execute notebooks interactively. 
+_The `Data Analysis` tab. Left: notebooks of the working directory. Right: notebooks of a library. Below: the notebooks displayed in BACMMAN._
 
-This functionality requires the installation of [Docker](https://github.com/jeanollion/bacmman/wiki/Installation#docker); however, the GPU-related components are not necessary.
-Docker is a platform that packages applications and their dependencies into portable containers, ensuring they run consistently across different environments.
-A Docker image contains a list of softwares and includes everything needed to run them: code, runtime, libraries, and settings. 
-A Docker container is a running instance of a Docker image, providing an isolated and portable environment for executing the software.
+The tab contains, from top to bottom:
+- `Working Directory`: the folder that contains your notebooks (see [below](#working-directory)).
+- `Repository`: the library where notebooks are stored and shared (see [Notebook library](#notebook-library)).
+- `Run Notebook`: the Jupyter server that runs the notebooks (see [Run a notebook](#run-a-notebook)).
+- The action buttons: actions on local notebooks (left), transfers between the working directory and the library (middle), actions on notebooks of the library (right). Hover over a button to display a description.
+- The list of notebooks of the working directory (`Local Notebooks`) and of the library (`Remote Notebooks`).
+- Below, the notebooks displayed in BACMMAN.
 
-The `Run Notebook` panel allows you to manage the notebook server on which a notebook will be executed. 
-Select the Docker image (typically the latest version). 
-When clicking the `Start` button, a container will be created and associated to the selected port and working directory. 
-The notebook server associated to this container is accessible from a web browser at the address 127.0.0.1:8888. 
-The default port is 8888, but it can be changed if it is already in use (for instance if another container is running on the same port). 
-If the Docker image is not already installed, BACMMAN will download and install it (this may take a few minutes, depending on the internet connection speed).
+# Working directory
+Type the path of the folder that contains your notebooks, or right-click on the field to choose a folder or a recent one, then click `Set`.
+- The notebooks (`.ipynb` files) of this folder and of its sub-folders are listed in `Local Notebooks`. Folders named `Output` and hidden folders are not listed.
+- This folder is also the folder of the Jupyter server: it is available as `/data` in the notebooks. Put your notebooks next to your data, or in a parent folder, so that notebooks can read the data.
 
-See [this page](Data-Analysis-with-Python) for an example of data analysis using python and the [PyBacmman library](https://pypi.org/project/PyBacmman/). 
+# Run a notebook
+Notebooks are run by a **Jupyter server**, in your web browser. BACMMAN starts the server in a [Docker](Installation#docker) container: a Docker image contains Python or R and all the libraries needed for the analysis, so that you have nothing else to install. The GPU components of Docker are not needed.
+
+In the `Run Notebook` panel:
+- `Docker Image`: the version of the image, Python or R. The most recent version is selected by default. If the image is not installed, BACMMAN builds it the first time the server is started. This takes a few minutes and needs an internet connection.
+- `Port`: the port through which the server is accessed (`http://127.0.0.1:8888` by default). Change it if it is already used, for instance by another Jupyter server.
+- `Start` starts the server and opens the selected notebook in the web browser. `Stop` stops the server: modifications that are not saved in Jupyter are lost.
+- `Docker Container`: the servers started by BACMMAN that are running. Selecting one sets the working directory and the port it was started with.
+
+To open a notebook in Jupyter, double-click on it in `Local Notebooks`, or select it and click `Open in Jupyter`. The server is started if needed.
+
+Notebooks can read the measurements and selections of BACMMAN and send selections back to BACMMAN with the [PyBacmman library](https://pypi.org/project/PyBacmman/). See [this page](Data-Analysis-with-Python) for an example.
+The connection between python and BACMMAN (`Misc > Python Gateway`) is started automatically with the server. It is protected by a token, which is set automatically in the servers started by BACMMAN. If you run python outside of these servers, copy the token displayed in the log of BACMMAN when the Python gateway starts (environment variable `PYBACMMAN_TOKEN`, or argument `token=` of `store_selection`). PyBacmman 0.6.8 or higher is required.
+
+# Display and edit notebooks in BACMMAN
+Notebooks can also be displayed without starting a server: select a notebook and click `Display` (or double-click on a notebook of the library). Local notebooks are displayed on the left, notebooks of the library on the right.
+
+![](resources/data_analysis/notebook_viewer.png)
+
+_The tutorial notebook displayed in BACMMAN (left), with the results of its cells, next to a notebook of the library (right). The panels at the top are folded (click on their title) to give more room to the notebooks._
+
+- Double-click on a cell to edit it. Right-click on a cell to add, remove or move cells, or to change their type (code or text).
+- Results of the cells are displayed but can't be modified: run the notebook in Jupyter to update them.
+- Notebooks with unsaved modifications are marked with `*` in the list, and the title above the notebook is shown in red. Click `Save` to store them, `Save as...` to store them under another name, or `Reload` to discard them.
+- Jupyter modifies the notebook file directly: after working in Jupyter, click `Reload` to display the new version. Save the modifications made in BACMMAN before opening the notebook in Jupyter, otherwise one version overwrites the other.
 
 # Notebook library
-Similarly to [configuration](Online-Configuration-Library) and [dl model](Online-DL-Model-Library) libraries, BACMMAN allows you to store and exchange notebooks via a [repository](Repositories): a GitHub account, a GitLab account or a local folder.  
+Like the [configuration](Online-Configuration-Library) and [DL model](Online-DL-Model-Library) libraries, notebooks can be stored and shared in a [repository](Repositories): a GitHub account, a GitLab account or a local folder. Choose the repository in the `Repository` panel. See the [Repositories](Repositories#connect-to-a-repository) page to connect to an account.
 
-The left panel, `Local Notebooks`, lets you browse Notebooks located in the working directory. 
-Double-click a notebook to execute it in the selected container (if one is running) or to launch a new container. 
-Right-click a notebook to upload it to the server (authentication is required). 
+Notebooks of the library are listed in `Remote Notebooks`, grouped by folder. Hover over a notebook to display its description.
+- `◀ Download`: copies the selected notebook of the library to the working directory (in the selected local folder).
+- `Upload ▶`: stores the selected local notebook as a new notebook of the library.
+- `◀ Overwrite local` / `Overwrite remote ▶`: replace the selected notebook of one side by the selected notebook of the other side.
+- `Refresh list` reloads the list of notebooks of the library. `Delete` deletes the selected notebook.
 
-The right panel, `Remote Notebooks`, lets you browse Notebooks stored on the server. 
-Some notebooks are private and require authentication to be accessed. 
-Right-click a notebook to download it.
-
-For authentication instructions, see the [Repositories](Repositories#connect-to-a-repository) page.
+Without a password, the public notebooks of a GitHub or GitLab account can be read and downloaded, but the library can't be modified.
