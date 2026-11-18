@@ -5,7 +5,7 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 1. Download and install [FIJI 64-bit lastest version](https://imagej.net/software/fiji/downloads). 
 2. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_, if any update was proposed: restart Fiji and go back to _Help_ > _Update…_ 
 4. Click _Advanced Mode_ then click _Manage update sites_. 
-5. Select `BACMMAN` and `ImageScience`, then click _Apply Changes_. 
+5. Select `BACMMAN`, then click _Apply Changes_. 
 6. Restart FIJI. 
 7. Optional : to use modules that rely on deep learning, install deep learning update site (see below)
 8. From the plugin menu run the _BACMMAN_>_BACteria in Mother Machine ANalyzer_ command. 
