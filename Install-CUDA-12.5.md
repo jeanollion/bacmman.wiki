@@ -8,6 +8,8 @@
 - Install [cudnn 9.3 for cuda 12.x](https://developer.nvidia.com/cudnn-9-3-0-download-archive) and follow instruction for cuda 12 (last command is `sudo apt-get -y install cudnn-cuda-12`). 
 
 # WSL, on Windows 10 or 11:
+**An [automatic installer](Installation#windows-automatic-installation-recommended) performs all the steps below (WSL, CUDA, cuDNN, Fiji, BACMMAN). The manual steps are kept for reference.**
+
 - First launch Powershell in administrator mode. [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) with `wsl --install`.
 - Start Ubuntu by typing: `ubuntu`. Follow the on-screen instructions to set up your username and password.
 - Install CUDA toolkit: 
