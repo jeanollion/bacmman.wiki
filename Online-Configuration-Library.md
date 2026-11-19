@@ -84,7 +84,7 @@ The block can also be opened in the library with the right-click menu `Edit conf
 
 When a block linked with `auto update` is modified and the configuration is saved, BACMMAN proposes to save the modifications to the linked configuration or to unlink the block (otherwise the modifications would be replaced by the linked configuration when it is loaded).
 
-Links are stored as bare ids for configurations stored on GitHub and as URLs for other repositories (see [Links between items](Repositories#links-between-items)).
+Links are stored as URLs, or relative to the repository for links between configurations of the same GitLab or local repository (see [Links between items](Repositories#links-between-items)).
 
 ![](resources/configuration_library/block_id.png)
 

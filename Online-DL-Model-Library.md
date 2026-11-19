@@ -45,4 +45,6 @@ If a connection fails, an error is displayed and the button stays enabled: fix t
 ## Configure a module from the library
 In the configuration tree, right-click on a DL model file parameter and choose `Configure From Library`. Select a model and click `Configure Parameter`: the link to the model file and the metadata are set in the parameter. The model file is downloaded when needed, or with the right-click menu `Download Model`.
 
-The link to the model file is a bare id for files stored on GitHub, and a URL for other repositories (see [Links between items](Repositories#links-between-items)). If the file is private, connect to an account of its server (for example in the DL Model library) before downloading it.
+In a dataset, models are downloaded into the folder `DLModels` of the dataset by default. A model that is linked but not downloaded is downloaded there when it is needed.
+
+The link to the model file is a URL (older configurations may contain bare GitHub ids, which are still read; see [Links between items](Repositories#links-between-items)). If the file is private, connect to an account of its server (for example in the DL Model library) before downloading it.

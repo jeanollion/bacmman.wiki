@@ -38,6 +38,9 @@ Connecting to a GitHub or GitLab account requires an access token: a long passwo
 
 Tokens are stored per type, and for GitLab per server. The same username can have a GitHub token and tokens for several GitLab servers. During a session, BACMMAN remembers the last account used for each type and server. Items linked from configurations or parameters are opened with those credentials.
 
+### Request limits
+GitHub and GitLab limit the number of requests: on GitHub, 60 requests per hour without account and 5000 per hour when connected. When the limit is reached, BACMMAN displays a message in its log: without account, connect to your account (password, then `Connect`) to continue; when connected, wait until the time indicated.
+
 ### Visibility of items
 - **GitHub:** private items are *secret gists*. Anyone who has their URL can read them.
 - **GitLab:** private snippets can only be read by their owner. So the model file of a public DL model stored on GitLab is made public too, so that the model can be downloaded.
@@ -45,10 +48,33 @@ Tokens are stored per type, and for GitLab per server. The same username can hav
 
 ## Links between items
 Configurations and parameters store links to other items. Examples: a configuration block linked to a library configuration, or the model file of a DL model parameter.
-- A **bare id** (no `/`) is a GitHub id. This is how older configurations stored links.
+- A **bare id** (no `/`) is a GitHub id. This is how older configurations stored links: they are still read, but links are now stored as URLs.
 - Otherwise the link is a **URL**: the URL of a gist, of a GitLab snippet, or of an item of a local repository (`file:...`). The URL identifies the repository.
-- Exception: links between items of the **same** repository are stored relative to that repository. This keeps local repositories movable. Synchronization converts these links when items are copied to another repository.
+- Exception: in GitLab and local repositories, links between items of the **same** repository are stored relative to that repository (GitHub links always remain URLs). This keeps local repositories movable. Synchronization converts these links when items are copied to another repository.
 - In a dataset, links to items of a **local** repository are stored relative to the dataset folder, e.g. `file:../../TestRepo/<id>`. They can thus be shared or moved together, as long as their relative location is kept. When no relative path exists (e.g. another drive on Windows), the link is stored as an absolute URL.
+- In a configuration of a **local** repository, links to another local repository are stored relative to the folder of the repository, e.g. `file:../Models/<id>`. Both folders can be moved together. Links relative to a library folder always go through its parent folder, so that the name of the library appears (e.g. `file:../Configurations/<id>` for an item of the library `Configurations`).
+- In a configuration of a **GitHub or GitLab** repository, links to local repositories are kept relative: relative to the dataset folder when the configuration is saved from a dataset, or relative to the folder of the local library when it is copied or synchronized from a local library (e.g. `file:../Models/<id>`). They work on another computer where the folders have the same relative location, for instance when the configuration is copied back to a local library placed like yours.
+- These rules apply to linked configuration blocks and to the model of DL model parameters. A link written differently (relative or absolute, id or URL) is still recognized as the same item when configurations are compared.
+- If the model of a DL model parameter is linked to a local repository that is not found on this computer (or that no longer contains the model), the `Model ID` is displayed in red. The parameter is an error unless the model file is already present.
+
+### Links to items of this computer
+A configuration stored on GitHub or GitLab can't use configurations or DL models stored in a folder of your computer (local repository): other users can't read them. When such a configuration is saved, BACMMAN lists these links and lets you choose, for each one:
+
+For **linked configuration blocks**:
+- `Copy to the repository` (default): the linked configuration is copied to the repository, with the configurations it links, and the block is linked to the copy. If it was already copied (by a previous save or by a [synchronization](#synchronize-libraries)), the existing copy is updated instead of being duplicated.
+- `Use an existing configuration`: the block is linked to a configuration of the repository that you choose.
+- `Unlink (keep the content)`: the block keeps its content but is no longer linked.
+
+For **DL models** (model of a deep-learning module):
+- `Use an existing model`: the module uses a DL model of the repository that you choose. This is the default when a copy of the model, or a model with the same name, exists in the repository.
+- `Copy the model (uploads the weights)`: after `OK`, the [DL Model Library](Online-DL-Model-Library) opens in a window, on the repository of the configuration. Optionally set the model file account (to store the weights in another account), then click `Store Model`: choose the folder and the name of the model (those of the model of your computer are proposed), and click `OK`. The model is added to the DL model library, and the module uses it. Close the window to keep the link instead. Weights are large: uploading can take a while.
+- `Keep the link`: other users won't be able to download the model.
+
+When the configuration is saved from a dataset, a link that can be stored relative to the dataset folder is kept by default (`Keep the link (relative to the dataset)`), for blocks and models. In `Repository A vs Repository B` mode, links are kept relative to the local library of the other side.
+
+All paths stored in configurations use `/` as separator, also on Windows, so that configurations can be shared between systems.
+
+`All links` applies the same choice to every link (when it is available for the link). `Cancel` does not save the configuration.
 
 ## Synchronize libraries
 Menu `Import/Export > Synchronize Libraries...` copies items from a **source** repository to a **target** repository. Both can be of any type, for example GitHub to a local folder as a backup, or GitHub to GitLab.

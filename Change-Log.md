@@ -20,11 +20,13 @@
   - Configurations, DL models and notebooks can be stored in a GitHub account (gists), a GitLab account (snippets, on gitlab.com or a self-hosted server) or a local folder.
   - Tokens can be generated for GitHub and GitLab. They are stored per repository type and server.
 - New `Import/Export > Synchronize Libraries...` window: copies configurations, DL models and notebooks from one repository to another. It is incremental and symmetric, converts links between items, and can optionally delete items and overwrite changes. DL model weights can be stored in a separate account. See [Synchronize Libraries](Repositories#synchronize-libraries).
+- New menu command `Dataset > Copy External Files into Dataset Folder...`: copies the files used by the configuration that are outside of the dataset folder (and optionally the input images) into it, and downloads the DL models that are not on this computer, so that the dataset folder can be moved or shared (see [FAQ](FAQ)).
 - `Import/Export` menu: `Online Configuration Library` and `Online DL Model library` are renamed `Configuration Library` and `DL Model Library`. `Dataset > New dataset from Online Library` is renamed `New dataset from Library`.
 - [Configuration library](Online-Configuration-Library):
   - New `Repository A vs Repository B` mode and `Scope` selector. Configurations can be edited, dragged and dropped in both trees, and unsaved modifications are indicated.
   - When a block linked with auto update is modified, it can be saved to the linked configuration or unlinked.
   - `Edit configuration in library` works with configurations of any repository.
+  - When a configuration is saved on GitHub or GitLab, links to configurations or DL models of this computer can be replaced by copies or by existing items, or removed (see [Repositories](Repositories#links-to-items-of-this-computer)).
   - The `Duplicate to another account` actions are removed: use the synchronization window instead.
 - [DL Model library](Online-DL-Model-Library):
   - Optional model file account, to store model weights in another account of the same server.
