@@ -2,7 +2,7 @@ BACMMAN is a [Fiji](https://imagej.net/software/fiji/) plugin, installed through
 
 | | Fiji + BACMMAN | TensorFlow CPU | TensorFlow GPU (NVIDIA) |
 |---|---|---|---|
-| **Windows 10 / 11** | [automatic installer (WSL)](#windows-automatic-installation-recommended) or [native Fiji](#native-windows-fiji) | yes | in WSL, or [through Docker](#docker) with native Fiji |
+| **Windows 10 / 11** | [from Fiji](#windows-recommended-installation) (recommended), or [Fiji in WSL](#windows-fiji-in-wsl-alternative) | yes | predictions: [WSLEngine](#gpu-predictions-without-docker-wslengine); training: [Docker](#docker) |
 | **Linux** | [from Fiji](#linux) | yes | yes (CUDA 12.5) |
 | **macOS** | [from Fiji](#macos) | yes | no |
 
@@ -10,8 +10,8 @@ BACMMAN is a [Fiji](https://imagej.net/software/fiji/) plugin, installed through
 - [Linux](#linux)
 - [macOS](#macos)
 - [Windows](#windows)
-  - [Automatic installation (recommended)](#windows-automatic-installation-recommended)
-  - [Native Windows Fiji](#native-windows-fiji) (CPU, or GPU through Docker)
+  - [Recommended installation](#windows-recommended-installation): Windows Fiji, GPU predictions with [WSLEngine](#gpu-predictions-without-docker-wslengine)
+  - [Fiji in WSL](#windows-fiji-in-wsl-alternative) (alternative)
   - [Manual installation in WSL](#manual-installation-in-wsl)
 - [Install From FIJI](#install-from-fiji) (all systems)
 - [Deep Learning](#deep-learning): [Tensorflow 2.x (CPU)](#tensorflow-2x-cpu), [Tensorflow 2.x (GPU)](#tensorflow-2x-gpu), [Docker](#docker)
@@ -20,13 +20,52 @@ BACMMAN is a [Fiji](https://imagej.net/software/fiji/) plugin, installed through
 
 # Windows
 
-Since March 2026, the GPU version of TensorFlow is not available for Windows anymore. On Windows, there are two ways to use the GPU:
-- run the Linux version of Fiji inside [WSL](https://learn.microsoft.com/en-us/windows/wsl/about) (Windows Subsystem for Linux), set up by the [automatic installer](#windows-automatic-installation-recommended). Thanks to WSLg, Linux windows appear like normal Windows windows.
-- or keep the [native Windows Fiji](#native-windows-fiji) and run neural networks on the GPU through [Docker](#docker). Docker Desktop is sometimes not allowed on institutional computers for security reasons: in that case, use WSL.
+Since March 2026, the GPU version of TensorFlow is not available in the Windows version of Fiji. On Windows:
+- **Recommended**: the [Windows version of Fiji](#windows-recommended-installation), with neural network predictions on the GPU through [WSLEngine](#gpu-predictions-without-docker-wslengine): TensorFlow runs in a small WSL (Windows Subsystem for Linux) environment that BACMMAN installs automatically. No Docker needed.
+- To train neural networks on the GPU: [Docker](#docker). Docker Desktop is sometimes not allowed on institutional computers for security reasons.
+- Alternative: run the whole [Fiji in WSL](#windows-fiji-in-wsl-alternative) (Linux version of Fiji, set up by an installer). Thanks to WSLg, Linux windows appear like normal Windows windows.
 
-## Windows: automatic installation (recommended)
+## Windows: recommended installation
 
-An installer sets up everything: WSL, Fiji (Linux version), BACMMAN, TensorFlow (GPU or CPU) and optionally CUDA. Fiji then behaves like a regular Windows application, started from the Start menu.
+BACMMAN runs in the Windows version of Fiji, and neural network predictions run on the GPU in WSL:
+1. [Install From FIJI](#install-from-fiji).
+2. For deep learning modules, install [Tensorflow 2.x (CPU)](#tensorflow-2x-cpu): TensorFlow then runs on the CPU inside Fiji (TF2Engine). This is enough without NVIDIA GPU.
+3. With an NVIDIA GPU: select `WSLEngine` as default deep learning engine (_Options_ > _Default DL Engine_). At first use, BACMMAN installs its WSL environment automatically, see [below](#gpu-predictions-without-docker-wslengine).
+4. Optional, to train neural networks on the GPU: install [Docker](#docker) (see the Windows 11 section).
+
+### GPU predictions without Docker: WSLEngine
+
+The `WSLEngine` deep learning engine (Windows only) runs predictions on the GPU with TensorFlow, in a small dedicated WSL distribution called `BACMMAN-WSLEngine`, while BACMMAN itself runs in the Windows version of Fiji. It does not need Docker. Images are sent to the engine and predictions returned directly in memory (no temporary files), and the next batch is sent while the current one is computed.
+
+**Requirements**: Windows 11, or Windows 10 21H2 or later; virtualization enabled in the BIOS/UEFI; an NVIDIA GPU with a recent **Windows** driver (555.85 or newer); about 6 GB of disk space.
+
+**Installation: automatic**
+1. Select `WSLEngine` as deep learning engine: in _Options_ > _Default DL Engine_, or directly in the configuration of a module.
+2. The first time the engine is used, BACMMAN checks the `BACMMAN-WSLEngine` distribution. If it is missing, or if its TensorFlow version differs from the engine's _TensorFlow Version_ parameter, BACMMAN installs it automatically, as it downloads missing DL models. This is done once (about 6 GB downloaded, several minutes).
+3. The installer runs in a separate window, where the installation can be followed. It installs WSL if needed (accept the administrator prompt, then restart Windows and run the task again), creates the `BACMMAN-WSLEngine` distribution (Ubuntu 24.04), installs TensorFlow with its CUDA libraries (no CUDA installation needed: WSL uses the Windows driver), and checks that TensorFlow sees the GPU. The window closes when the installation succeeds, and the task continues. If it fails, the window stays open with the error; it is not retried automatically until BACMMAN is restarted.
+
+To check or start the installation beforehand, or to retry it: right-click on `WSLEngine` in the configuration > _Check / Install WSL Environment_.
+
+**Parameters of WSLEngine**: same as TF2Engine (model, batch size, averaged flipped predictions, Z-axis, half precision), plus _WSL Parameters_: the distribution name (`BACMMAN-WSLEngine`), the _TensorFlow Version_ (default 2.18.0, the version of TF2Engine), the GPU list (`-1`: the GPU list of the TensorFlow options, empty: CPU) and time-outs. The model folder must be on a local drive (`C:`, `D:`...), not on a network share. The first start takes longer (WSL start, GPU initialization). Closing the engine frees the GPU memory.
+
+**Update**
+- _TensorFlow version_: set the _TensorFlow Version_ parameter: that version is installed automatically at next use.
+- _Ubuntu and python packages_: right-click on `WSLEngine` > _Update WSL Environment_.
+- The engine itself is updated with BACMMAN (Fiji updater), and so is the installer, which is part of BACMMAN.
+
+**Manual installation, status and uninstall**: the installer is [install-bacmman-wslengine.ps1](https://github.com/jeanollion/bacmman/blob/master/bacmman-dl/src/main/resources/wsl/install-bacmman-wslengine.ps1) (download it with the _Download raw file_ button). In a terminal, in the folder where it was saved:
+- install or update: `powershell -ExecutionPolicy Bypass -File install-bacmman-wslengine.ps1` (add `-TensorflowVersion 2.18.0` for a given version, `-Update` to also update Ubuntu and python packages),
+- installed TensorFlow version: `powershell -ExecutionPolicy Bypass -File install-bacmman-wslengine.ps1 -Status`,
+- uninstall: `powershell -ExecutionPolicy Bypass -File install-bacmman-wslengine.ps1 -Uninstall`.
+
+**Troubleshooting**
+- _No GPU visible, running on CPU_: check that `wsl -d BACMMAN-WSLEngine -- nvidia-smi` lists the GPU; if not, update the Windows NVIDIA driver.
+- _Out of GPU memory_: reduce the _Batch Size_, or select _Half Precision_.
+- The distribution was installed under another name (`-DistroName`): set the _WSL Distribution_ parameter accordingly.
+
+## Windows: Fiji in WSL (alternative)
+
+Instead of the Windows version of Fiji, the Linux version of Fiji can run in WSL. An installer sets up everything: WSL, Fiji (Linux version), BACMMAN, TensorFlow (GPU or CPU) and optionally CUDA. Fiji then behaves like a regular Windows application, started from the Start menu.
 
 **Requirements**
 - Windows 11, or Windows 10 version 21H2 (build 19044) or later, 64-bit.
@@ -72,7 +111,7 @@ Add them after the file name in a terminal, e.g. `install-fiji-wsl.bat -Existing
 | `-Dedicated` | Use a separate `Fiji` environment, without asking. |
 | `-ExistingDistro Ubuntu` | Install into this existing distribution, without asking. |
 | `-Cuda` / `-NoCuda` | Install CUDA 12.5 + cuDNN 9 / never install it, without asking. |
-| `-UiScale 2` | Fiji interface scale for high-resolution screens. By default it follows the Windows display scaling; use `-UiScale 1` if Fiji looks too big or blurry. |
+| `-UiScale 2` | Fiji interface scale for high-resolution screens, rounded to a whole number (below 150% Windows scaling: 1; 150% to 249%: 2; ...). By default it follows the Windows display scaling; use `-UiScale 1` if Fiji looks too big. |
 | `-NoBacmman` | Plain Fiji: do not install BACMMAN / TensorFlow. |
 | `-NoFijiUpdate` | Do not run the Fiji updater (unless BACMMAN is installed). |
 | `-ReinstallFiji` | Download a fresh Fiji (plugins installed with the Fiji updater are lost). |
@@ -107,14 +146,6 @@ Add them after the file name in a terminal, e.g. `install-fiji-wsl.bat -Existing
 
 The installer files can also be viewed individually: [install-fiji-wsl.bat](https://github.com/jeanollion/bacmman/wiki/resources/fiji-wsl/install-fiji-wsl.bat), [install-fiji-wsl.ps1](https://github.com/jeanollion/bacmman/wiki/resources/fiji-wsl/install-fiji-wsl.ps1), [README](https://github.com/jeanollion/bacmman/wiki/resources/fiji-wsl/README.md).
 
-## Native Windows Fiji
-
-BACMMAN also runs in the Windows version of Fiji:
-1. [Install From FIJI](#install-from-fiji).
-2. For deep learning modules, install [Tensorflow 2.x (CPU)](#tensorflow-2x-cpu): TensorFlow runs on the CPU inside Fiji.
-3. Optional, to train and run neural networks on an NVIDIA GPU: install [Docker](#docker) (see the Windows 11 section). BACMMAN then runs them in Docker containers on the GPU.
-   Docker Desktop is sometimes forbidden on institutional computers for security reasons: if so, use the [automatic installer](#windows-automatic-installation-recommended) (WSL) instead.
-
 ## Manual installation in WSL
 
 To install everything by hand (e.g. in an existing WSL distribution, without the installer), follow the WSL section of the [CUDA 12.5 page](Install-CUDA-12.5), then [Install From FIJI](#install-from-fiji) and [Tensorflow 2.x (GPU)](#tensorflow-2x-gpu) inside the Linux Fiji.
@@ -134,7 +165,7 @@ To install everything by hand (e.g. in an existing WSL distribution, without the
 
 # Install From FIJI
 
-_On Windows, the [automatic installer](#windows-automatic-installation-recommended) does these steps for you._
+_With [Fiji in WSL](#windows-fiji-in-wsl-alternative) on Windows, the installer does these steps for you._
 
 Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/screencast/install.webm) showing the installation process
 
@@ -148,7 +179,7 @@ Here is a [screencast](https://github.com/jeanollion/bacmman/wiki/resources/scre
 
 # Deep Learning
 
-**By default BACMMAN uses Tensorflow 2.x. You need to choose either the GPU or the CPU version (choose CPU if you are not sure whether your machine has a GPU). GPU versions are available on Linux, and on Windows through WSL (see the [automatic installer](#windows-automatic-installation-recommended)). They are not available on macOS. On native Windows, neural networks can also use the GPU through [Docker](#docker).**
+**By default BACMMAN uses Tensorflow 2.x. You need to choose either the GPU or the CPU version (choose CPU if you are not sure whether your machine has a GPU). GPU versions are available on Linux, and on Windows through WSL: [WSLEngine](#gpu-predictions-without-docker-wslengine) for the Windows version of Fiji (recommended), or [Fiji in WSL](#windows-fiji-in-wsl-alternative). They are not available on macOS. Neural networks can also use the GPU through [Docker](#docker).**
 
 ## Tensorflow 2.x (CPU)
 
@@ -165,9 +196,9 @@ After having installed BACMMAN, restart FIJI and activate the update site: `BACM
 - Run the maven command: `mvn clean dependency:copy-dependencies package`
 
 ## Tensorflow 2.x (GPU)
-**Linux, or Windows through WSL. Since March 2026 the CUDA version has changed.**
+**Linux, or Windows with [Fiji in WSL](#windows-fiji-in-wsl-alternative). In the Windows version of Fiji, use [WSLEngine](#gpu-predictions-without-docker-wslengine) instead. Since March 2026 the CUDA version has changed.**
 
-- Install [Cuda 12.5 and cudnn 9.3](Install-CUDA-12.5) (done by the [automatic installer](#windows-automatic-installation-recommended) on Windows).
+- Install [Cuda 12.5 and cudnn 9.3](Install-CUDA-12.5) (on Windows, done by the [Fiji in WSL](#windows-fiji-in-wsl-alternative) installer; not needed with [WSLEngine](#gpu-predictions-without-docker-wslengine)).
 - Choose one of the two following methods to install the related bacmman dependencies:
   - Install from FIJI: after having installed bacmman, restart FIJI and activate the update site: `BACMMAN-TF2-GPU`. To do so:
     1. Select the menu command _Help_ > _Update…_ and perform any updates by clicking on _Apply changes_. If an update was proposed: restart Fiji and go back to _Help_ > _Update…_

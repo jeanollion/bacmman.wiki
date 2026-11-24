@@ -30,7 +30,8 @@
 .PARAMETER InstallDir      Windows folder holding the dedicated distribution disk, icon and scripts.
 .PARAMETER Cuda            Install CUDA 12.5 + cuDNN 9 (about 6 GB) without asking.
 .PARAMETER NoCuda          Never install CUDA and do not ask.
-.PARAMETER UiScale         Java UI scale factor (HiDPI). 0 = derived from the Windows display scaling.
+.PARAMETER UiScale         Java UI scale factor (HiDPI), rounded to an integer (< 1.5 -> 1, < 2.5 -> 2, ...).
+                           0 = derived from the Windows display scaling.
 .PARAMETER ReinstallFiji   Re-download Fiji even if already installed (wipes /opt/fiji; plugins
                            installed through the Fiji updater are lost).
 .PARAMETER NoFijiUpdate    Do not run the Fiji updater.
@@ -780,7 +781,10 @@ Set-ItemProperty -Path $RegRoot -Name DistroName -Value $target
 # =============================================================================================
 Write-Step "Installing Fiji inside '$target' (this downloads ~700 MB the first time)"
 if ($UiScale -le 0) { $UiScale = Get-WindowsUiScale }
-$uiScaleStr = $UiScale.ToString([Globalization.CultureInfo]::InvariantCulture)
+# integer scale only: fractional scales make Java redraw windows through a slow path
+# (< 1.5 -> 1, [1.5, 2.5) -> 2, ...)
+$UiScale = [Math]::Max(1, [Math]::Floor($UiScale + 0.5))
+$uiScaleStr = ([int]$UiScale).ToString([Globalization.CultureInfo]::InvariantCulture)
 $provisionWin = Join-Path $InstallDir "provision.sh"
 [IO.File]::WriteAllText($provisionWin, ($ProvisionScript -replace "`r`n", "`n"), (New-Object Text.UTF8Encoding $false))
 $pngWin = Join-Path $InstallDir "fiji.png"

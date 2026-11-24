@@ -75,7 +75,7 @@ Pass them to the `.bat` or the `.ps1`, e.g. `install-fiji-wsl.bat -ExistingDistr
 | `-Dedicated` | Use a separate `Fiji` environment, without asking. |
 | `-ExistingDistro Ubuntu` | Install into this existing distribution, without asking. |
 | `-Cuda` / `-NoCuda` | Install CUDA 12.5 + cuDNN 9 / never install it, without asking. |
-| `-UiScale 2` | Java UI scale factor for high-DPI screens. By default it follows the Windows display scaling. Use `-UiScale 1` if Fiji looks too big or blurry. |
+| `-UiScale 2` | Java UI scale factor for high-DPI screens, rounded to a whole number (below 150% Windows scaling: 1; 150% to 249%: 2; ...). By default it follows the Windows display scaling. Use `-UiScale 1` if Fiji looks too big. |
 | `-ReinstallFiji` | Download a fresh Fiji (deletes plugins installed with the Fiji updater). |
 | `-NoFijiUpdate` | Do not run the Fiji updater (unless BACMMAN is installed). |
 | `-NoBacmman` | Plain Fiji: do not activate the BACMMAN / TensorFlow update sites. |
